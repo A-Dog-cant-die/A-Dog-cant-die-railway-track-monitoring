@@ -25,6 +25,7 @@ workspace/*/paper/
 
 # Local agent/editor settings
 .claude/
+CLAUDE.md
 
 # Portable GPU package: source only
 point_study_gpu/data/
