@@ -1,0 +1,250 @@
+# =============================================================================
+# Candidate / Alternative Configurations
+# =============================================================================
+# Purpose: Document ALL values the paper specifies, plus alternatives worth
+# testing. The main config.yaml uses a single chosen path (Region 2, 6400 Hz).
+# This file lists everything else so future experiments can be run by
+# swapping values without hunting through the paper again.
+# =============================================================================
+
+# ── Sampling Rate ───────────────────────────────────────────────────────────
+# CHOSEN: 6400 Hz (native)
+# CANDIDATES:
+sampling_rate:
+  chosen:
+    value_hz: 6400
+    rationale: "Native .mat file rate; preserves all signal content"
+  paper:
+    value_hz: 1600
+    rationale: "Paper claims 'system samples acceleration signals at 1.6kHz' (Sec 3.1)"
+    note: "Discrepancy with local .mat at 6400 Hz — may be different sensor or config"
+  downsampled_1600:
+    value_hz: 1600
+    method: "scipy.signal.decimate(4) or scipy.signal.resample"
+    rationale: "Exact paper match for reproduction; reduces file size 4×"
+  downsampled_3200:
+    value_hz: 3200
+    method: "scipy.signal.decimate(2)"
+    rationale: "Middle ground — still Nyquist at 1600 Hz for 800 Hz max track freq"
+
+# ── Region / Location ───────────────────────────────────────────────────────
+# CHOSEN: Region 2 (Panhandle Bridge area)
+# CANDIDATES:
+region_location:
+  chosen:
+    region: 2
+    location: "Panhandle Bridge switches (~985m) & Station Sq corridor (~1429–2327m)"
+    work_types: ["switch_frog_point_replacement", "expansion_joint_replacement"]
+    n_labeled_events: 10
+    n_passes: 200
+    rationale: "Region 2 has the most complete GPS+vibration data (200 passes on 1m grid)"
+
+  paper:
+    region: 5
+    location: "Denise Crossover / Glenbury Crossover"
+    work_types: ["tamping", "surfacing"]
+    n_labeled_events: 35
+    n_passes: "unknown (need to check Region 5 GPS+vibration coverage)"
+    rationale: "Exact paper replication target"
+    note: "Paper manually matched location to Google Maps; no GPS coordinates in maintenance logs"
+
+  other_candidates:
+    region_3:
+      note: "Has GPS+vibration data; some maintenance events exist — check coverage"
+    region_5_denise_glenbury:
+      note: "Paper target. Tamping events Jun 2014–Oct 2015, surfacing Oct–Dec 2015"
+    multi_region:
+      note: "Pool passes across regions for larger dataset; harder to align spatially"
+
+# ── Sensor / Axis ────────────────────────────────────────────────────────────
+# CHOSEN: Bogie S3 (z-axis, vertical)
+# CANDIDATES:
+sensor_axis:
+  chosen:
+    sensor: "Bogie S3"
+    axis: "z (vertical)"
+    group: 1
+    index: 3
+    rationale: "Most commonly used in prior rail studies; highest RMS magnitude"
+
+  paper_best:
+    sensor: "Triaxial PCB 354C03"
+    axis: "y (transverse)"
+    test_acc: 0.74
+    rationale: "Paper Table 1: transverse outperforms vertical for tamping/surfacing"
+    note: "Transverse better captures lateral irregularities from tamping/surfacing"
+
+  paper_all:
+    vertical_z:
+      test_acc: 0.73
+      optimal_k: 8
+    longitudinal_x:
+      test_acc: 0.70
+      optimal_k: 7
+    transverse_y:
+      test_acc: 0.74
+      optimal_k: 7
+    triaxial_concat:
+      test_acc: 0.76
+      optimal_k: 5
+    triaxial_voting:
+      test_acc: 0.76
+      optimal_k: "varies per axis"
+
+  available_sensors:
+    # From Layer 1 signal inventory (LRV 4306, Region 2)
+    bogie_s1: {group: 1, index: 1, axis: "unknown (likely x-longitudinal)"}
+    bogie_s2: {group: 1, index: 2, axis: "unknown (likely y-transverse)"}
+    bogie_s3: {group: 1, index: 3, axis: "z (vertical)"}
+    cabin_s4: {group: 2, index: 4, axis: "unknown"}
+    cabin_s5: {group: 2, index: 5, axis: "unknown"}
+
+# ── GPS Alignment Method ─────────────────────────────────────────────────────
+gps_alignment:
+  chosen:
+    method: "Haversine + medfilt(k=11) + running-index search"
+    rationale: "Fast, validated in L0/L5; 12s for 200 passes"
+
+  paper:
+    method: "Iterative Closest Point (ICP)"
+    reference: "Liu et al. (2019) [8]"
+    rationale: "Paper standard; may better handle systematic GPS offsets"
+    note: "Not implemented in our codebase — candidate for future"
+
+  other:
+    method: "Kalman filter fusion"
+    reference: "Lederman et al. (2017) [5]"
+    note: "Weighs data by reliability; useful for multi-train fusion"
+
+# ── Speed Correction ─────────────────────────────────────────────────────────
+speed_correction:
+  chosen:
+    method: "none"
+    rationale: "Layer 0 found R²=0.004 — speed explains 0.4% of RMS variance"
+
+  paper:
+    method: "spatial interpolation (position-based, not time-based)"
+    rationale: "Removes speed variability by expressing acceleration as f(position)"
+
+  alternatives:
+    power_law:
+      method: "RMS_corrected = RMS_raw × (V_ref/V)^b"
+      params: {a: 0.0176, b: 0.251, r_squared: 0.0042}
+    binwise_median:
+      method: "Non-parametric: RMS_norm = RMS / median_RMS(speed_bin)"
+    no_correction:
+      method: "Use raw RMS directly"
+      note: "Valid because R²≈0 in our data"
+
+# ── Windows ──────────────────────────────────────────────────────────────────
+windows:
+  chosen:
+    track_portion_m: 250
+    signal_averaging_m: 25
+
+  paper_tested:
+    - {length_m: 250, test_acc: 0.76, note: "baseline"}
+    - {length_m: 500, test_acc: 0.72}
+    - {length_m: 1000, test_acc: 0.72}
+    - {length_m: 1500, test_acc: 0.50, note: "sharp drop — too much noise"}
+
+  other_candidates:
+    - {length_m: 100, note: "very tight — fewer samples but more precise"}
+    - {length_m: 50, note: "approaches single-point defect scale"}
+
+# ── Features ─────────────────────────────────────────────────────────────────
+features:
+  chosen:
+    type: "signal_energy"
+    n_select: 50
+    pca_components: 2
+
+  paper_alternatives_not_tested:
+    - "Frequency-domain: FFT magnitude spectrum"
+    - "Wavelet: DWT detail coefficients"
+    - "Spectrogram: STFT → image → CNN (not in paper; future work)"
+    - "Raw acceleration windows (deep learning)"
+
+# ── Models ───────────────────────────────────────────────────────────────────
+models:
+  chosen: "k-NN (baseline)"
+
+  paper_all:
+    knn:
+      test_acc: 0.76
+      hyperparams: {k: "cross-validated per axis", metric: "euclidean (assumed)"}
+    logistic_regression:
+      test_acc: 0.76
+      hyperparams: {C: 0.62, penalty: "L2"}
+    svm_rbf:
+      test_acc: 0.76
+      hyperparams: {C: 10.0, gamma: 0.01}
+
+  not_in_paper:
+    - "Random Forest"
+    - "Gradient Boosting (XGBoost/LightGBM)"
+    - "MLP (simple neural net)"
+    - "1D-CNN on raw acceleration windows"
+    - "Transformer / attention on spatial sequences"
+    - "MobileNet/DenseNet on spectrograms"
+
+# ── Labels ───────────────────────────────────────────────────────────────────
+labels:
+  chosen:
+    logic: "60-day pre-maintenance window = positive"
+    work_types: ["switch_frog_point", "expansion_joint", "rail_concrete"]
+
+  paper:
+    logic: "2-month pre-maintenance window = positive"
+    work_types: ["tamping", "surfacing"]
+    sample_counts: {tamping: 17, surfacing: 14, both: 29, none: 27}
+
+  alternative_label_logic:
+    # Paper limitation: binary threshold vs gradual degradation
+    multi_day_consensus:
+      note: "Label positive only if N consecutive passes all classify as 'need maintenance'"
+    continuous:
+      note: "Use days-until-maintenance as regression target instead of binary"
+    post_maintenance:
+      note: "Add 'post-maintenance' class for passes after repair (expect low RMS)"
+
+# ── Data Split ───────────────────────────────────────────────────────────────
+data_split:
+  chosen:
+    method: "random 80/20"
+    by_date: false
+
+  paper:
+    method: "random 80/20"
+
+  alternatives:
+    time_series_split:
+      note: "Train on earlier passes, test on later — more realistic for deployment"
+    leave_one_event_out:
+      note: "CV where each fold holds out one maintenance event entirely"
+    by_date_block:
+      note: "Split by month/quarter to test temporal generalization"
+
+# ── Experiment Robustness ───────────────────────────────────────────────────
+experiment:
+  chosen:
+    seeds: [42, 123, 456]
+    n_repeats: 3
+
+  paper:
+    seeds: null
+    n_repeats: null
+    statistical_tests: null
+    note: "Paper does NOT report repeats, CIs, or significance tests"
+
+  recommended_additions:
+    - "Bootstrap CI on accuracy (n=1000 resamples)"
+    - "McNemar test for paired model comparison"
+    - "Permutation test for feature importance"
+
+# ── External Links ───────────────────────────────────────────────────────────
+external:
+  paper_arxiv: "https://arxiv.org/abs/2405.09560"
+  dr_train_doi: "https://doi.org/10.1038/s41597-019-0148-9"
+  scikit_multilearn: "https://github.com/scikit-multilearn/scikit-multilearn"
+  paper_code_repo: null  # paper does NOT publish code

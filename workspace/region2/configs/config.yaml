@@ -1,0 +1,275 @@
+# =============================================================================
+# Railway Maintenance Detection — Region 2 Reproduction Config
+# =============================================================================
+# Paper:  Alisjahbana (2024) arXiv:2405.09560
+# Dataset: DR-Train (Liu et al. 2019), LRV 4306
+#
+# Key adaptations from paper:
+#   - Region 2 (not Region 5 — Denise/Glenbury is Region 5)
+#   - 6400 Hz native (paper uses 1.6 kHz; we keep native for comparison)
+#   - Maintenance types: switch/frog/point/expansion-joint replacement
+#     (paper used tamping+surfacing; Region 2 lacks those work types)
+#   - Panhandle Bridge area (~985m) & Station Sq corridor (~1429–2327m)
+# =============================================================================
+
+# ── Paths ───────────────────────────────────────────────────────────────────
+paths:
+  data_raw:
+    accelerometer: "d:/RAILWAY/railwaydata/data_files/LRV4306/accelerometer_data"
+    gps: "d:/RAILWAY/railwaydata/data_files/LRV4306/gps_data"
+    ground_truth: "d:/RAILWAY/railwaydata/data_files/ground_truth_rail_layout_GPS"
+    maintenance_log: "d:/RAILWAY/railwaydata/data_files/track_maintenance_logs/track_logs.csv"
+    maintenance_spatialized: "d:/RAILWAY/railwaydata/maintenance_event_spatial_candidates_all.csv"
+
+  data_processed: "d:/RAILWAY/workspace/region2/data_processed"
+  experiments: "d:/RAILWAY/workspace/region2/experiments"
+
+# ── Dataset ──────────────────────────────────────────────────────────────────
+dataset:
+  name: "DR-Train"
+  citation: "Liu et al. (2019) Scientific Data 6(1):1-11, DOI:10.1038/s41597-019-0148-9"
+  vehicle: "LRV 4306"
+  region: 2
+  track_direction: "inbound"   # GPS data covers inbound only for Region 2
+
+  # Sensor
+  sensor:
+    group: 1                    # 1 = bogie (central wheel truck)
+    index: 3                    # 3 = z-axis (vertical); paper also tested x=longitudinal, y=transverse
+    fs_hz: 6400                 # native (paper reports 1.6 kHz — see config.candidates.yaml)
+    description: "Bogie S3 — PCB 354C03 tri-axial accelerometer, vertical axis"
+
+  gps:
+    fs_hz: 1
+    antenna: "BU 353"
+    column_layout:
+      0: lon
+      1: lat
+      2: altitude_m             # NOT speed! (L2 bug: misread as speed)
+      3: speed_kmh              # NOT heading! (L2 bug: misread as heading)
+      4: timestamp_datenum
+
+# ── Preprocessing ────────────────────────────────────────────────────────────
+preprocessing:
+  # GPS → mileage
+  gps_alignment:
+    method: "haversine"         # paper used ICP; ours is simpler & validated in L0
+    earth_radius_m: 6371000.0
+    medfilt_kernel: 11          # median filter to smooth GPS backtrack noise
+    max_track_distance_m: 30.0  # discard GPS points >30m perpendicular from track
+    search_window_track_points: 200  # running-index search window
+
+  # Spatial resampling
+  spatial_alignment:
+    grid_start_m: 0
+    grid_end_m: 2900
+    grid_resolution_m: 1        # 1m uniform grid
+    rms_window_half_m: 2.5      # ±2.5m = 5m total RMS window
+    rms_min_samples: 100        # minimum vibration samples per window
+
+  # Speed derivation
+  speed:
+    method: "mileage_gradient"  # d(mileage)/d(time) — NOT raw GPS speed column
+    datenum_to_seconds: 86400.0
+
+  # Speed correction (Layer 0 found R²=0.004 — negligible for this dataset)
+  speed_correction:
+    enabled: false
+    model: "RMS = a * V^b"
+    a: 0.0176
+    b: 0.251
+    r_squared: 0.0042
+    ref_speed_mps: 10.3
+
+  # No frequency-domain filtering (matching paper)
+  filtering:
+    enabled: false
+
+  # Excluded passes
+  exclude_passes:
+    - "20140124_2"              # RMS=21g sensor glitch — 100× normal, confirmed outlier
+
+# ── Windows ──────────────────────────────────────────────────────────────────
+windows:
+  track_portion_m: 250          # primary experiment window (paper Fig 2)
+  signal_averaging_m: 25        # 25m moving-average window for signal energy
+  label_time_window_days: 60    # passes within 2 months before maintenance = positive
+
+# ── Features ─────────────────────────────────────────────────────────────────
+features:
+  type: "signal_energy"         # f_n = mean(acc²) at spatially-interpolated position
+  n_discriminative_indices: 50  # top-50 most discriminative spatial bins
+  discrim_criterion: "greatest_difference_from_mean"
+
+  pca:
+    enabled: true
+    n_components: 2             # paper: >95% variance explained with 2 components
+    scale: true                 # StandardScaler before PCA
+
+  triaxial_fusion:              # not used in current single-axis config
+    concatenation: "50 indices × 3 axes = 150 → PCA → 2"
+    major_voting: "PCA per axis → majority vote"
+
+# ── Labels: Region 2 Maintenance Events ──────────────────────────────────────
+# NOTE: Paper studied tamping+surfacing at Denise/Glenbury (Region 5).
+# Region 2 has structural replacement events: switch/frog/point/expansion-joint.
+# These are G1 (direct track component) work — highly vibration-relevant.
+labels:
+  source: "PAAC maintenance records (track_logs.csv)"
+  region2_events:
+    # Event IDs from maintenance_event_spatial_candidates_all.csv
+    # All are structural_replacement_or_geometry, G1_high_direct_track_component
+    - id: "E001"
+      date: "2014-04-12"
+      location: "Station Sq. - 1st Ave. Station"
+      direction: "inbound"
+      work_type: "frog_replacement"          # frog at Panhandle Bridge switch
+      mileage_range_m: [1429, 2327]
+      description: "Replace frog at switch on Panhandle Bridge where Arlington Line and Main Line meet"
+
+    - id: "E013"
+      date: "2014-05-10"
+      location: "Panhandle Bridge Switch 3"
+      direction: "inbound"
+      work_type: "frog_replacement"
+      mileage_m: 985
+      description: "Replace frog at switch where Arlington Line comes into Main Line"
+
+    - id: "E024"
+      date: "2014-05-31"
+      location: "SHJ - Station Sq."
+      direction: "both"
+      work_type: "rail_concrete_replacement"
+      mileage_range_m: [357, 2327]
+      description: "Demo concrete, remove drains, pour concrete, remove/replace rail"
+
+    - id: "E101"
+      date: "2015-05-16"
+      location: "Panhandle Bridge Switch 3"
+      direction: "inbound"
+      work_type: "frog_closure_rail_replacement"
+      mileage_m: 985
+      description: "Replace frog and closure rails"
+
+    - id: "E103"
+      date: "2015-06-07"
+      location: "Panhandle Bridge Switch 5A"
+      direction: "inbound"
+      work_type: "point_stock_rail_replacement"
+      mileage_m: 985
+      description: "Replace point and straight stock rail"
+
+    - id: "E107"
+      date: "2015-06-20"
+      location: "Panhandle Switch 7"
+      direction: "inbound"
+      work_type: "stock_point_replacement"
+      mileage_m: 985
+      description: "Replace straight stock and point (Mt. Washington tunnel area)"
+
+    - id: "E119"
+      date: "2015-07-15"
+      location: "Wood St. Crossover - Panhandle Crossover"
+      direction: "inbound"
+      work_type: "frog_regauge"
+      mileage_range_m: [985, 2382]
+      description: "Regauge frog area of 1st Ave. Switch 7"
+
+    - id: "E151"
+      date: "2015-10-03"
+      location: "Station Sq. - Panhandle Crossovers"
+      direction: "inbound"
+      work_type: "expansion_joint_replacement"
+      mileage_range_m: [985, 2327]
+      description: "Replace expansion joint"
+
+    - id: "E154"
+      date: "2015-10-10"
+      location: "Station Sq. - Panhandle Crossovers"
+      direction: "inbound"
+      work_type: "expansion_joint_replacement"
+      mileage_range_m: [985, 2327]
+      description: "Replace expansion joint"
+
+    - id: "E158"
+      date: "2015-10-24"
+      location: "Station Square to Panhandle Crossover"
+      direction: "inbound"
+      work_type: "expansion_joint_replacement"
+      mileage_range_m: [985, 2327]
+      description: "Replace Expansion Joint on Inbound Track"
+
+  # Label logic (matching paper Sec 3.3)
+  label_logic:
+    positive: "passes within {label_time_window_days} days BEFORE maintenance date"
+    negative: "passes before the positive window"
+    exclude: "passes AFTER maintenance (classify separately or discard)"
+
+  work_type_groups:
+    # Group similar work types for sufficient sample size
+    switch_frog_point:           # localized defects at ~985m
+      - frog_replacement
+      - frog_closure_rail_replacement
+      - point_stock_rail_replacement
+      - stock_point_replacement
+      - frog_regauge
+    expansion_joint:             # corridor-level defects ~985-2327m
+      - expansion_joint_replacement
+    rail_concrete:               # corridor-level, ~357-2327m
+      - rail_concrete_replacement
+
+# ── Data Split ───────────────────────────────────────────────────────────────
+data_split:
+  strategy: "random"             # paper: random split (not by date/track/train)
+  train_ratio: 0.8
+  val_ratio: 0.2                 # paper has no separate test set
+  random_state: 42
+  cross_validation:
+    folds: 5
+    scoring: "accuracy"
+
+# ── Models ───────────────────────────────────────────────────────────────────
+models:
+  knn:
+    k_range: [1, 15]
+    metric: "euclidean"
+    weights: "distance"
+
+  logistic_regression:
+    penalty: "l2"
+    solver: "lbfgs"
+    max_iter: 1000
+    C_range: [0.01, 0.1, 0.5, 0.62, 1.0, 5.0, 10.0, 100.0]
+
+  svm:
+    kernel: "rbf"
+    C_range: [0.1, 1.0, 5.0, 10.0, 50.0, 100.0]
+    gamma_range: [0.001, 0.01, 0.1, 0.5, 1.0, "scale", "auto"]
+    probability: true
+
+  multi_label:
+    methods: ["binary_relevance", "chain_classifier", "label_powerset", "ml_knn"]
+    ml_knn_package: "scikit-multilearn"
+
+# ── Evaluation ───────────────────────────────────────────────────────────────
+evaluation:
+  binary_metrics: ["accuracy", "precision", "recall", "f1", "auc"]
+  multi_label_metrics: ["exact_match_ratio", "hamming_loss"]
+
+  # Paper reported values (for reference — different region/work types)
+  paper_reference:
+    knn_triaxial_test_acc: 0.76
+    knn_vertical_test_acc: 0.73
+    knn_transverse_test_acc: 0.74
+    chain_classifier_exact_match: 0.72
+
+# ── Experiment ───────────────────────────────────────────────────────────────
+experiment:
+  repeat_seeds: [42, 123, 456]   # paper doesn't report seeds; we add for robustness
+  track_lengths_m: [250, 500, 1000, 1500]  # paper Table 4 sensitivity analysis
+
+# ── Output ───────────────────────────────────────────────────────────────────
+output:
+  save_models: true
+  save_predictions: true
+  log_format: "csv"
