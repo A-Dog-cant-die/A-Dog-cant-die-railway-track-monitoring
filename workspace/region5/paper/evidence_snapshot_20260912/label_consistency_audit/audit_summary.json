@@ -1,0 +1,91 @@
+{
+  "status": "completed",
+  "audit_time_utc": "2026-09-12T04:23:43.088663+00:00",
+  "input_sha256_before": {
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "windows": "f8a5f06802a0d6b8b3a507159319f49f3afe9d569ae8e777a12fd120363a5ec1",
+    "events": "dae8ea5e5a0b2fcf9d95df33c2accb73e52594263fea163ec6af0a5244b43c5d",
+    "repro_script": "f97374d98402543f8e74a56e31c974f0b67b3994e976f3798fddc9eee9b70047",
+    "eval_script": "1cf598cddc0b396190602ea67d4a9bfa1018932659c0203643c143da82f137a1",
+    "build_labels_v2": "b953181af60a8ec26fa808e9abaad91fdc9380f821e0f61f112da7cfbdc02cbc"
+  },
+  "input_sha256_after": {
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "windows": "f8a5f06802a0d6b8b3a507159319f49f3afe9d569ae8e777a12fd120363a5ec1",
+    "events": "dae8ea5e5a0b2fcf9d95df33c2accb73e52594263fea163ec6af0a5244b43c5d",
+    "repro_script": "f97374d98402543f8e74a56e31c974f0b67b3994e976f3798fddc9eee9b70047",
+    "eval_script": "1cf598cddc0b396190602ea67d4a9bfa1018932659c0203643c143da82f137a1",
+    "build_labels_v2": "b953181af60a8ec26fa808e9abaad91fdc9380f821e0f61f112da7cfbdc02cbc"
+  },
+  "source_code_checks": {
+    "generator_uses_abs_days_le_60": true,
+    "generator_uses_plus_minus_75m": true,
+    "generator_deduplicates_pass_position": true,
+    "evaluation_feature_key_contains_pass_id": true,
+    "evaluation_target_key_contains_pass_id": true,
+    "evaluation_rounds_center_pos_to_0_1": true,
+    "evaluation_filters_tamping_after_loading_frozen_labels": true,
+    "build_v2_is_not_the_current_evaluation_input": true
+  },
+  "key_collision_checks": {
+    "features": {
+      "row_count": 112888,
+      "raw_key_duplicate_rows": 0,
+      "rounded_key_duplicate_rows": 0,
+      "rounded_key_groups_with_multiple_raw_positions": 0,
+      "rounded_key_unique_count": 112888
+    },
+    "windows": {
+      "row_count": 112888,
+      "raw_key_duplicate_rows": 0,
+      "rounded_key_duplicate_rows": 0,
+      "rounded_key_groups_with_multiple_raw_positions": 0,
+      "rounded_key_unique_count": 112888
+    },
+    "frozen_labels": {
+      "row_count": 36258,
+      "raw_key_duplicate_rows": 0,
+      "rounded_key_duplicate_rows": 0,
+      "rounded_key_groups_with_multiple_raw_positions": 0,
+      "rounded_key_unique_count": 36258
+    }
+  },
+  "label_comparison": {
+    "evaluated_window_count": 90687,
+    "actual_positive_count": 30449,
+    "first_match_positive_count": 30449,
+    "any_tamping_positive_count": 30449,
+    "actual_vs_first_mismatch_count": 0,
+    "actual_vs_any_tamping_mismatch_count": 0,
+    "first_vs_any_tamping_difference_count": 0,
+    "actual_positive_count_by_year": {
+      "2014": 16110,
+      "2015": 14339
+    }
+  },
+  "event_intersection": {
+    "all_candidate_event_ids": {
+      "2014_count": 44,
+      "2015_count": 11,
+      "intersection_count": 0,
+      "intersection_ids": []
+    },
+    "frozen_label_event_ids": {
+      "2014_count": 8,
+      "2015_count": 2,
+      "intersection_count": 0,
+      "intersection_ids": []
+    }
+  },
+  "reconstructed_event_match_rows": 224187,
+  "reconstructed_matched_window_count": 36258,
+  "multi_event_matched_window_count": 26957,
+  "label_difference_rows_written": 0,
+  "interpretation_boundary": {
+    "task_name": "maintenance-related state identification",
+    "pre_maintenance_prediction_verified": false,
+    "2015_status": "used in prior method development and diagnostic selection; not a pristine confirmation set"
+  }
+}

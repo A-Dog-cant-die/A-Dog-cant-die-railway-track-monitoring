@@ -1,0 +1,150 @@
+{
+  "status": "completed",
+  "protocol": "Region 5 2014->2015 position-history baseline; position key round(center_pos, 1); seen positions use 2014 positive proportion; unseen positions use global 2014 positive proportion",
+  "development_boundary": "2015 was used in prior method development and diagnostic selection; this split is not a pristine confirmation set",
+  "no_training": true,
+  "train_year": "2014",
+  "test_year": "2015",
+  "position_key_rule": "round(center_pos, 1)",
+  "train_window_count": 43074,
+  "test_window_count": 47613,
+  "test_pass_count": 221,
+  "train_positive_windows": 16110,
+  "train_negative_windows": 26964,
+  "test_positive_windows": 14339,
+  "test_negative_windows": 33274,
+  "train_global_positive_rate": 0.37400752193898873,
+  "train_unique_position_count": 3158,
+  "test_unique_position_count": 3251,
+  "test_seen_position_count": 2819,
+  "test_unseen_position_count": 432,
+  "unseen_score_rule": "global 2014 training positive rate",
+  "label_stats": {
+    "positive_windows": 30449,
+    "negative_windows": 82439,
+    "full_negative_windows": 82439,
+    "negative_sampling_triggered": false,
+    "tamping_label_keys_in_features": 30449
+  },
+  "global_metrics": {
+    "position_history": {
+      "average_precision": 0.6833205873969698,
+      "roc_auc": 0.8986405935768821
+    },
+    "raw": {
+      "average_precision": 0.4942599192094487,
+      "roc_auc": 0.6809427846215124
+    },
+    "raw_plus_pass_relative": {
+      "average_precision": 0.5132010415168525,
+      "roc_auc": 0.6758372482697003
+    }
+  },
+  "deltas_minus_position_history": {
+    "position_history": {
+      "average_precision": 0.0,
+      "roc_auc": 0.0
+    },
+    "raw": {
+      "average_precision": -0.1890606681875211,
+      "roc_auc": -0.21769780895536972
+    },
+    "raw_plus_pass_relative": {
+      "average_precision": -0.17011954588011724,
+      "roc_auc": -0.22280334530718182
+    }
+  },
+  "ranking_diagnostics": [
+    {
+      "negative_group": "both_class_passes",
+      "positive_source": "same_154_passes",
+      "negative_pass_count": 154,
+      "negative_window_count": 18861,
+      "positive_window_count": 14339,
+      "branch": "position_history",
+      "negative_score_higher_rate_tie_half": 0.015576491172999736
+    },
+    {
+      "negative_group": "both_class_passes",
+      "positive_source": "same_154_passes",
+      "negative_pass_count": 154,
+      "negative_window_count": 18861,
+      "positive_window_count": 14339,
+      "branch": "raw",
+      "negative_score_higher_rate_tie_half": 0.397895327920098
+    },
+    {
+      "negative_group": "both_class_passes",
+      "positive_source": "same_154_passes",
+      "negative_pass_count": 154,
+      "negative_window_count": 18861,
+      "positive_window_count": 14339,
+      "branch": "raw_plus_pass_relative",
+      "negative_score_higher_rate_tie_half": 0.3604398908966855
+    },
+    {
+      "negative_group": "all_negative_passes",
+      "positive_source": "all_positive_windows",
+      "negative_pass_count": 67,
+      "negative_window_count": 14413,
+      "positive_window_count": 14339,
+      "branch": "position_history",
+      "negative_score_higher_rate_tie_half": 0.2136158113722943
+    },
+    {
+      "negative_group": "all_negative_passes",
+      "positive_source": "all_positive_windows",
+      "negative_pass_count": 67,
+      "negative_window_count": 14413,
+      "positive_window_count": 14339,
+      "branch": "raw",
+      "negative_score_higher_rate_tie_half": 0.2158888506627927
+    },
+    {
+      "negative_group": "all_negative_passes",
+      "positive_source": "all_positive_windows",
+      "negative_pass_count": 67,
+      "negative_window_count": 14413,
+      "positive_window_count": 14339,
+      "branch": "raw_plus_pass_relative",
+      "negative_score_higher_rate_tie_half": 0.2766901144016935
+    }
+  ],
+  "coverage": [
+    {
+      "coverage_group": "seen_in_2014",
+      "unique_position_count": 2819,
+      "window_count": 46101,
+      "positive_windows": 14060,
+      "negative_windows": 32041,
+      "positive_rate": 0.3049825383397323
+    },
+    {
+      "coverage_group": "unseen_in_2014",
+      "unique_position_count": 432,
+      "window_count": 1512,
+      "positive_windows": 279,
+      "negative_windows": 1233,
+      "positive_rate": 0.18452380952380953
+    }
+  ],
+  "csv_recheck": {
+    "metrics_recomputed_from_saved_csv": true,
+    "probabilities_finite_and_bounded": true,
+    "rows_and_keys_match_before_save": true
+  },
+  "input_sha256_before": {
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "reference_predictions": "9b5fed99f190fc562a9ad5a0efd837c48e790c2ca309a583ac6be7b37fd1279d",
+    "reference_manifest": "320a5fc75b7ca3a6f34edba6617e20cc743c09408fd4ac4996314d1fb1aace05",
+    "reference_summary": "90816a94f7cc01b20dcede2d814a096e4cd359286117c8536398b990d53b9f13"
+  },
+  "input_sha256_after": {
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "reference_predictions": "9b5fed99f190fc562a9ad5a0efd837c48e790c2ca309a583ac6be7b37fd1279d",
+    "reference_manifest": "320a5fc75b7ca3a6f34edba6617e20cc743c09408fd4ac4996314d1fb1aace05",
+    "reference_summary": "90816a94f7cc01b20dcede2d814a096e4cd359286117c8536398b990d53b9f13"
+  }
+}

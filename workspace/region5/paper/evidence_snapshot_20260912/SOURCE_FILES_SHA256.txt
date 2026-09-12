@@ -1,0 +1,46 @@
+# Region 5 evidence snapshot source manifest
+# Snapshot SHA-256 values are computed from the files in this directory.
+# Source paths are repository-relative local paths under workspace/region5/experiments/results.
+# Full result directories and source data are not included in the GitHub archive.
+
+| Snapshot file | Source relative path | Run ID | Snapshot SHA-256 |
+|---|---|---|---|
+| `cross_year/summary.json` | `e8_region5_cross_year/run_20260912_110320/summary.json` | `run_20260912_110320` | `bee8c129e011e9bb8d758e8371e90d6cfcae5bc43d81672795a0083f6948a591` |
+| `cross_year/cross_year_report_zh.md` | `e8_region5_cross_year/run_20260912_110320/cross_year_report_zh.md` | `run_20260912_110320` | `1934eae5a1dace01ff11c641522b1773bca13ed83d60dbf693fc13cba8bb0c4a` |
+| `cross_year/audit_ap_aggregation_v002/audit_summary.json` | `e8_region5_cross_year/run_20260912_110320/audit_ap_aggregation_v002/audit_summary.json` | `run_20260912_110320` | `2bff8e55011d697f7c9a9cf41c7c7cbfc3a195b59d9f77f53c0c1058f3aedf7d` |
+| `cross_year/audit_ap_aggregation_v002/AUDIT_REPORT_CN.md` | `e8_region5_cross_year/run_20260912_110320/audit_ap_aggregation_v002/AUDIT_REPORT_CN.md` | `run_20260912_110320` | `b00dbb8f6b2218c58f27312a9e92c3725b1a18fdb8caa2b3d4bffdc6381195e2` |
+| `cross_year/audit_ap_aggregation_v002/aggregation_comparison.csv` | `e8_region5_cross_year/run_20260912_110320/audit_ap_aggregation_v002/aggregation_comparison.csv` | `run_20260912_110320` | `f1b26cbc3179614db675b8af470113e95214b71fe0841bb751149d40c1f118b2` |
+| `cross_year/audit_ap_aggregation_v002/pass_group_composition.csv` | `e8_region5_cross_year/run_20260912_110320/audit_ap_aggregation_v002/pass_group_composition.csv` | `run_20260912_110320` | `82c3eb5769793d9ba9624f7ee2e39762f4a86b0adc7791a15ae245171c925e07` |
+| `pass_only/summary.json` | `e8_region5_pass_only/run_20260912_114337/summary.json` | `run_20260912_114337` | `1c074c4c27ed660f8d3b562d23be49f0f870c335f5eec14643f18501ede6dec3` |
+| `pass_only/PASS_ONLY_REPORT_CN.md` | `e8_region5_pass_only/run_20260912_114337/PASS_ONLY_REPORT_CN.md` | `run_20260912_114337` | `a74619a88baecd8d1ab3911287727b4a4caf843bfc002e7436c8c28434a26081` |
+| `pass_only/ranking_diagnostics.csv` | `e8_region5_pass_only/run_20260912_114337/ranking_diagnostics.csv` | `run_20260912_114337` | `004ebcb4d15e659efc8fe7820b43a9d6095da5b937cf513a2c5b5fcf570aa52a` |
+| `pretransform_only/summary.json` | `e8_region5_pretransform_only/run_20260912_115146/summary.json` | `run_20260912_115146` | `14be90827b58bbd25564b9e99cbf03b73547610bdb984bb473a3f3f328973784` |
+| `pretransform_only/PRETRANSFORM_ONLY_REPORT_CN.md` | `e8_region5_pretransform_only/run_20260912_115146/PRETRANSFORM_ONLY_REPORT_CN.md` | `run_20260912_115146` | `df00c81e56750a3f08096a0a69ff0c5e00db288fff34e7b16495940ba7323148` |
+| `pretransform_only/ranking_diagnostics.csv` | `e8_region5_pretransform_only/run_20260912_115146/ranking_diagnostics.csv` | `run_20260912_115146` | `c4c43687eadbcfdcc1ecbd470184693ee7eb3e29a77faa2840142d8e06250b92` |
+| `label_task_audit/audit_summary.json` | `label_task_audit/run_20260912_120845/audit_summary.json` | `run_20260912_120845` | `06ef774819fade2fe32f953307d6bd28e61fa1b3a1d755ab0ed038b576402e16` |
+| `label_task_audit/AUDIT_REPORT_CN.md` | `label_task_audit/run_20260912_120845/AUDIT_REPORT_CN.md` | `run_20260912_120845` | `7707c1d11297c82a58743f542e5becadf895bd4b5febb8d338af58825b3fc932` |
+| `label_task_audit/positive_temporal_summary.csv` | `label_task_audit/run_20260912_120845/positive_temporal_summary.csv` | `run_20260912_120845` | `16c83a99d5990bbce6921c8483be8a1fbbf566f8e7453fcd9620a157e2569a97` |
+| `label_task_audit/event_overlap_summary.csv` | `label_task_audit/run_20260912_120845/event_overlap_summary.csv` | `run_20260912_120845` | `7c414a2bcb6c8cfebf1297eaf6eddc7ef9ad6f3f124f49ce15b714477833deb9` |
+| `label_task_audit/year_event_location_overlap.csv` | `label_task_audit/run_20260912_120845/year_event_location_overlap.csv` | `run_20260912_120845` | `201bb0b77add3587c7674c6fadafe8d9f6f63d7c5a6b76efdd2abe8e46e27e8d` |
+| `label_consistency_audit/audit_summary.json` | `label_consistency_audit/run_20260912_122338/audit_summary.json` | `run_20260912_122338` | `2b922e40a9f6611af3d43b93a0e5b0b72686c84b15d2d56bf38751696284d646` |
+| `label_consistency_audit/AUDIT_REPORT_CN.md` | `label_consistency_audit/run_20260912_122338/AUDIT_REPORT_CN.md` | `run_20260912_122338` | `4ebff95ac244bf8f07e09e81b813871d742ca5f45a2d95f8521def3db06bf1df` |
+| `raw_plus_pass_relative/summary.json` | `e8_region5_raw_plus_pass_relative/run_20260912_122826/summary.json` | `run_20260912_122826` | `2b2ec3828455942e848447fe1cb6ddb86d1a866805aff6709e7c561bfb6b664a` |
+| `raw_plus_pass_relative/RAW_PLUS_PASS_RELATIVE_REPORT_CN.md` | `e8_region5_raw_plus_pass_relative/run_20260912_122826/RAW_PLUS_PASS_RELATIVE_REPORT_CN.md` | `run_20260912_122826` | `fe9efa9c91eb2ed9677823db5697f29e7f81fbf72ddd252b6835d6155462a633` |
+| `raw_plus_pass_relative/ranking_diagnostics.csv` | `e8_region5_raw_plus_pass_relative/run_20260912_122826/ranking_diagnostics.csv` | `run_20260912_122826` | `7c546a229e1b2831fce0897334cc81cbe7bbb5633d6daa21cac7afce6cae8bcf` |
+| `seed_stability/summary.json` | `e8_region5_raw_relative_seed_stability/run_20260912_132311/summary.json` | `run_20260912_132311` | `90816a94f7cc01b20dcede2d814a096e4cd359286117c8536398b990d53b9f13` |
+| `seed_stability/STABILITY_REPORT_CN.md` | `e8_region5_raw_relative_seed_stability/run_20260912_132311/STABILITY_REPORT_CN.md` | `run_20260912_132311` | `7ac3f94203496eb157612f10910ec2b24089075dae8e3182257ca01dce970570` |
+| `seed_stability/per_seed_metrics.csv` | `e8_region5_raw_relative_seed_stability/run_20260912_132311/per_seed_metrics.csv` | `run_20260912_132311` | `99f1ad2fcf6106f35d757582396e63a9805f654220f3fa782816fa888e3e4804` |
+| `seed_stability/per_date_metrics.csv` | `e8_region5_raw_relative_seed_stability/run_20260912_132311/per_date_metrics.csv` | `run_20260912_132311` | `f5f8004cea3c40ff58d47457c608caad007c276fa2e1c04acd6e2d2df9af5384` |
+| `seed_stability/per_pass_metrics.csv` | `e8_region5_raw_relative_seed_stability/run_20260912_132311/per_pass_metrics.csv` | `run_20260912_132311` | `eb9a0b77ace070d7f9a4c1bba2f0a3957ce11fbcbf888a30b473e4eeda298787` |
+| `seed_stability/ranking_diagnostics.csv` | `e8_region5_raw_relative_seed_stability/run_20260912_132311/ranking_diagnostics.csv` | `run_20260912_132311` | `486c09c6040db5885a5a18c16996d6cde671ac2ea5dcec3d9b75a9be185c8ead` |
+| `position_history_baseline/summary.json` | `e8_region5_position_history_baseline/run_20260912_134319/summary.json` | `run_20260912_134319` | `818bc2dc440a33b264a5fb7b189aae0404a48f8f632db6526a5d2d6b5b8aac52` |
+| `position_history_baseline/POSITION_HISTORY_BASELINE_REPORT_CN.md` | `e8_region5_position_history_baseline/run_20260912_134319/POSITION_HISTORY_BASELINE_REPORT_CN.md` | `run_20260912_134319` | `6c8c673355948e305452d0a3f46099f718eae1b31bb386b316c7094d6e5dd058` |
+| `position_history_baseline/position_coverage.csv` | `e8_region5_position_history_baseline/run_20260912_134319/position_coverage.csv` | `run_20260912_134319` | `1912d1cd8b3f45e852dfc10c5034081d5f316bde1a515b0479d7ba484fa0fd5e` |
+| `position_history_baseline/ranking_diagnostics.csv` | `e8_region5_position_history_baseline/run_20260912_134319/ranking_diagnostics.csv` | `run_20260912_134319` | `9b38deda3b0a9b6e87e58d727e20cd1191b58497b063dfb931e1f7d610318e1c` |
+| `confirmation_data_inventory/audit_summary.json` | `confirmation_data_inventory/run_20260912_135327/audit_summary.json` | `run_20260912_135327` | `4636be87ac429b4aa017e9ce82ea5cf9f3808d3c0c535f8d673be63da1c8a7fd` |
+| `confirmation_data_inventory/CONFIRMATION_DATA_INVENTORY_CN.md` | `confirmation_data_inventory/run_20260912_135327/CONFIRMATION_DATA_INVENTORY_CN.md` | `run_20260912_135327` | `90fe96082d72c82877e021c39899dbde6eab8c04e49d49981d47b805262ba111` |
+| `confirmation_data_inventory/feature_label_year_table.csv` | `confirmation_data_inventory/run_20260912_135327/feature_label_year_table.csv` | `run_20260912_135327` | `bc586436d29dd8dc2a8a8bee953347d8ef5b9a113ebc633cab96bfc045f4f9e6` |
+| `confirmation_data_inventory/maintenance_event_year_table.csv` | `confirmation_data_inventory/run_20260912_135327/maintenance_event_year_table.csv` | `run_20260912_135327` | `8b74106d4b043d723ba1a3cfd840494e98989684a036b099d531b0f11636f1eb` |
+| `confirmation_data_inventory/position_overlap_with_2014.csv` | `confirmation_data_inventory/run_20260912_135327/position_overlap_with_2014.csv` | `run_20260912_135327` | `f0f7ec09fe17a242b3fe5389579861ee59af9004b0a5c6b0b6fb96c19061919a` |
+| `e8_lopo_25fold/summary.json` | `e8_region5_lopo/run_20260912_/summary.json` | `run_20260912_` | `5d01cfd589dd1a1daeb042f43498a389bd1937ab6f09b1915309dff33c3fa588` |
+| `e8_lopo_25fold/per_fold_metrics.csv` | `e8_region5_lopo/run_20260912_/per_fold_metrics.csv` | `run_20260912_` | `9a7e72706a0db97b04b79038f6c6398e8fc13b3b6480097d85e77a396b999b49` |

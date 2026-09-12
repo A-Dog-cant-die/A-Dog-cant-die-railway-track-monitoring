@@ -1,0 +1,52 @@
+{
+  "status": "completed",
+  "protocol": "Region 5 fixed 25-fold LOPO, full negatives, Raw vs fold-isolated normalization",
+  "completed_fold_count": 25,
+  "target_fold_count": 25,
+  "test_passes_in_order": [
+    "20140418_3_1_2",
+    "20140418_9_1_2",
+    "20140425_0_1_2",
+    "20140516_0_1_2",
+    "20140516_4_1_1",
+    "20140516_4_2_1",
+    "20140516_7_1_1",
+    "20140516_7_1_2",
+    "20140516_7_2_1",
+    "20140516_7_2_2",
+    "20140523_2_1_1",
+    "20140523_2_2_1",
+    "20140606_6_1_1",
+    "20140620_4_1_2",
+    "20140711_4_1_2",
+    "20140711_4_2_2",
+    "20140711_4_3_2",
+    "20140711_4_4_2",
+    "20140418_2_1_1",
+    "20140418_2_1_2",
+    "20140418_3_1_1",
+    "20140418_9_1_1",
+    "20140418_9_2_1",
+    "20140502_2_1_1",
+    "20140502_2_1_2"
+  ],
+  "primary_metric": "mean of per-fold average_precision values",
+  "raw_mean_ap": 0.9252476682481836,
+  "normalized_mean_ap": 0.9328653766508588,
+  "mean_delta_ap_normalized_minus_raw": 0.007617708402675008,
+  "raw_mean_roc_auc": 0.9202196981467117,
+  "normalized_mean_roc_auc": 0.9195273666971104,
+  "mean_delta_roc_auc_normalized_minus_raw": -0.0006923314496010913,
+  "ap_fold_counts": {
+    "improved": 13,
+    "tie": 0,
+    "declined": 12
+  },
+  "roc_auc_fold_counts": {
+    "improved": 12,
+    "tie": 0,
+    "declined": 13
+  },
+  "statistical_significance_test": "not performed by protocol",
+  "fold_table": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_lopo\\run_20260912_\\per_fold_metrics.csv"
+}
