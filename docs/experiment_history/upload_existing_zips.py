@@ -7,15 +7,17 @@ Manager in memory and are never printed or written to disk.
 import csv
 import hashlib
 import subprocess
+import time
 from pathlib import Path
 
 import requests
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 REPO = "A-Dog-cant-die/A-Dog-cant-die-railway-track-monitoring"
 TAG = "rail-experiment-history-20261016"
 API = f"https://api.github.com/repos/{REPO}"
 MANIFEST = Path(__file__).with_name("release_assets_20261016.csv")
+DIRECT_UPLOAD_LIMIT = 100_000_000
 
 
 def credential():
@@ -56,10 +58,21 @@ def asset_name(path):
 
 
 def api(session, method, path, **kwargs):
-    response = session.request(method, API + path, timeout=(30, 1800), **kwargs)
-    if response.status_code >= 400:
-        raise RuntimeError(f"GitHub {method} {path}: {response.status_code} {response.text[:350]}")
-    return response.json() if response.content else {}
+    for attempt in range(5):
+        try:
+            response = session.request(method, API + path, timeout=(30, 1800), **kwargs)
+        except requests.RequestException:
+            if attempt == 4:
+                raise
+            time.sleep(2 * (attempt + 1))
+            continue
+        if response.status_code in (429, 502, 503, 504) and attempt < 4:
+            time.sleep(2 * (attempt + 1))
+            continue
+        if response.status_code >= 400:
+            raise RuntimeError(f"GitHub {method} {path}: {response.status_code} {response.text[:350]}")
+        return response.json() if response.content else {}
+    raise RuntimeError("GitHub API retry exhausted")
 
 
 def main():
@@ -108,6 +121,9 @@ def main():
     assets = {a["name"]: a for a in api(session, "GET", f"/releases/{release_id}/assets?per_page=100")}
     for i, (path, record) in enumerate(zip(paths, records), 1):
         name = record["asset_name"]
+        if record["bytes"] > DIRECT_UPLOAD_LIMIT:
+            print(f"[{i}/{len(paths)}] defer parts {name} ({record['bytes'] / 1e6:.1f} MB)", flush=True)
+            continue
         existing = assets.get(name)
         if existing and existing["size"] == record["bytes"] and existing.get("digest") == "sha256:" + record["sha256"]:
             print(f"[{i}/{len(paths)}] verified {name}", flush=True)
@@ -139,8 +155,11 @@ def main():
             writer.writeheader()
             writer.writerows(records)
 
-    release = api(session, "PATCH", f"/releases/{release_id}", json={"draft": False})
-    print("published=" + release["html_url"], flush=True)
+    if all(r["remote_digest"] == "sha256:" + r["sha256"] for r in records):
+        release = api(session, "PATCH", f"/releases/{release_id}", json={"draft": False})
+        print("published=" + release["html_url"], flush=True)
+    else:
+        print("draft release awaiting large-file parts", flush=True)
 
 
 if __name__ == "__main__":

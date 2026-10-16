@@ -1,0 +1,28 @@
+{
+  "status": "passed_registration_not_data_admission",
+  "reviewed_utc": "2026-10-14T06:20:12.968905+00:00",
+  "qualified_pairs": 35,
+  "qualified_S_MF_profiles": 70,
+  "mandatory_profiles_after_overlap_deduplication": 82,
+  "retained_extra_RQ_profiles": 5,
+  "total_unique_profiles": 87,
+  "primary_full_budget_profiles": 87,
+  "unique_training_draws": 9,
+  "queue_rows": 783,
+  "future_classifier_context_fit_cap": 774,
+  "future_external_scaler_fit_cap": 324,
+  "future_explicit_fit_API_cap_derived": 1098,
+  "actual_new_fits": 0,
+  "confirmation_population": null,
+  "template_count": 13,
+  "empty_templates_validated": true,
+  "parameters_and_all_training_members_equal_v3": true,
+  "input_sha256": {
+    "freeze/CONFIRMATION_SCHEME_REGISTRY.csv": "e8e0bf2fee6102becb99364a2139cc2f3ad9893347420bb439392b75240497e3",
+    "freeze/CONFIRMATION_TRIAL_QUEUE.csv": "b4c2b60ff764e2aafee956991fc45739aae6e3659e0217da33b13eabbb6786e1",
+    "freeze/CONFIRMATION_PROTOCOL_PENDING.json": "4f072e93193ad3eb04fc68054e9e50ab02967593cbc891f259d18feeaa64372c",
+    "freeze/SNAPSHOT_SHA256.json": "743f206cb68bb81acd24967e5dc1b2485e2746fe989d5ca2ce9f5c63d0263946",
+    "templates/SCHEMA.json": "6f7231fabd9b78e010cd71db5f1e57136445cf20376ea025dca3024b0c88152d"
+  },
+  "review_script_sha256": "d16c4249618133fc04786074012896be94547153041678acae2cc494519dff8d"
+}

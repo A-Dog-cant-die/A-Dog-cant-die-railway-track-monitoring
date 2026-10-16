@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "created_utc": "2026-10-14T06:20:12.708432+00:00",
+  "candidate_rows": 48,
+  "unique_source_keys": 7476,
+  "candidate_links_recomputed_from_record_sets": 194135,
+  "development_scope_counts": [
+    455,
+    363,
+    112,
+    251
+  ],
+  "GPS_recheck_rows": 287,
+  "all_input_before_after_SHA_equal": true,
+  "qualified": 0,
+  "new_fits": 0,
+  "verification_code_sha256": "e9c85d50b4aaeefd79fad3e9872ab674e9cbd9e64e3a4438ce8e692968be1383",
+  "verified_output_SHA256": {
+    "all_type_record_event_links.csv.gz": "2af170f7ad2eccc6cee3502ae48394c07451ebfdb13e5b2985adbe68ff39290f",
+    "bounded_workspace_source_discovery.csv": "73a30f0a3c18e6cfa3c42ec6374eb2c30456bf859412eff8d3380c93e384053f",
+    "candidate_data_eligibility.csv": "427a4cea19e42b7c30347841095ef3c574cfbb84f4cc4acc466de9608e314d84",
+    "candidate_record_evidence.csv.gz": "0be6b31519388f194e331833a504a438e993835206ca75b4f4c63ce55efd5f96",
+    "current_raw_name_size_counts.csv": "a9c7ea3ac966f672af556d048125eaa7602ffe386497d81cd5a5675e83c45c00",
+    "current_raw_name_size_inventory.csv": "2718892fadfe5a0fbc51301c3f8b13ce39e09beb6b29a4abf42e9be8903ecd70",
+    "development_reference_scopes.json": "cc724a0705f9efae78741530532ad62ba547ce0c2893831d78107ae2952aa39c",
+    "input_anchor_checks.csv": "d652f7044ff4ed389485921fe7d98e1120a923b19b9ea5e4142a8c7997b39c23",
+    "INPUT_SHA256_BEFORE_AFTER.json": "10319a1b542c5511edb0917cb3183f7e3521cf074929219f031da15f270d8b55",
+    "MISSING_MATERIALS.csv": "c38bad369c062bc03ad1b0402ae267db14c7bef56c62ac88d9497111503272e1",
+    "new_candidate_GPS_payload_recheck.csv": "5f0562f9984110689784c38a5f5425712267ffb60e45d8715f41f6af88ab3067",
+    "QUALIFICATION_RECEIPT.json": "f0d0cf5031708790f34c5f74567ded3552a6e701c5e4002f510fed380689e74e",
+    "QUALIFICATION_REPORT_CN.md": "e9b1b9265463cf1bd7428238f3de4ca831c3fd5829d83b0ef74c4518fe7cb170",
+    "qualification_run.log": "a44ff6ed90cf35ab42c4df9ba0e5ba332385fe0026413c958dea55f3081c14e4",
+    "raw_event_registry_all_types.csv": "8c031a53707880a4056f84204ac39c3d89bad2bcc52f60405e1f0e81c53ce08f",
+    "raw_log_coverage.csv": "289902b6dbac4ab3013a36aa899fb2cafe36058659d069ff8224eb4d5ce69b14",
+    "raw_payload_name_size_changes.csv": "a71fcb04fd4c058b7049881c9a5ce68d2558f2ac2d02b658146927d3b0866bf1",
+    "records_with_missing_actual_date.csv": "bd27f906072edb8d2465ebc64eb9bc1d53ca2f2bc312e5d8aebce8a77f2f4a89",
+    "required_schedule_coverage_boundaries.csv": "51f0b5065ede5411815d69345a2a97d8456bd5e453b0a415f50447b93eeb7e40",
+    "sensor_and_metadata_compatibility.csv": "2ba26520f801f756f77638b33185c7303f95c7772679e9949b4d70e32b051438"
+  }
+}
