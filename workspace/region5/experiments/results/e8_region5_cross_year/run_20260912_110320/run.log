@@ -1,0 +1,34 @@
+[1/7] loading Region 5 inputs
+[2/7] fixed split: train_year=2014 train=43074 test_year=2015 test=47613 test_pos_rate=0.301157246970
+[3/7] fitting Raw branch
+[4/7] fitting 2014-only normalization branch
+[5/7] reloading prediction CSV and recomputing metrics
+[6/7] outputs saved and independently verified
+{
+  "raw": {
+    "average_precision": 0.4942599192094487,
+    "roc_auc": 0.6809427846215124,
+    "prediction_count": 47613,
+    "prediction_min": 9.343377314507961e-06,
+    "prediction_max": 0.9981472492218018
+  },
+  "normalized": {
+    "average_precision": 0.462989573738669,
+    "roc_auc": 0.6435850136417381,
+    "prediction_count": 47613,
+    "prediction_min": 0.00024086874327622354,
+    "prediction_max": 0.9959871172904968
+  },
+  "delta_normalized_minus_raw": {
+    "average_precision": -0.03127034547077967,
+    "roc_auc": -0.03735777097977422
+  },
+  "test_window_count": 47613,
+  "test_pass_count": 221,
+  "per_pass_metric_eligible_count": 154,
+  "per_pass_single_class_count": 67,
+  "train_location_coverage": 1.0,
+  "test_location_coverage": 0.8671178099046447,
+  "output_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_cross_year\\run_20260912_110320"
+}
+[7/7] cross-year paired evaluation completed; stopping at review node

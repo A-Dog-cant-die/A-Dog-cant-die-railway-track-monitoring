@@ -1,0 +1,232 @@
+{
+  "iforest": {
+    "fault_types": {
+      "expansion_joint_replacement": {
+        "n_pos": 110,
+        "n_neg": 1221,
+        "pr_auc": 0.07874802021389984,
+        "roc_auc": 0.5119574119574118,
+        "prevalence": 0.08264462809917356
+      },
+      "frog_replacement": {
+        "n_pos": 12,
+        "n_neg": 1221,
+        "pr_auc": 0.07614810788611556,
+        "roc_auc": 0.932022932022932,
+        "prevalence": 0.009732360097323601
+      },
+      "point_replacement": {
+        "n_pos": 17,
+        "n_neg": 1221,
+        "pr_auc": 0.014689156535987607,
+        "roc_auc": 0.5479597244303127,
+        "prevalence": 0.013731825525040387
+      },
+      "rail_concrete_replacement": {
+        "n_pos": 5,
+        "n_neg": 1221,
+        "pr_auc": 0.02605621674156277,
+        "roc_auc": 0.9128583128583128,
+        "prevalence": 0.004078303425774877
+      }
+    },
+    "events": {
+      "frog_replacement/E001": {
+        "fault_type": "frog_replacement",
+        "event": "E001",
+        "n_pos": 4,
+        "mean_score": -0.059880477719573444,
+        "mean_normal": -0.17781948639912043,
+        "cohens_d": 2.2098319224279934,
+        "pr_auc": 0.016432056971599194
+      },
+      "frog_replacement/E013": {
+        "fault_type": "frog_replacement",
+        "event": "E013",
+        "n_pos": 8,
+        "mean_score": 0.018436022379506506,
+        "mean_normal": -0.17781948639912043,
+        "cohens_d": 3.482189187952198,
+        "pr_auc": 0.08064746039272606
+      },
+      "rail_concrete_replacement/E024": {
+        "fault_type": "rail_concrete_replacement",
+        "event": "E024",
+        "n_pos": 5,
+        "mean_score": -0.033743411793235964,
+        "mean_normal": -0.17781948639912043,
+        "cohens_d": 2.67941839778132,
+        "pr_auc": 0.02605621674156277
+      },
+      "point_replacement/E101": {
+        "fault_type": "point_replacement",
+        "event": "E101",
+        "n_pos": 9,
+        "mean_score": -0.2067197511733785,
+        "mean_normal": -0.17781948639912043,
+        "cohens_d": -0.541465112173548,
+        "pr_auc": 0.007902072450503776
+      },
+      "point_replacement/E103": {
+        "fault_type": "point_replacement",
+        "event": "E103",
+        "n_pos": 4,
+        "mean_score": -0.21469779014398171,
+        "mean_normal": -0.17781948639912043,
+        "cohens_d": -0.6934597377691328,
+        "pr_auc": 0.0032393488463003136
+      },
+      "point_replacement/E107": {
+        "fault_type": "point_replacement",
+        "event": "E107",
+        "n_pos": 4,
+        "mean_score": -0.17482119165108717,
+        "mean_normal": -0.17781948639912043,
+        "cohens_d": 0.056253929592228046,
+        "pr_auc": 0.00861115673287402
+      },
+      "expansion_joint_replacement/E151": {
+        "fault_type": "expansion_joint_replacement",
+        "event": "E151",
+        "n_pos": 68,
+        "mean_score": -0.20094993213686607,
+        "mean_normal": -0.17781948639912043,
+        "cohens_d": -0.4267929449139162,
+        "pr_auc": 0.058249119198278035
+      },
+      "expansion_joint_replacement/E154": {
+        "fault_type": "expansion_joint_replacement",
+        "event": "E154",
+        "n_pos": 20,
+        "mean_score": -0.2047201738871879,
+        "mean_normal": -0.17781948639912043,
+        "cohens_d": -0.5003721487662061,
+        "pr_auc": 0.01639862956425507
+      },
+      "expansion_joint_replacement/E158": {
+        "fault_type": "expansion_joint_replacement",
+        "event": "E158",
+        "n_pos": 22,
+        "mean_score": -0.21843154832021583,
+        "mean_normal": -0.17781948639912043,
+        "cohens_d": -0.7581784070104252,
+        "pr_auc": 0.01249320800829651
+      }
+    }
+  },
+  "mahalanobis": {
+    "fault_types": {
+      "expansion_joint_replacement": {
+        "n_pos": 110,
+        "n_neg": 1221,
+        "pr_auc": 0.0651155916756162,
+        "roc_auc": 0.4177723177723177,
+        "prevalence": 0.08264462809917356
+      },
+      "frog_replacement": {
+        "n_pos": 12,
+        "n_neg": 1221,
+        "pr_auc": 0.06480155443463548,
+        "roc_auc": 0.9294976794976795,
+        "prevalence": 0.009732360097323601
+      },
+      "point_replacement": {
+        "n_pos": 17,
+        "n_neg": 1221,
+        "pr_auc": 0.01697819357154816,
+        "roc_auc": 0.5938237702943585,
+        "prevalence": 0.013731825525040387
+      },
+      "rail_concrete_replacement": {
+        "n_pos": 5,
+        "n_neg": 1221,
+        "pr_auc": 0.04156936610666883,
+        "roc_auc": 0.9297297297297297,
+        "prevalence": 0.004078303425774877
+      }
+    },
+    "events": {
+      "frog_replacement/E001": {
+        "fault_type": "frog_replacement",
+        "event": "E001",
+        "n_pos": 4,
+        "mean_score": 38976196.85284057,
+        "mean_normal": 110518241.79534878,
+        "cohens_d": -0.1565904205182069,
+        "pr_auc": 0.02024219035052123
+      },
+      "frog_replacement/E013": {
+        "fault_type": "frog_replacement",
+        "event": "E013",
+        "n_pos": 8,
+        "mean_score": 361763829.24613523,
+        "mean_normal": 110518241.79534878,
+        "cohens_d": 0.408646471936425,
+        "pr_auc": 0.05653417579163845
+      },
+      "rail_concrete_replacement/E024": {
+        "fault_type": "rail_concrete_replacement",
+        "event": "E024",
+        "n_pos": 5,
+        "mean_score": 919547288.6939249,
+        "mean_normal": 110518241.79534878,
+        "cohens_d": 0.8525683083506664,
+        "pr_auc": 0.04156936610666883
+      },
+      "point_replacement/E101": {
+        "fault_type": "point_replacement",
+        "event": "E101",
+        "n_pos": 9,
+        "mean_score": 8194.121544049607,
+        "mean_normal": 110518241.79534878,
+        "cohens_d": -0.2419081930750169,
+        "pr_auc": 0.008114339142463744
+      },
+      "point_replacement/E103": {
+        "fault_type": "point_replacement",
+        "event": "E103",
+        "n_pos": 4,
+        "mean_score": 8927.12437128605,
+        "mean_normal": 110518241.79534878,
+        "cohens_d": -0.2419065885258399,
+        "pr_auc": 0.004959719671855738
+      },
+      "point_replacement/E107": {
+        "fault_type": "point_replacement",
+        "event": "E107",
+        "n_pos": 4,
+        "mean_score": 17826.775581761452,
+        "mean_normal": 110518241.79534878,
+        "cohens_d": -0.24188710704854052,
+        "pr_auc": 0.00772405398826391
+      },
+      "expansion_joint_replacement/E151": {
+        "fault_type": "expansion_joint_replacement",
+        "event": "E151",
+        "n_pos": 68,
+        "mean_score": 6718.632725271957,
+        "mean_normal": 110518241.79534878,
+        "cohens_d": -0.24191142294461018,
+        "pr_auc": 0.04682396682408804
+      },
+      "expansion_joint_replacement/E154": {
+        "fault_type": "expansion_joint_replacement",
+        "event": "E154",
+        "n_pos": 20,
+        "mean_score": 2214.4569902967773,
+        "mean_normal": 110518241.79534878,
+        "cohens_d": -0.24192128265927662,
+        "pr_auc": 0.010139871928799116
+      },
+      "expansion_joint_replacement/E158": {
+        "fault_type": "expansion_joint_replacement",
+        "event": "E158",
+        "n_pos": 22,
+        "mean_score": 4792.589280449563,
+        "mean_normal": 110518241.79534878,
+        "cohens_d": -0.24191563908625957,
+        "pr_auc": 0.014250344678455113
+      }
+    }
+  }
+}

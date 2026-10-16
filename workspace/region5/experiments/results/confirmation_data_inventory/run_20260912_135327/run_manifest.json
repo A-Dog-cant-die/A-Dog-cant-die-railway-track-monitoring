@@ -1,0 +1,55 @@
+{
+  "status": "completed",
+  "run_id": "run_20260912_135327",
+  "started_utc": "2026-09-12T05:53:27.881825+00:00",
+  "protocol": "Read-only Region 5 confirmation-data inventory; no predictions, metrics, model artifacts, training, or label modification",
+  "input_files": {
+    "features": "D:\\RAILWAY\\workspace\\region5\\data_processed\\features_region5_cochlear_v3.parquet",
+    "labels": "D:\\RAILWAY\\workspace\\region5\\data_processed\\labels_strict60_region5.csv",
+    "maintenance_events": "D:\\RAILWAY\\railwaydata\\maintenance_event_spatial_candidates_all.csv",
+    "rigor_review": "D:\\RAILWAY\\workspace\\region5\\experiments\\RIGOR_REVIEW.md",
+    "experiment_log": "D:\\RAILWAY\\workspace\\region5\\experiments\\EXPERIMENT_LOG.md"
+  },
+  "output_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\confirmation_data_inventory\\run_20260912_135327",
+  "software_versions": {
+    "python": "3.9.21",
+    "numpy": "1.26.0",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "xgboost": "2.0.3"
+  },
+  "git": {
+    "head": "fd918427d0998242f6e69cccfac4c6d025ed8f07",
+    "status_short": "M region5/src/noise_module.py\n?? region5/src/audit_cross_year_ap_aggregation.py\n?? region5/src/audit_region5_confirmation_data_inventory.py\n?? region5/src/audit_region5_label_consistency.py\n?? region5/src/audit_region5_position_history_baseline.py\n?? region5/src/audit_region5_strict60_task_definition.py\n?? region5/src/eval_noise_region5_cross_year.py\n?? region5/src/eval_noise_region5_lopo.py\n?? region5/src/eval_noise_region5_pass_only.py\n?? region5/src/eval_noise_region5_pretransform_only.py\n?? region5/src/eval_noise_region5_raw_plus_pass_relative.py\n?? region5/src/eval_noise_region5_raw_relative_seed_stability.py\n?? region5/src/eval_noise_single_fold.py\n?? region5/src/test_noise_normalizer_isolation.py"
+  },
+  "input_sha256_before": {
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "maintenance_events": "dae8ea5e5a0b2fcf9d95df33c2accb73e52594263fea163ec6af0a5244b43c5d",
+    "rigor_review": "fa3d2034eaf8b6f48f8838b740cdfa44c8b0988cac9f64914d48c48b2a308263",
+    "experiment_log": "9a22d5ea30f40d1e963a3d53440fa4b8d8081ec48d0eaf2591ead779a4c73a00"
+  },
+  "code_sha256": {
+    "audit_region5_confirmation_data_inventory.py": "78edb5529c569c82a3a8beea92ba020e2a8eccf1c1f22503b1c674eb768d2e5e",
+    "eval_noise_single_fold.py": "1f2a83e976d98f1099dac5331e04e73a75d365cdbf6bfb13d866bb92b6f6cbe0",
+    "eval_noise_module.py": "1cf598cddc0b396190602ea67d4a9bfa1018932659c0203643c143da82f137a1",
+    "noise_module.py": "21cf4fe83abf39fa552e26756977db83550fb7307dd31c0c18a3605cdd5819db"
+  },
+  "finished_utc": "2026-09-12T05:53:32.592075+00:00",
+  "elapsed_seconds": 4.712796926498413,
+  "input_sha256_after": {
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "maintenance_events": "dae8ea5e5a0b2fcf9d95df33c2accb73e52594263fea163ec6af0a5244b43c5d",
+    "rigor_review": "fa3d2034eaf8b6f48f8838b740cdfa44c8b0988cac9f64914d48c48b2a308263",
+    "experiment_log": "9a22d5ea30f40d1e963a3d53440fa4b8d8081ec48d0eaf2591ead779a4c73a00"
+  },
+  "outputs": {
+    "audit_summary_json": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\confirmation_data_inventory\\run_20260912_135327\\audit_summary.json",
+    "feature_label_year_table_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\confirmation_data_inventory\\run_20260912_135327\\feature_label_year_table.csv",
+    "maintenance_event_year_table_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\confirmation_data_inventory\\run_20260912_135327\\maintenance_event_year_table.csv",
+    "position_overlap_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\confirmation_data_inventory\\run_20260912_135327\\position_overlap_with_2014.csv",
+    "report_markdown": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\confirmation_data_inventory\\run_20260912_135327\\CONFIRMATION_DATA_INVENTORY_CN.md",
+    "run_log": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\confirmation_data_inventory\\run_20260912_135327\\run.log"
+  }
+}

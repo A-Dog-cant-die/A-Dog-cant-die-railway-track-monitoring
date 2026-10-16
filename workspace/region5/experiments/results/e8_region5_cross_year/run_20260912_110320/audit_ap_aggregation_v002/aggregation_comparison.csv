@@ -1,0 +1,4 @@
+aggregation,description_cn,aggregation_method,pass_count,window_count,positive_windows,negative_windows,positive_rate,raw_ap,normalized_ap,delta_normalized_minus_raw,direction
+A,全部221趟·全部窗口合并,pooled_window_AP,221,47613,14339,33274,0.30115724697036522,0.49425991920944867,0.462989573738669,-0.03127034547077967,负向（归一化 AP 低于 Raw）
+B,双类154趟·全部窗口合并,pooled_window_AP,154,33200,14339,18861,0.43189759036144576,0.55068703057717339,0.63727544250021095,0.086588411923037567,正向（归一化 AP 高于 Raw）
+C,双类154趟·逐趟AP等权均值,mean_of_per_pass_AP,154,33200,14339,18861,0.43189759036144576,0.5675302984621079,0.68113190874152207,0.11360161027941418,正向（归一化 AP 高于 Raw）

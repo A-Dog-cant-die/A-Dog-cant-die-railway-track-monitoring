@@ -1,0 +1,92 @@
+[
+  {
+    "draw_id": "b010_r2",
+    "branch": "PARALLEL",
+    "receipt": "reference/trials/FR_000.json"
+  },
+  {
+    "draw_id": "b010_r3",
+    "branch": "PARALLEL",
+    "receipt": "reference/trials/FR_003.json"
+  },
+  {
+    "draw_id": "b025_r1",
+    "branch": "PARALLEL",
+    "receipt": "reference/trials/FR_006.json"
+  },
+  {
+    "draw_id": "b025_r2",
+    "branch": "PARALLEL",
+    "receipt": "reference/trials/FR_009.json"
+  },
+  {
+    "draw_id": "b025_r3",
+    "branch": "PARALLEL",
+    "receipt": "reference/trials/FR_012.json"
+  },
+  {
+    "draw_id": "b050_r1",
+    "branch": "PARALLEL",
+    "receipt": "reference/trials/FR_015.json"
+  },
+  {
+    "draw_id": "b050_r2",
+    "branch": "PARALLEL",
+    "receipt": "reference/trials/FR_018.json"
+  },
+  {
+    "draw_id": "b050_r3",
+    "branch": "PARALLEL",
+    "receipt": "reference/trials/FR_021.json"
+  },
+  {
+    "draw_id": "b100_r1",
+    "branch": "PARALLEL",
+    "receipt": "reference/trials/FR_024.json"
+  },
+  {
+    "draw_id": "b010_r2",
+    "branch": "RAW",
+    "receipt": "reference/trials/FR_027.json"
+  },
+  {
+    "draw_id": "b010_r3",
+    "branch": "RAW",
+    "receipt": "reference/trials/FR_029.json"
+  },
+  {
+    "draw_id": "b025_r1",
+    "branch": "RAW",
+    "receipt": "reference/trials/FR_031.json"
+  },
+  {
+    "draw_id": "b025_r2",
+    "branch": "RAW",
+    "receipt": "reference/trials/FR_033.json"
+  },
+  {
+    "draw_id": "b025_r3",
+    "branch": "RAW",
+    "receipt": "reference/trials/FR_035.json"
+  },
+  {
+    "draw_id": "b050_r1",
+    "branch": "RAW",
+    "receipt": "reference/trials/FR_037.json"
+  },
+  {
+    "draw_id": "b050_r2",
+    "branch": "RAW",
+    "receipt": "reference/trials/FR_039.json"
+  },
+  {
+    "draw_id": "b050_r3",
+    "branch": "RAW",
+    "receipt": "reference/trials/FR_041.json"
+  },
+  {
+    "draw_id": "b100_r1",
+    "branch": "RAW",
+    "receipt": "reference/trials/FR_043.json"
+  }
+]

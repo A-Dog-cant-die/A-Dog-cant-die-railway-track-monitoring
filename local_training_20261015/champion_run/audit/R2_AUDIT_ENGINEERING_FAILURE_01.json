@@ -1,0 +1,8 @@
+{
+ "stage":"synthetic_contract_audit",
+ "status":"corrected_array_reduction_order_assertion",
+ "error":"array_equal of mean/std against unselected array failed at floating point roundoff",
+ "correction":"Reconstruct the same retained-column layout before exact mean/std comparison; transformation still compared independently to tolerance 1e-12.",
+ "actual_optimizer_calls":0,
+ "experiment_files_modified":0
+}

@@ -1,0 +1,68 @@
+{
+  "benchmark": "multi_scale_windows",
+  "timestamp": "2026-07-30T09:52:40.208367",
+  "parameters": {
+    "max_passes": 100,
+    "scales_m": [
+      250,
+      125,
+      50
+    ],
+    "averaging_window_m": 25,
+    "sliding_step_m": 25,
+    "sampling_rate_hz": 6400,
+    "min_gps_points": 100,
+    "min_gps_per_window": 5
+  },
+  "results": {
+    "processed_pass_count": 13,
+    "skipped_pass_count": 0,
+    "failed_passes": [],
+    "failed_pass_details": [],
+    "total_windows_generated": {
+      "50": 533,
+      "125": 494,
+      "250": 429
+    },
+    "avg_windows_per_pass": {
+      "50": 41.0,
+      "125": 38.0,
+      "250": 33.0
+    },
+    "windows_with_low_gps_count": {
+      "50": 276,
+      "125": 19,
+      "250": 7
+    },
+    "avg_time_per_pass_seconds": 1.22,
+    "std_time_per_pass_seconds": 0.1
+  },
+  "top5_passes_by_windows": [
+    {
+      "pass_id": "20160519_2",
+      "windows_count": 133
+    },
+    {
+      "pass_id": "20160324_5",
+      "windows_count": 127
+    },
+    {
+      "pass_id": "20160408_1",
+      "windows_count": 127
+    },
+    {
+      "pass_id": "20160414_3",
+      "windows_count": 124
+    },
+    {
+      "pass_id": "20160505_1",
+      "windows_count": 124
+    }
+  ],
+  "outputs": {
+    "master_manifest": "d:\\RAILWAY\\workspace\\region2\\data_processed\\manifest_windows_benchmark_multiscale.csv",
+    "per_pass_dir": "d:\\RAILWAY\\workspace\\region2\\data_processed\\windows_benchmark_multiscale",
+    "plots_dir": "d:\\RAILWAY\\workspace\\region2\\experiments\\plots_benchmark_multiscale",
+    "summary_json": "d:\\RAILWAY\\workspace\\region2\\experiments\\reports\\data_prep_benchmark_multiscale_summary.json"
+  }
+}

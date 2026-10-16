@@ -1,0 +1,140 @@
+2026-07-30 16:30:00,195 [INFO] ============================================================
+2026-07-30 16:30:00,195 [INFO] LOPO VALIDATION ¡ª 2026-07-30T16:30:00.195812
+2026-07-30 16:30:01,452 [INFO] ==================================================
+2026-07-30 16:30:01,452 [INFO] LOPO: frog_replacement
+2026-07-30 16:30:01,498 [INFO]   Pos: 12w from 2 passes: ['20140411_1', '20140502_1']
+2026-07-30 16:30:01,498 [INFO]   Neg: 36w from 23 passes
+2026-07-30 16:30:01,498 [INFO]   Total: 48 samples, 25 unique passes
+2026-07-30 16:30:02,356 [INFO]     20131121_2 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:02,523 [INFO]     20131121_2 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:03,141 [INFO]     20131227_2 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:03,295 [INFO]     20131227_2 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:04,051 [INFO]     20140411_1 | RandomForest: PR-AUC=nan, pos_test=8, pos_correct=0
+2026-07-30 16:30:04,161 [INFO]     20140411_1 | XGBoost: PR-AUC=nan, pos_test=8, pos_correct=0
+2026-07-30 16:30:05,211 [INFO]     20140502_1 | RandomForest: PR-AUC=nan, pos_test=4, pos_correct=0
+2026-07-30 16:30:05,297 [INFO]     20140502_1 | XGBoost: PR-AUC=nan, pos_test=4, pos_correct=0
+2026-07-30 16:30:06,274 [INFO]     20140530_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:06,406 [INFO]     20140530_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:07,250 [INFO]     20140606_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:07,327 [INFO]     20140606_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:08,225 [INFO]     20140613_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:08,341 [INFO]     20140613_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:09,249 [INFO]     20140613_3 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:09,358 [INFO]     20140613_3 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:10,355 [INFO]     20150313_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:10,459 [INFO]     20150313_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:11,343 [INFO]     20150507_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:11,457 [INFO]     20150507_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:12,440 [INFO]     20150522_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:12,533 [INFO]     20150522_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:13,404 [INFO]     20150730_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:13,497 [INFO]     20150730_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:14,527 [INFO]     20151029_2 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:14,626 [INFO]     20151029_2 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:15,542 [INFO]     20151203_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:15,667 [INFO]     20151203_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:16,580 [INFO]     20160105_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:16,693 [INFO]     20160105_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:17,589 [INFO]     20160105_3 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:17,679 [INFO]     20160105_3 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:18,709 [INFO]     20160105_5 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:18,820 [INFO]     20160105_5 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:19,735 [INFO]     20160324_5 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:19,834 [INFO]     20160324_5 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:20,880 [INFO]     20160408_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:20,957 [INFO]     20160408_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:21,781 [INFO]     20160408_2 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:21,882 [INFO]     20160408_2 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:22,996 [INFO]     20160414_2 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:23,078 [INFO]     20160414_2 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:23,976 [INFO]     20160414_3 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:24,065 [INFO]     20160414_3 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:25,042 [INFO]     20160414_8 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:25,125 [INFO]     20160414_8 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:25,985 [INFO]     20160414_9 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:26,079 [INFO]     20160414_9 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:26,964 [INFO]     20160505_3 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:27,047 [INFO]     20160505_3 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:27,053 [INFO] ==================================================
+2026-07-30 16:30:27,053 [INFO] LOPO: point_replacement
+2026-07-30 16:30:27,061 [INFO]   Pos: 17w from 4 passes: ['20150313_1', '20150507_1', '20150522_1', '20150611_1']
+2026-07-30 16:30:27,061 [INFO]   Neg: 51w from 28 passes
+2026-07-30 16:30:27,061 [INFO]   Total: 68 samples, 32 unique passes
+2026-07-30 16:30:27,874 [INFO]     20131121_2 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:27,972 [INFO]     20131121_2 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:28,925 [INFO]     20131227_2 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:29,026 [INFO]     20131227_2 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:29,906 [INFO]     20140502_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:29,989 [INFO]     20140502_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:31,054 [INFO]     20140530_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:31,175 [INFO]     20140530_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:32,083 [INFO]     20140606_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:32,175 [INFO]     20140606_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:33,202 [INFO]     20140613_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:33,286 [INFO]     20140613_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:34,088 [INFO]     20140613_3 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:34,197 [INFO]     20140613_3 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:35,233 [INFO]     20150313_1 | RandomForest: PR-AUC=nan, pos_test=5, pos_correct=2
+2026-07-30 16:30:35,318 [INFO]     20150313_1 | XGBoost: PR-AUC=nan, pos_test=5, pos_correct=0
+2026-07-30 16:30:36,291 [INFO]     20150507_1 | RandomForest: PR-AUC=nan, pos_test=4, pos_correct=0
+2026-07-30 16:30:36,384 [INFO]     20150507_1 | XGBoost: PR-AUC=nan, pos_test=4, pos_correct=0
+2026-07-30 16:30:37,382 [INFO]     20150522_1 | RandomForest: PR-AUC=nan, pos_test=4, pos_correct=0
+2026-07-30 16:30:37,516 [INFO]     20150522_1 | XGBoost: PR-AUC=nan, pos_test=4, pos_correct=4
+2026-07-30 16:30:38,428 [INFO]     20150611_1 | RandomForest: PR-AUC=nan, pos_test=4, pos_correct=0
+2026-07-30 16:30:38,518 [INFO]     20150611_1 | XGBoost: PR-AUC=nan, pos_test=4, pos_correct=0
+2026-07-30 16:30:39,516 [INFO]     20150730_2 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:39,613 [INFO]     20150730_2 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:40,519 [INFO]     20151008_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:40,606 [INFO]     20151008_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:41,634 [INFO]     20151029_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:41,735 [INFO]     20151029_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:42,553 [INFO]     20151029_2 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:42,650 [INFO]     20151029_2 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:43,649 [INFO]     20151203_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:43,752 [INFO]     20151203_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:44,662 [INFO]     20160105_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:44,755 [INFO]     20160105_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:45,630 [INFO]     20160105_2 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:45,748 [INFO]     20160105_2 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:46,646 [INFO]     20160105_3 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:46,762 [INFO]     20160105_3 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:47,717 [INFO]     20160105_4 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:47,845 [INFO]     20160105_4 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:48,693 [INFO]     20160105_5 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:48,792 [INFO]     20160105_5 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:49,702 [INFO]     20160105_6 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:49,798 [INFO]     20160105_6 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:50,735 [INFO]     20160324_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:50,840 [INFO]     20160324_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:51,829 [INFO]     20160324_5 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:51,933 [INFO]     20160324_5 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:52,782 [INFO]     20160408_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:52,877 [INFO]     20160408_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:53,817 [INFO]     20160408_2 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:53,913 [INFO]     20160408_2 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:54,796 [INFO]     20160414_2 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:54,891 [INFO]     20160414_2 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:55,846 [INFO]     20160414_3 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:55,940 [INFO]     20160414_3 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:56,833 [INFO]     20160414_8 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:56,950 [INFO]     20160414_8 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:57,842 [INFO]     20160414_9 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:57,996 [INFO]     20160414_9 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:58,829 [INFO]     20160505_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:58,968 [INFO]     20160505_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:30:59,982 [INFO]     20160519_1 | RandomForest: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:31:00,115 [INFO]     20160519_1 | XGBoost: PR-AUC=nan, pos_test=0, pos_correct=0
+2026-07-30 16:31:00,122 [INFO] ==================================================
+2026-07-30 16:31:00,122 [INFO] LOPO SUMMARY
+2026-07-30 16:31:00,122 [INFO] 
+frog_replacement:
+2026-07-30 16:31:00,123 [INFO] 
+point_replacement:
+2026-07-30 16:31:00,928 [INFO] Boxplot saved: d:\RAILWAY\workspace\region2\experiments\plots\LOPO_pr_dist_combined.png
+2026-07-30 16:31:00,928 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:31:00,928 [INFO] DONE. Key outputs:
+2026-07-30 16:31:00,928 [INFO]   d:\RAILWAY\workspace\region2\experiments\reports/LOPO_frog_replacement.json
+2026-07-30 16:31:00,928 [INFO]   d:\RAILWAY\workspace\region2\experiments\reports/LOPO_point_replacement.json
+2026-07-30 16:31:00,928 [INFO]   d:\RAILWAY\workspace\region2\experiments\plots/LOPO_pr_dist_combined.png
+2026-07-30 16:31:00,928 [INFO]   d:\RAILWAY\workspace\region2\experiments\reports/per_pass_debug/
+2026-07-30 16:31:00,928 [INFO]   d:\RAILWAY\workspace\region2\experiments\logs\lopo_run.log

@@ -1,0 +1,65 @@
+WARNING: PyEMD not installed. Install with: pip install EMD-signal
+         Falling back to custom EMD-like decomposition via scipy.signal
+======================================================================
+ICEEMDAN VIBRATION DECOMPOSITION FEATURES
+PyEMD available: False
+N_IMFS_MAX=6, Feature dim per IMF: 22, per axis: ~137
+======================================================================
+
+[1] Loading metadata...
+  Windows: 112888
+  Valid passes: 583
+  QUICK mode: 5 passes
+
+[2] Extracting ICEEMDAN features...
+  Strategy: SG detrend → ICEEMDAN → IMF1-6 → per-IMF stats + cross-IMF
+  [1] 20131121_1_1_1: 217 windows, 40.7s
+  [2] 20131121_1_1_2: 217 windows, 38.5s
+  [3] 20131121_5_1_1: 217 windows, 37.6s
+  [5/5] 3.3min elapsed, 0.03 pass/s, ETA 0.0min, records=1084, failed=0
+
+  Done: 1084 records, 0 failed, 195s (3.3min)
+
+[3] Building DataFrame...
+  Shape: (1084, 443), Feature columns: 441
+  Saved: d:\RAILWAY\workspace\region5\data_processed\features_iceemdan.parquet
+
+======================================================================
+EVALUATION: ICEEMDAN vs Statistical vs Cochlear
+======================================================================
+  Merged: 1084 windows, IMF features: 441d
+  Positives: 0, Negatives: 1084
+  True baseline PR: 0.0000, Folds: 0
+
+======================================================================
+LOPO: 6 feature sets × 3 classifiers × 0 folds
+======================================================================
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region5\src\iceemdan_features.py", line 723, in <module>
+    scaler = StandardScaler(); X_s = scaler.fit_transform(X[all_idx])
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\utils\_set_output.py", line 313, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\base.py", line 1098, in fit_transform
+    return self.fit(X, **fit_params).transform(X)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\preprocessing\_data.py", line 878, in fit
+    return self.partial_fit(X, y, sample_weight)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\base.py", line 1473, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\preprocessing\_data.py", line 914, in partial_fit
+    X = self._validate_data(
+        ^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\base.py", line 633, in _validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\utils\validation.py", line 1064, in check_array
+    _assert_all_finite(
+  File "D:\anaconda\Lib\site-packages\sklearn\utils\validation.py", line 123, in _assert_all_finite
+    _assert_all_finite_element_wise(
+  File "D:\anaconda\Lib\site-packages\sklearn\utils\validation.py", line 172, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input X contains infinity or a value too large for dtype('float32').

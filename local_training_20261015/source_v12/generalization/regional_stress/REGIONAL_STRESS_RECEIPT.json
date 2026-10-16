@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "records": 12,
+  "conditions": 12,
+  "model_score_rows": 144,
+  "source_waveforms": 36,
+  "source_bytes_read": 205589712,
+  "source_hashes_unchanged": true,
+  "new_waveform_numeric_intersection_with_363_development_records": [],
+  "source_index_sha256": "fcdd53d42100ee7daf39eaa1ee3ababb8779f1378ca94a5e4ae51c2ea18d0b1b",
+  "training_reference_records": 112,
+  "training_score_sd": 2.5155547318789155,
+  "train_max_abs_z": 9.258449723968948,
+  "model_sha256": "84466ce29aea73b55f24bec78ff1292560941504c0e03c631d9b0786591cc436",
+  "protocol_sha256": "10ef6d36c5afeb3e73e853988a0476d8e7ff769af19d5a049ae274b0e4f52c7f",
+  "prediction_csv_sha256": "46aae9799831430842da70da5fa9a1b7a05559a8d9af4f9fd80c7b30aa19e7ae",
+  "model_fit_calls": 0,
+  "confirmation_predictions": 0,
+  "AP_computed": false,
+  "target_labels_read": false,
+  "record_local_covariance_decompositions": 144,
+  "seconds": 63.54103529999702
+}

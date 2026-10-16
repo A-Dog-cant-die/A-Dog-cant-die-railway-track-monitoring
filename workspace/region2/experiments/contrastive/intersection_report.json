@@ -1,0 +1,53 @@
+{
+  "generated": "2026-07-30T16:32:59.933114",
+  "repeats": [
+    {
+      "repeat": 1,
+      "test_passes": [
+        "20150522_1",
+        "20150730_2",
+        "20151015_1"
+      ],
+      "test_window_count": 113,
+      "pretrain_window_count": 1221,
+      "intersection_count": 64,
+      "intersection_pass_count": 3,
+      "has_leak": true
+    },
+    {
+      "repeat": 2,
+      "test_passes": [
+        "20140502_1",
+        "20140530_1",
+        "20150313_1",
+        "20150522_1",
+        "20151008_1",
+        "20151015_1",
+        "20160414_2"
+      ],
+      "test_window_count": 252,
+      "pretrain_window_count": 1221,
+      "intersection_count": 192,
+      "intersection_pass_count": 7,
+      "has_leak": true
+    },
+    {
+      "repeat": 3,
+      "test_passes": [
+        "20150611_1",
+        "20150730_1",
+        "20151001_1",
+        "20160105_3",
+        "20160414_8",
+        "20160414_9"
+      ],
+      "test_window_count": 220,
+      "pretrain_window_count": 1221,
+      "intersection_count": 171,
+      "intersection_pass_count": 6,
+      "has_leak": true
+    }
+  ],
+  "any_leak_detected": true,
+  "leak_severity": "CRITICAL"
+}

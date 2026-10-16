@@ -1,0 +1,91 @@
+[1/4] reading feature keys and strict60 label metadata
+[2/4] reading the archived maintenance-event source
+[3/4] checking completed-run year participation metadata
+[4/4] confirmation-data inventory completed; no model evaluation performed
+{
+  "run_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\confirmation_data_inventory\\run_20260912_135327",
+  "feature_label_year_table": [
+    {
+      "year": "2013",
+      "window_count": 1668,
+      "pass_count": 9,
+      "positive_windows": 0,
+      "negative_windows": 1668,
+      "both_class_passes": 0,
+      "all_positive_passes": 0,
+      "all_negative_passes": 9,
+      "date_min": "20131121",
+      "date_max": "20131227"
+    },
+    {
+      "year": "2014",
+      "window_count": 43074,
+      "pass_count": 215,
+      "positive_windows": 16110,
+      "negative_windows": 26964,
+      "both_class_passes": 166,
+      "all_positive_passes": 0,
+      "all_negative_passes": 49,
+      "date_min": "20140110",
+      "date_max": "20141218"
+    },
+    {
+      "year": "2015",
+      "window_count": 47613,
+      "pass_count": 221,
+      "positive_windows": 14339,
+      "negative_windows": 33274,
+      "both_class_passes": 154,
+      "all_positive_passes": 0,
+      "all_negative_passes": 67,
+      "date_min": "20150102",
+      "date_max": "20151210"
+    },
+    {
+      "year": "2016",
+      "window_count": 20533,
+      "pass_count": 96,
+      "positive_windows": 0,
+      "negative_windows": 20533,
+      "both_class_passes": 0,
+      "all_positive_passes": 0,
+      "all_negative_passes": 96,
+      "date_min": "20160105",
+      "date_max": "20160519"
+    }
+  ],
+  "event_inventory": [
+    {
+      "year": 2014,
+      "candidate_event_count": 44,
+      "tamping_event_count": 27,
+      "valid_spatial_event_count": 44,
+      "date_min": "2014-05-17",
+      "date_max": "2014-09-19"
+    },
+    {
+      "year": 2015,
+      "candidate_event_count": 11,
+      "tamping_event_count": 5,
+      "valid_spatial_event_count": 11,
+      "date_min": "2015-06-08",
+      "date_max": "2015-12-02"
+    }
+  ],
+  "candidate_assessment": {
+    "2013": {
+      "feature_data_present": true,
+      "strict_tamping_positive_windows": 0,
+      "maintenance_event_source_coverage": false,
+      "eligible_for_strict60_confirmation": false,
+      "reason": "no strict60 tamping positives and no Region 5 event-source coverage"
+    },
+    "2016": {
+      "feature_data_present": true,
+      "strict_tamping_positive_windows": 0,
+      "maintenance_event_source_coverage": false,
+      "eligible_for_strict60_confirmation": false,
+      "reason": "no 2016 Region 5 maintenance events; existing 2016 label rows are 2015 surfacing rows, not target tamping positives"
+    }
+  }
+}

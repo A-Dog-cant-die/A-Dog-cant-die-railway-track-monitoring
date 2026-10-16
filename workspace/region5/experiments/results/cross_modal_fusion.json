@@ -1,0 +1,95 @@
+{
+  "experiment": "cross_modal_fusion",
+  "device": "cpu",
+  "n_folds": 30,
+  "fusion_models": [
+    "Concat",
+    "GatedFusion",
+    "CrossAttn"
+  ],
+  "fusion_pairs": [
+    "Env+Vib",
+    "Coch+Vib",
+    "Env+Energy"
+  ],
+  "results": {
+    "Env+Vib": {
+      "Concat": {
+        "pr_mean": NaN,
+        "pr_std": NaN,
+        "roc_mean": NaN,
+        "time_s": 4.38800048828125,
+        "n_folds": 0,
+        "n_params": 31937
+      },
+      "GatedFusion": {
+        "pr_mean": NaN,
+        "pr_std": NaN,
+        "roc_mean": NaN,
+        "time_s": 1.1564726829528809,
+        "n_folds": 0,
+        "n_params": 55617
+      },
+      "CrossAttn": {
+        "pr_mean": NaN,
+        "pr_std": NaN,
+        "roc_mean": NaN,
+        "time_s": 1.2320363521575928,
+        "n_folds": 0,
+        "n_params": 346177
+      }
+    },
+    "Coch+Vib": {
+      "Concat": {
+        "pr_mean": NaN,
+        "pr_std": NaN,
+        "roc_mean": NaN,
+        "time_s": 0.8735613822937012,
+        "n_folds": 0,
+        "n_params": 31937
+      },
+      "GatedFusion": {
+        "pr_mean": NaN,
+        "pr_std": NaN,
+        "roc_mean": NaN,
+        "time_s": 0.8705871105194092,
+        "n_folds": 0,
+        "n_params": 55617
+      },
+      "CrossAttn": {
+        "pr_mean": NaN,
+        "pr_std": NaN,
+        "roc_mean": NaN,
+        "time_s": 1.0091030597686768,
+        "n_folds": 0,
+        "n_params": 346177
+      }
+    },
+    "Env+Energy": {
+      "Concat": {
+        "pr_mean": NaN,
+        "pr_std": NaN,
+        "roc_mean": NaN,
+        "time_s": 0.7181797027587891,
+        "n_folds": 0,
+        "n_params": 28865
+      },
+      "GatedFusion": {
+        "pr_mean": NaN,
+        "pr_std": NaN,
+        "roc_mean": NaN,
+        "time_s": 0.7504403591156006,
+        "n_folds": 0,
+        "n_params": 49473
+      },
+      "CrossAttn": {
+        "pr_mean": NaN,
+        "pr_std": NaN,
+        "roc_mean": NaN,
+        "time_s": 0.8177998065948486,
+        "n_folds": 0,
+        "n_params": 343105
+      }
+    }
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "generated": "2026-07-30T09:54:53.539836",
+  "parameters": {
+    "target_pass_count": 40,
+    "spatial_tol_m": 50,
+    "time_window_days": 60,
+    "matching_time_window_days": 30,
+    "expanded_time_window_days": 120,
+    "per_event_min_positive": 1
+  },
+  "pass_selection": {
+    "total_passes_selected": 40,
+    "positive_passes": 9,
+    "negative_passes": 31,
+    "pass_ids": [
+      "20131121_2",
+      "20131227_1",
+      "20131227_2",
+      "20140411_1",
+      "20140502_1",
+      "20140530_1",
+      "20140606_1",
+      "20140613_1",
+      "20140613_3",
+      "20150313_1",
+      "20150507_1",
+      "20150522_1",
+      "20150611_1",
+      "20150730_1",
+      "20150730_2",
+      "20151001_1",
+      "20151008_1",
+      "20151015_1",
+      "20151029_1",
+      "20151029_2",
+      "20151203_1",
+      "20160105_1",
+      "20160105_2",
+      "20160105_3",
+      "20160105_4",
+      "20160105_5",
+      "20160105_6",
+      "20160324_1",
+      "20160324_5",
+      "20160408_1",
+      "20160408_2",
+      "20160414_2",
+      "20160414_3",
+      "20160414_8",
+      "20160414_9",
+      "20160505_1",
+      "20160505_2",
+      "20160505_3",
+      "20160519_1",
+      "20160519_2"
+    ],
+    "positive_pass_ids": [
+      "20140411_1",
+      "20140502_1",
+      "20140530_1",
+      "20150507_1",
+      "20150522_1",
+      "20150611_1",
+      "20151001_1",
+      "20151008_1",
+      "20151015_1"
+    ],
+    "negative_pass_ids": [
+      "20131121_2",
+      "20131227_1",
+      "20131227_2",
+      "20140606_1",
+      "20140613_1",
+      "20140613_3",
+      "20150313_1",
+      "20150730_1",
+      "20150730_2",
+      "20151029_1",
+      "20151029_2",
+      "20151203_1",
+      "20160105_1",
+      "20160105_2",
+      "20160105_3",
+      "20160105_4",
+      "20160105_5",
+      "20160105_6",
+      "20160324_1",
+      "20160324_5",
+      "20160408_1",
+      "20160408_2",
+      "20160414_2",
+      "20160414_3",
+      "20160414_8",
+      "20160414_9",
+      "20160505_1",
+      "20160505_2",
+      "20160505_3",
+      "20160519_1",
+      "20160519_2"
+    ]
+  },
+  "temporal_balance": {
+    "per_year": {
+      "2013": {
+        "total": 3,
+        "positive": 0,
+        "negative": 3
+      },
+      "2014": {
+        "total": 6,
+        "positive": 3,
+        "negative": 3
+      },
+      "2015": {
+        "total": 12,
+        "positive": 6,
+        "negative": 6
+      },
+      "2016": {
+        "total": 19,
+        "positive": 0,
+        "negative": 19
+      }
+    },
+    "per_month": {
+      "2013-11": {
+        "total": 1,
+        "positive": 0,
+        "negative": 1
+      },
+      "2013-12": {
+        "total": 2,
+        "positive": 0,
+        "negative": 2
+      },
+      "2014-04": {
+        "total": 1,
+        "positive": 1,
+        "negative": 0
+      },
+      "2014-05": {
+        "total": 2,
+        "positive": 2,
+        "negative": 0
+      },
+      "2014-06": {
+        "total": 3,
+        "positive": 0,
+        "negative": 3
+      },
+      "2015-03": {
+        "total": 1,
+        "positive": 0,
+        "negative": 1
+      },
+      "2015-05": {
+        "total": 2,
+        "positive": 2,
+        "negative": 0
+      },
+      "2015-06": {
+        "total": 1,
+        "positive": 1,
+        "negative": 0
+      },
+      "2015-07": {
+        "total": 2,
+        "positive": 0,
+        "negative": 2
+      },
+      "2015-10": {
+        "total": 5,
+        "positive": 3,
+        "negative": 2
+      },
+      "2015-12": {
+        "total": 1,
+        "positive": 0,
+        "negative": 1
+      },
+      "2016-01": {
+        "total": 6,
+        "positive": 0,
+        "negative": 6
+      },
+      "2016-03": {
+        "total": 2,
+        "positive": 0,
+        "negative": 2
+      },
+      "2016-04": {
+        "total": 6,
+        "positive": 0,
+        "negative": 6
+      },
+      "2016-05": {
+        "total": 5,
+        "positive": 0,
+        "negative": 5
+      }
+    },
+    "year_balance_check": "PASS",
+    "year_balance_issues": [
+      "Year 2013: 3 negative but 0 positive passes",
+      "Year 2016: 19 negative but 0 positive passes"
+    ]
+  },
+  "label_statistics": {
+    "total_windows": 4780,
+    "positive_windows": 451,
+    "negative_windows": 4329,
+    "positive_ratio": 0.0944,
+    "per_event_positive_windows": {
+      "E001": 27,
+      "E013": 58,
+      "E024": 69,
+      "E101": 29,
+      "E103": 58,
+      "E107": 87,
+      "E119": 58,
+      "E151": 81,
+      "E154": 156,
+      "E158": 237
+    }
+  },
+  "event_coverage": {
+    "E001": {
+      "positive_windows": 27,
+      "positive_passes_selected": 1,
+      "positive_passes_available": 8,
+      "covered": true
+    },
+    "E013": {
+      "positive_windows": 58,
+      "positive_passes_selected": 1,
+      "positive_passes_available": 19,
+      "covered": true
+    },
+    "E024": {
+      "positive_windows": 69,
+      "positive_passes_selected": 1,
+      "positive_passes_available": 34,
+      "covered": true
+    },
+    "E101": {
+      "positive_windows": 29,
+      "positive_passes_selected": 1,
+      "positive_passes_available": 17,
+      "covered": true
+    },
+    "E103": {
+      "positive_windows": 58,
+      "positive_passes_selected": 1,
+      "positive_passes_available": 23,
+      "covered": true
+    },
+    "E107": {
+      "positive_windows": 87,
+      "positive_passes_selected": 1,
+      "positive_passes_available": 23,
+      "covered": true
+    },
+    "E119": {
+      "positive_windows": 58,
+      "positive_passes_selected": 1,
+      "positive_passes_available": 11,
+      "covered": true
+    },
+    "E151": {
+      "positive_windows": 81,
+      "positive_passes_selected": 1,
+      "positive_passes_available": 13,
+      "covered": true
+    },
+    "E154": {
+      "positive_windows": 156,
+      "positive_passes_selected": 1,
+      "positive_passes_available": 15,
+      "covered": true
+    },
+    "E158": {
+      "positive_windows": 237,
+      "positive_passes_selected": 1,
+      "positive_passes_available": 12,
+      "covered": true
+    }
+  },
+  "unmatched_positives": [],
+  "decision_log": [
+    "E001: selected 20140411_1 (1d before) from 8 candidates",
+    "E013: selected 20140502_1 (8d before) from 19 candidates",
+    "E024: selected 20140530_1 (1d before) from 34 candidates",
+    "E101: selected 20150507_1 (9d before) from 17 candidates",
+    "E103: selected 20150522_1 (16d before) from 23 candidates",
+    "E107: selected 20150611_1 (9d before) from 23 candidates",
+    "E119: selected 20150611_1 (34d before) from 11 candidates",
+    "E151: selected 20151001_1 (2d before) from 13 candidates",
+    "E154: selected 20151008_1 (2d before) from 15 candidates",
+    "E158: selected 20151015_1 (9d before) from 12 candidates",
+    "NEG(expanded) for 20140411_1: 20140606_1 (56d apart)",
+    "NEG(expanded) for 20140502_1: 20140613_1 (42d apart)",
+    "NEG for 20140530_1: 20140613_3 (14d apart, close)",
+    "NEG(expanded) for 20150507_1: 20150313_1 (55d apart)",
+    "NEG(expanded) for 20150522_1: 20150730_1 (69d apart)",
+    "NEG(expanded) for 20150611_1: 20150730_2 (49d apart)",
+    "NEG for 20151001_1: 20151029_2 (28d apart, close)",
+    "NEG for 20151008_1: 20151029_1 (21d apart, close)",
+    "NEG(expanded) for 20151015_1: 20151203_1 (49d apart)",
+    "FILLER: 20160105_3 (2016-01-05) year=2016 month=2016-01 score=37.2",
+    "FILLER: 20160105_4 (2016-01-05) year=2016 month=2016-01 score=37.1",
+    "FILLER: 20160105_1 (2016-01-05) year=2016 month=2016-01 score=37.0",
+    "FILLER: 20160105_5 (2016-01-05) year=2016 month=2016-01 score=37.0",
+    "FILLER: 20160105_2 (2016-01-05) year=2016 month=2016-01 score=36.9",
+    "FILLER: 20160105_6 (2016-01-05) year=2016 month=2016-01 score=36.9",
+    "FILLER: 20131121_2 (2013-11-21) year=2013 month=2013-11 score=35.3",
+    "FILLER: 20160414_8 (2016-04-14) year=2016 month=2016-04 score=35.3",
+    "FILLER: 20160408_2 (2016-04-08) year=2016 month=2016-04 score=35.3",
+    "FILLER: 20160519_1 (2016-05-19) year=2016 month=2016-05 score=35.3",
+    "FILLER: 20160505_2 (2016-05-05) year=2016 month=2016-05 score=35.3",
+    "FILLER: 20160414_9 (2016-04-14) year=2016 month=2016-04 score=35.2",
+    "FILLER: 20160505_3 (2016-05-05) year=2016 month=2016-05 score=35.2",
+    "FILLER: 20160414_3 (2016-04-14) year=2016 month=2016-04 score=35.2",
+    "FILLER: 20131227_1 (2013-12-27) year=2013 month=2013-12 score=35.2",
+    "FILLER: 20160324_5 (2016-03-24) year=2016 month=2016-03 score=35.2",
+    "FILLER: 20160505_1 (2016-05-05) year=2016 month=2016-05 score=35.2",
+    "FILLER: 20131227_2 (2013-12-27) year=2013 month=2013-12 score=35.2",
+    "FILLER: 20160519_2 (2016-05-19) year=2016 month=2016-05 score=35.2",
+    "FILLER: 20160408_1 (2016-04-08) year=2016 month=2016-04 score=35.2",
+    "FILLER: 20160324_1 (2016-03-24) year=2016 month=2016-03 score=35.1",
+    "FILLER: 20160414_2 (2016-04-14) year=2016 month=2016-04 score=35.1"
+  ],
+  "suggested_split": {
+    "train": {
+      "n": 23,
+      "positive": 7,
+      "negative": 16,
+      "years": {
+        "2013": 2,
+        "2014": 3,
+        "2015": 8,
+        "2016": 10
+      }
+    },
+    "val": {
+      "n": 10,
+      "positive": 1,
+      "negative": 9,
+      "years": {
+        "2013": 1,
+        "2014": 2,
+        "2015": 3,
+        "2016": 4
+      }
+    },
+    "test": {
+      "n": 7,
+      "positive": 1,
+      "negative": 6,
+      "years": {
+        "2014": 1,
+        "2015": 1,
+        "2016": 5
+      }
+    }
+  }
+}

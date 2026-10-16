@@ -1,0 +1,55 @@
+[1/6] loading Region 5 inputs and seed-42 reference
+[2/6] fixed split: train=43074 test=47613 test_passes=221
+[3/6] constructing position-history scores from 2014 labels
+[4/6] reloading all-window scores and recomputing metrics
+[5/6] checking input hashes and writing summary
+[6/6] position-history baseline completed; stopping at review node
+{
+  "run_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_position_history_baseline\\run_20260912_134319",
+  "global_metrics": {
+    "position_history": {
+      "average_precision": 0.6833205873969698,
+      "roc_auc": 0.8986405935768821
+    },
+    "raw": {
+      "average_precision": 0.4942599192094487,
+      "roc_auc": 0.6809427846215124
+    },
+    "raw_plus_pass_relative": {
+      "average_precision": 0.5132010415168525,
+      "roc_auc": 0.6758372482697003
+    }
+  },
+  "deltas_minus_position_history": {
+    "position_history": {
+      "average_precision": 0.0,
+      "roc_auc": 0.0
+    },
+    "raw": {
+      "average_precision": -0.1890606681875211,
+      "roc_auc": -0.21769780895536972
+    },
+    "raw_plus_pass_relative": {
+      "average_precision": -0.17011954588011724,
+      "roc_auc": -0.22280334530718182
+    }
+  },
+  "coverage": [
+    {
+      "coverage_group": "seen_in_2014",
+      "unique_position_count": 2819,
+      "window_count": 46101,
+      "positive_windows": 14060,
+      "negative_windows": 32041,
+      "positive_rate": 0.3049825383397323
+    },
+    {
+      "coverage_group": "unseen_in_2014",
+      "unique_position_count": 432,
+      "window_count": 1512,
+      "positive_windows": 279,
+      "negative_windows": 1233,
+      "positive_rate": 0.18452380952380953
+    }
+  ]
+}

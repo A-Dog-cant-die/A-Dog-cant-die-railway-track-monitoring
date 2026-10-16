@@ -1,0 +1,223 @@
+{
+  "status": "completed",
+  "protocol": "Region 5 2014->2015 pretransform-only control: preserve feature type handling and energy log1p; no pass centering; no location correction; reuse verified Raw/full/pass-only predictions",
+  "development_boundary": "2015 was used in prior method diagnosis and branch selection; this split is not a pristine confirmation set",
+  "train_year": "2014",
+  "test_year": "2015",
+  "feature_count": 846,
+  "train_window_count": 43074,
+  "test_window_count": 47613,
+  "test_pass_count": 221,
+  "train_positive_windows": 16110,
+  "train_negative_windows": 26964,
+  "test_positive_windows": 14339,
+  "test_negative_windows": 33274,
+  "test_positive_rate": 0.3011572469703652,
+  "label_stats_all_years": {
+    "positive_windows": 30449,
+    "negative_windows": 82439,
+    "full_negative_windows": 82439,
+    "negative_sampling_triggered": false,
+    "tamping_label_keys_in_features": 30449
+  },
+  "model_parameters": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "scale_pos_weight": 1.6737430167597764,
+    "random_state": 42,
+    "verbosity": 0,
+    "n_jobs": -1
+  },
+  "global_metrics": {
+    "raw": {
+      "average_precision": 0.4942599192094487,
+      "roc_auc": 0.6809427846215124
+    },
+    "pretransform_only": {
+      "average_precision": 0.48153443918793365,
+      "roc_auc": 0.6606034000301553
+    },
+    "pass_only": {
+      "average_precision": 0.4548188166772638,
+      "roc_auc": 0.6372320277342431
+    },
+    "normalized": {
+      "average_precision": 0.462989573738669,
+      "roc_auc": 0.6435850136417381
+    }
+  },
+  "deltas_minus_raw": {
+    "pretransform_only": {
+      "average_precision": -0.012725480021515023,
+      "roc_auc": -0.02033938459135709
+    },
+    "pass_only": {
+      "average_precision": -0.03944110253218486,
+      "roc_auc": -0.04371075688726922
+    },
+    "normalized": {
+      "average_precision": -0.03127034547077967,
+      "roc_auc": -0.03735777097977422
+    }
+  },
+  "pretransform_only_protocol": {
+    "train": {
+      "energy_feature_count": 675,
+      "scale_feature_count": 162,
+      "pass_centering_applied": false,
+      "location_statistics_estimated": false,
+      "location_statistics_applied": false
+    },
+    "test": {
+      "energy_feature_count": 675,
+      "scale_feature_count": 162,
+      "pass_centering_applied": false,
+      "location_statistics_estimated": false,
+      "location_statistics_applied": false
+    },
+    "pass_centering_applied": false,
+    "location_statistics_estimated": false,
+    "location_statistics_applied": false
+  },
+  "feature_cleaning": {
+    "pretransform_only_train": {
+      "rows": 43074,
+      "features": 846,
+      "nonfinite_values_replaced": 0,
+      "finite_values_clipped": 0
+    },
+    "pretransform_only_test": {
+      "rows": 47613,
+      "features": 846,
+      "nonfinite_values_replaced": 0,
+      "finite_values_clipped": 0
+    }
+  },
+  "ranking_diagnostics": [
+    {
+      "negative_group": "both_class_passes",
+      "positive_source": "same_154_passes",
+      "negative_pass_count": 154,
+      "negative_window_count": 18861,
+      "positive_window_count": 14339,
+      "branch": "raw",
+      "negative_score_higher_rate_tie_half": 0.397895327920098
+    },
+    {
+      "negative_group": "both_class_passes",
+      "positive_source": "same_154_passes",
+      "negative_pass_count": 154,
+      "negative_window_count": 18861,
+      "positive_window_count": 14339,
+      "branch": "pretransform_only",
+      "negative_score_higher_rate_tie_half": 0.40472343101644365
+    },
+    {
+      "negative_group": "both_class_passes",
+      "positive_source": "same_154_passes",
+      "negative_pass_count": 154,
+      "negative_window_count": 18861,
+      "positive_window_count": 14339,
+      "branch": "pass_only",
+      "negative_score_higher_rate_tie_half": 0.3397101868193982
+    },
+    {
+      "negative_group": "both_class_passes",
+      "positive_source": "same_154_passes",
+      "negative_pass_count": 154,
+      "negative_window_count": 18861,
+      "positive_window_count": 14339,
+      "branch": "normalized",
+      "negative_score_higher_rate_tie_half": 0.31592142011215407
+    },
+    {
+      "negative_group": "all_negative_passes",
+      "positive_source": "all_positive_windows",
+      "negative_pass_count": 67,
+      "negative_window_count": 14413,
+      "positive_window_count": 14339,
+      "branch": "raw",
+      "negative_score_higher_rate_tie_half": 0.2158888506627927
+    },
+    {
+      "negative_group": "all_negative_passes",
+      "positive_source": "all_positive_windows",
+      "negative_pass_count": 67,
+      "negative_window_count": 14413,
+      "positive_window_count": 14339,
+      "branch": "pretransform_only",
+      "negative_score_higher_rate_tie_half": 0.25390923714670555
+    },
+    {
+      "negative_group": "all_negative_passes",
+      "positive_source": "all_positive_windows",
+      "negative_pass_count": 67,
+      "negative_window_count": 14413,
+      "positive_window_count": 14339,
+      "branch": "pass_only",
+      "negative_score_higher_rate_tie_half": 0.392941627389865
+    },
+    {
+      "negative_group": "all_negative_passes",
+      "positive_source": "all_positive_windows",
+      "negative_pass_count": 67,
+      "negative_window_count": 14413,
+      "positive_window_count": 14339,
+      "branch": "normalized",
+      "negative_score_higher_rate_tie_half": 0.40940528351831446
+    }
+  ],
+  "known_ranking_diagnostic_checks": {
+    "both_class_passes": {
+      "raw": {
+        "actual": 0.397895327920098,
+        "expected": 0.397895327920098,
+        "match_rtol_0_atol_1e-12": true
+      },
+      "normalized": {
+        "actual": 0.31592142011215407,
+        "expected": 0.31592142011215407,
+        "match_rtol_0_atol_1e-12": true
+      },
+      "pass_only": {
+        "actual": 0.3397101868193982,
+        "expected": 0.3397101868193982,
+        "match_rtol_0_atol_1e-12": true
+      }
+    },
+    "all_negative_passes": {
+      "raw": {
+        "actual": 0.2158888506627927,
+        "expected": 0.2158888506627927,
+        "match_rtol_0_atol_1e-12": true
+      },
+      "normalized": {
+        "actual": 0.40940528351831446,
+        "expected": 0.40940528351831446,
+        "match_rtol_0_atol_1e-12": true
+      },
+      "pass_only": {
+        "actual": 0.392941627389865,
+        "expected": 0.392941627389865,
+        "match_rtol_0_atol_1e-12": true
+      }
+    }
+  },
+  "csv_recheck": {
+    "row_count": 47613,
+    "probabilities_finite_and_bounded": true,
+    "recomputed_metrics": {
+      "raw_average_precision": 0.4942599192094487,
+      "raw_roc_auc": 0.6809427846215124,
+      "normalized_average_precision": 0.462989573738669,
+      "normalized_roc_auc": 0.6435850136417381,
+      "pass_only_average_precision": 0.4548188166772638,
+      "pass_only_roc_auc": 0.6372320277342431,
+      "pretransform_only_average_precision": 0.48153443918793365,
+      "pretransform_only_roc_auc": 0.6606034000301553
+    }
+  },
+  "prediction_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_pretransform_only\\run_20260912_115020\\test_window_predictions_pretransform_only.csv",
+  "ranking_diagnostics_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_pretransform_only\\run_20260912_115020\\ranking_diagnostics.csv"
+}

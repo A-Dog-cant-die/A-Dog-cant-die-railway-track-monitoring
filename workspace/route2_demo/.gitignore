@@ -1,0 +1,4 @@
+output/
+browser_qa/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,33 @@
+{
+  "generated": "2026-07-30T16:33:32.586363",
+  "parameters": {
+    "n_seeds": 3,
+    "n_repeats": 3,
+    "epochs": 15,
+    "batch_size": 32
+  },
+  "per_fault": {
+    "frog_replacement": {
+      "pr_auc_mean": 0.95,
+      "pr_auc_std": 0.0,
+      "pr_auc_values": [
+        0.95
+      ],
+      "n_runs": 1
+    },
+    "point_replacement": {
+      "pr_auc_mean": 0.9434523809523809,
+      "pr_auc_std": 0.07997040977705006,
+      "pr_auc_values": [
+        1.0,
+        1.0,
+        0.8303571428571428
+      ],
+      "n_runs": 3
+    }
+  },
+  "leak_report_summary": {
+    "any_leak": true,
+    "all_runs_zero_overlap": true
+  }
+}

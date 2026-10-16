@@ -1,0 +1,613 @@
+[
+  {
+    "location": "Denise Crossover-Glenbury Crossover",
+    "target": "tamping",
+    "region": "5.0",
+    "n_events": 8,
+    "events": [
+      "E053",
+      "E055",
+      "E057",
+      "E063",
+      "E064",
+      "E066",
+      "E079",
+      "E104"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "802-2929",
+    "n_windows_total": 967,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 196,
+    "post_windows": 663
+  },
+  {
+    "location": "Denise Crossover - Glenbury Crossover",
+    "target": "tamping",
+    "region": "5.0",
+    "n_events": 7,
+    "events": [
+      "E037",
+      "E045",
+      "E048",
+      "E051",
+      "E052",
+      "E080",
+      "E081"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "802-2929",
+    "n_windows_total": 967,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 196,
+    "post_windows": 771
+  },
+  {
+    "location": "Glenbury Crossover - Denise Crossover",
+    "target": "tamping",
+    "region": "5.0",
+    "n_events": 6,
+    "events": [
+      "E031",
+      "E041",
+      "E043",
+      "E149",
+      "E150",
+      "E152"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "802-2929",
+    "n_windows_total": 967,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 148,
+    "post_windows": 555
+  },
+  {
+    "location": "Simmons Crossover - Kings School Crossover",
+    "target": "tamping",
+    "region": "8.0",
+    "n_events": 5,
+    "events": [
+      "E127",
+      "E128",
+      "E134",
+      "E135",
+      "E144"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "0-2876",
+    "n_windows_total": 1365,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 508,
+    "post_windows": 857
+  },
+  {
+    "location": "Between Haberman Ave. and Beltzhoover Ave",
+    "target": "rail_replacement",
+    "region": "3.0",
+    "n_events": 4,
+    "events": [
+      "E042",
+      "E047",
+      "E049",
+      "E050"
+    ],
+    "spatial_conf": "medium_review",
+    "mile_range": "0-735",
+    "n_windows_total": 294,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 65,
+    "post_windows": 229
+  },
+  {
+    "location": "Glenbury Crossover - Denise Crossover",
+    "target": "surfacing",
+    "region": "5.0",
+    "n_events": 4,
+    "events": [
+      "E160",
+      "E163",
+      "E165",
+      "E168"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "802-2929",
+    "n_windows_total": 967,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 493,
+    "post_windows": 447
+  },
+  {
+    "location": "Mesta Crossover - Hillcrest Crossover",
+    "target": "rail_replacement",
+    "region": "8.0",
+    "n_events": 3,
+    "events": [
+      "E008",
+      "E009",
+      "E014"
+    ],
+    "spatial_conf": "medium_review",
+    "mile_range": "0-5588",
+    "n_windows_total": 1365,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 106,
+    "post_windows": 1227
+  },
+  {
+    "location": "Simmons Crossover - Sandy Creek Crossover",
+    "target": "rail_replacement",
+    "region": "8.0",
+    "n_events": 3,
+    "events": [
+      "E020",
+      "E039",
+      "E044"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "0-5410",
+    "n_windows_total": 1365,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 138,
+    "post_windows": 1082
+  },
+  {
+    "location": "Haberman Ramp (by salt house)",
+    "target": "rail_replacement",
+    "region": "3.0",
+    "n_events": 3,
+    "events": [
+      "E023",
+      "E029",
+      "E033"
+    ],
+    "spatial_conf": "medium_review",
+    "mile_range": "574-735",
+    "n_windows_total": 242,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 25,
+    "post_windows": 203
+  },
+  {
+    "location": "Haberman - Beltzhoover",
+    "target": "rail_replacement",
+    "region": "3.0",
+    "n_events": 2,
+    "events": [
+      "E032",
+      "E034"
+    ],
+    "spatial_conf": "medium_review",
+    "mile_range": "0-735",
+    "n_windows_total": 294,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 49,
+    "post_windows": 229
+  },
+  {
+    "location": "Station Sq. - Panhandle Crossovers",
+    "target": "rail_replacement",
+    "region": "2.0",
+    "n_events": 2,
+    "events": [
+      "E151",
+      "E154"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "885-2427",
+    "n_windows_total": 845,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 339,
+    "post_windows": 484
+  },
+  {
+    "location": "Bethel Village Crossover - South Hills Village Crossover",
+    "target": "rail_replacement",
+    "region": "7.0",
+    "n_events": 1,
+    "events": [
+      "E019"
+    ],
+    "spatial_conf": "medium_review",
+    "mile_range": "0-1252",
+    "n_windows_total": 1074,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 116,
+    "post_windows": 958
+  },
+  {
+    "location": "Panhandle Br. Switch 5B",
+    "target": "rail_replacement",
+    "region": "2.0",
+    "n_events": 1,
+    "events": [
+      "E091"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "835-1135",
+    "n_windows_total": 452,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 96,
+    "post_windows": 356
+  },
+  {
+    "location": "Panhandle Br. Switch 7A",
+    "target": "rail_replacement",
+    "region": "2.0",
+    "n_events": 1,
+    "events": [
+      "E092"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "835-1135",
+    "n_windows_total": 452,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 96,
+    "post_windows": 356
+  },
+  {
+    "location": "Panhandle Bridge Switch 3",
+    "target": "rail_replacement",
+    "region": "2.0",
+    "n_events": 1,
+    "events": [
+      "E101"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "835-1135",
+    "n_windows_total": 452,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 120,
+    "post_windows": 332
+  },
+  {
+    "location": "Panhandle Bridge Switch 5A",
+    "target": "rail_replacement",
+    "region": "2.0",
+    "n_events": 1,
+    "events": [
+      "E103"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "835-1135",
+    "n_windows_total": 452,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 132,
+    "post_windows": 320
+  },
+  {
+    "location": "SHV Yard Lead - Bethel Village Crossover",
+    "target": "rail_replacement",
+    "region": "7.0",
+    "n_events": 1,
+    "events": [
+      "E130"
+    ],
+    "spatial_conf": "medium_review",
+    "mile_range": "0-1252",
+    "n_windows_total": 1074,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 400,
+    "post_windows": 674
+  },
+  {
+    "location": "Station Square to Panhandle Crossover",
+    "target": "rail_replacement",
+    "region": "2.0",
+    "n_events": 1,
+    "events": [
+      "E158"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "885-2427",
+    "n_windows_total": 845,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 385,
+    "post_windows": 460
+  },
+  {
+    "location": "Glenbury to Denise",
+    "target": "surfacing",
+    "region": "5.0",
+    "n_events": 1,
+    "events": [
+      "E157"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "802-2929",
+    "n_windows_total": 967,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 440,
+    "post_windows": 527
+  },
+  {
+    "location": "First Avenue - Panhandle Bridge",
+    "target": "surfacing",
+    "region": "2.0",
+    "n_events": 1,
+    "events": [
+      "E166"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "885-1530",
+    "n_windows_total": 845,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 431,
+    "post_windows": 414
+  },
+  {
+    "location": "Denise to Glenbury",
+    "target": "tamping",
+    "region": "5.0",
+    "n_events": 1,
+    "events": [
+      "E143"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "802-2929",
+    "n_windows_total": 967,
+    "n_passes": 38,
+    "n_dates": 23,
+    "pre_windows": 360,
+    "post_windows": 607
+  },
+  {
+    "location": "SHJ",
+    "target": "rail_replacement",
+    "region": "3.0",
+    "n_events": 4,
+    "events": [
+      "E083",
+      "E084",
+      "E085",
+      "E088"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "207-507",
+    "n_windows_total": 2,
+    "n_passes": 1,
+    "n_dates": 1,
+    "pre_windows": 2,
+    "post_windows": 0
+  },
+  {
+    "location": "Mt. Washington Tunnel",
+    "target": "rail_replacement",
+    "region": "2.0",
+    "n_events": 7,
+    "events": [
+      "E113",
+      "E115",
+      "E124",
+      "E132",
+      "E136",
+      "E141",
+      "E164"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "2322-2622",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  },
+  {
+    "location": "Kings School Crossover - Sarah Crossover",
+    "target": "rail_replacement",
+    "region": "8.0",
+    "n_events": 3,
+    "events": [
+      "E000",
+      "E002",
+      "E012"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "2676-3160",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  },
+  {
+    "location": "Sarah Crossover - Mesta Crossover",
+    "target": "rail_replacement",
+    "region": "8.0",
+    "n_events": 2,
+    "events": [
+      "E147",
+      "E148"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "2960-5588",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  },
+  {
+    "location": "Washington Junction Switch 3",
+    "target": "rail_replacement",
+    "region": "6.0",
+    "n_events": 2,
+    "events": [
+      "E175",
+      "E176"
+    ],
+    "spatial_conf": "medium_review",
+    "mile_range": "0-150",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  },
+  {
+    "location": "Mesta Crossover - Sarah Crossover",
+    "target": "surfacing",
+    "region": "8.0",
+    "n_events": 2,
+    "events": [
+      "E159",
+      "E161"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "2960-5588",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  },
+  {
+    "location": "Sarah Crossover - Mesta Crossover",
+    "target": "surfacing",
+    "region": "8.0",
+    "n_events": 2,
+    "events": [
+      "E169",
+      "E171"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "2960-5588",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  },
+  {
+    "location": "Sarah Crossover-Mesta Crossover",
+    "target": "rail_replacement",
+    "region": "8.0",
+    "n_events": 1,
+    "events": [
+      "E098"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "2960-5588",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  },
+  {
+    "location": "Sarah Crossover - Mesta Crossover",
+    "target": "tamping",
+    "region": "8.0",
+    "n_events": 1,
+    "events": [
+      "E015"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "2960-5588",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  },
+  {
+    "location": "Kings School Crossover - Sarah Crossover",
+    "target": "tamping",
+    "region": "8.0",
+    "n_events": 1,
+    "events": [
+      "E016"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "2676-3160",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  },
+  {
+    "location": "Simmons Crossover-End of Line Bumper Post",
+    "target": "tamping",
+    "region": "8.0",
+    "n_events": 1,
+    "events": [
+      "E060"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "0-175",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  },
+  {
+    "location": "Sandy Creek Crossover - Kings School Crossover",
+    "target": "tamping",
+    "region": "8.0",
+    "n_events": 1,
+    "events": [
+      "E145"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "2676-5410",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  },
+  {
+    "location": "Mesta Crossover - Sarah Crossover",
+    "target": "tamping",
+    "region": "8.0",
+    "n_events": 1,
+    "events": [
+      "E155"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "2960-5588",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  },
+  {
+    "location": "Kings School Crossover - Mesta Crossover",
+    "target": "tamping",
+    "region": "8.0",
+    "n_events": 1,
+    "events": [
+      "E156"
+    ],
+    "spatial_conf": "high",
+    "mile_range": "2676-5588",
+    "n_windows_total": 0,
+    "n_passes": 0,
+    "n_dates": 0,
+    "pre_windows": 0,
+    "post_windows": 0
+  }
+]

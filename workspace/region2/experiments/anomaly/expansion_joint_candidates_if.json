@@ -1,0 +1,1688 @@
+{
+  "generated": "2026-07-30T16:15:45.633345",
+  "method": "IsolationForest",
+  "parameters": {
+    "n_estimators": 300,
+    "contamination": 0.03,
+    "random_seed": 500
+  },
+  "statistics": {
+    "n_negatives": 1221,
+    "n_expansion_joint": 110,
+    "neg_if_mean": 0.3865014975198792,
+    "exp_if_mean": 0.3491133958783131,
+    "other_fault_if_mean": 0.44092668985958533,
+    "effect_size_cohens_d": -0.6266990277277235
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "window_id": "20151001_1_feat_0250_0034",
+      "pass_id": "20151001_1",
+      "center_pos": 1392.0,
+      "if_score": 0.4195420599350129,
+      "if_percentile": 0.9090909090909091,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 2,
+      "window_id": "20151001_1_feat_0250_0033",
+      "pass_id": "20151001_1",
+      "center_pos": 1367.0,
+      "if_score": 0.41921449477059325,
+      "if_percentile": 1.8181818181818181,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 3,
+      "window_id": "20151001_1_feat_0250_0035",
+      "pass_id": "20151001_1",
+      "center_pos": 1417.0,
+      "if_score": 0.41241090524099544,
+      "if_percentile": 2.727272727272727,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 4,
+      "window_id": "20151001_1_feat_0250_0026",
+      "pass_id": "20151001_1",
+      "center_pos": 1192.0,
+      "if_score": 0.4113386731542942,
+      "if_percentile": 3.6363636363636362,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 5,
+      "window_id": "20151001_1_feat_0250_0037",
+      "pass_id": "20151001_1",
+      "center_pos": 1467.0,
+      "if_score": 0.4100014308132004,
+      "if_percentile": 4.545454545454546,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 6,
+      "window_id": "20151001_1_feat_0250_0036",
+      "pass_id": "20151001_1",
+      "center_pos": 1442.0,
+      "if_score": 0.40981424586801773,
+      "if_percentile": 5.454545454545454,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 7,
+      "window_id": "20151001_1_feat_0250_0032",
+      "pass_id": "20151001_1",
+      "center_pos": 1342.0,
+      "if_score": 0.4073197404095782,
+      "if_percentile": 6.363636363636363,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 8,
+      "window_id": "20151001_1_feat_0250_0016",
+      "pass_id": "20151001_1",
+      "center_pos": 942.0,
+      "if_score": 0.4034518554981251,
+      "if_percentile": 7.2727272727272725,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 9,
+      "window_id": "20151001_1_feat_0250_0031",
+      "pass_id": "20151001_1",
+      "center_pos": 1317.0,
+      "if_score": 0.40147139394987785,
+      "if_percentile": 8.181818181818182,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 10,
+      "window_id": "20151001_1_feat_0250_0027",
+      "pass_id": "20151001_1",
+      "center_pos": 1217.0,
+      "if_score": 0.39469675265808674,
+      "if_percentile": 9.090909090909092,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 11,
+      "window_id": "20151001_1_feat_0250_0028",
+      "pass_id": "20151001_1",
+      "center_pos": 1242.0,
+      "if_score": 0.39428986674506183,
+      "if_percentile": 10.0,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 12,
+      "window_id": "20151001_1_feat_0250_0030",
+      "pass_id": "20151001_1",
+      "center_pos": 1292.0,
+      "if_score": 0.3942196371154477,
+      "if_percentile": 10.909090909090908,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 13,
+      "window_id": "20151001_1_feat_0250_0029",
+      "pass_id": "20151001_1",
+      "center_pos": 1267.0,
+      "if_score": 0.39328208267448056,
+      "if_percentile": 11.818181818181818,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 14,
+      "window_id": "20151001_1_feat_0250_0017",
+      "pass_id": "20151001_1",
+      "center_pos": 967.0,
+      "if_score": 0.38804233042396813,
+      "if_percentile": 12.727272727272727,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 15,
+      "window_id": "20151008_1_feat_0250_0030",
+      "pass_id": "20151008_1",
+      "center_pos": 1311.0,
+      "if_score": 0.38470252184906795,
+      "if_percentile": 13.636363636363635,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 16,
+      "window_id": "20151008_1_feat_0250_0032",
+      "pass_id": "20151008_1",
+      "center_pos": 1361.0,
+      "if_score": 0.383360756045558,
+      "if_percentile": 14.545454545454545,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 17,
+      "window_id": "20151008_1_feat_0250_0031",
+      "pass_id": "20151008_1",
+      "center_pos": 1336.0,
+      "if_score": 0.38244051330733814,
+      "if_percentile": 15.454545454545453,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 18,
+      "window_id": "20151008_1_feat_0250_0033",
+      "pass_id": "20151008_1",
+      "center_pos": 1386.0,
+      "if_score": 0.37774737157681426,
+      "if_percentile": 16.363636363636363,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 19,
+      "window_id": "20151008_1_feat_0250_0015",
+      "pass_id": "20151008_1",
+      "center_pos": 936.0,
+      "if_score": 0.375703256797367,
+      "if_percentile": 17.272727272727273,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 20,
+      "window_id": "20151008_1_feat_0250_0034",
+      "pass_id": "20151008_1",
+      "center_pos": 1411.0,
+      "if_score": 0.3756982983334865,
+      "if_percentile": 18.181818181818183,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 21,
+      "window_id": "20151001_1_feat_0250_0018",
+      "pass_id": "20151001_1",
+      "center_pos": 992.0,
+      "if_score": 0.37506645606344363,
+      "if_percentile": 19.090909090909093,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 22,
+      "window_id": "20151001_1_feat_0250_0025",
+      "pass_id": "20151001_1",
+      "center_pos": 1167.0,
+      "if_score": 0.37368185972639406,
+      "if_percentile": 20.0,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 23,
+      "window_id": "20151008_1_feat_0250_0016",
+      "pass_id": "20151008_1",
+      "center_pos": 961.0,
+      "if_score": 0.37039431609171086,
+      "if_percentile": 20.909090909090907,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 24,
+      "window_id": "20151001_1_feat_0250_0024",
+      "pass_id": "20151001_1",
+      "center_pos": 1142.0,
+      "if_score": 0.3672933349319904,
+      "if_percentile": 21.818181818181817,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 25,
+      "window_id": "20151001_1_feat_0250_0023",
+      "pass_id": "20151001_1",
+      "center_pos": 1117.0,
+      "if_score": 0.36704388487716116,
+      "if_percentile": 22.727272727272727,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 26,
+      "window_id": "20151008_1_feat_0250_0017",
+      "pass_id": "20151008_1",
+      "center_pos": 986.0,
+      "if_score": 0.3631911698324522,
+      "if_percentile": 23.636363636363637,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 27,
+      "window_id": "20151008_1_feat_0250_0018",
+      "pass_id": "20151008_1",
+      "center_pos": 1011.0,
+      "if_score": 0.36135493351609776,
+      "if_percentile": 24.545454545454547,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 28,
+      "window_id": "20151015_1_feat_0250_0027",
+      "pass_id": "20151015_1",
+      "center_pos": 1234.0,
+      "if_score": 0.36056774601403135,
+      "if_percentile": 25.454545454545453,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 29,
+      "window_id": "20151001_1_feat_0250_0019",
+      "pass_id": "20151001_1",
+      "center_pos": 1017.0,
+      "if_score": 0.35974367291330084,
+      "if_percentile": 26.36363636363636,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 30,
+      "window_id": "20151008_1_feat_0250_0019",
+      "pass_id": "20151008_1",
+      "center_pos": 1036.0,
+      "if_score": 0.35581749332117996,
+      "if_percentile": 27.27272727272727,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 31,
+      "window_id": "20151015_1_feat_0250_0017",
+      "pass_id": "20151015_1",
+      "center_pos": 984.0,
+      "if_score": 0.3545883435023575,
+      "if_percentile": 28.18181818181818,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 32,
+      "window_id": "20151008_1_feat_0250_0029",
+      "pass_id": "20151008_1",
+      "center_pos": 1286.0,
+      "if_score": 0.35301168431752633,
+      "if_percentile": 29.09090909090909,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 33,
+      "window_id": "20151001_1_feat_0250_0020",
+      "pass_id": "20151001_1",
+      "center_pos": 1042.0,
+      "if_score": 0.3529446460712472,
+      "if_percentile": 30.0,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 34,
+      "window_id": "20151015_1_feat_0250_0022",
+      "pass_id": "20151015_1",
+      "center_pos": 1109.0,
+      "if_score": 0.3511886180512391,
+      "if_percentile": 30.909090909090907,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 35,
+      "window_id": "20151001_1_feat_0250_0022",
+      "pass_id": "20151001_1",
+      "center_pos": 1092.0,
+      "if_score": 0.35069854034566755,
+      "if_percentile": 31.818181818181817,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 36,
+      "window_id": "20151015_1_feat_0250_0018",
+      "pass_id": "20151015_1",
+      "center_pos": 1009.0,
+      "if_score": 0.3497139693080901,
+      "if_percentile": 32.72727272727273,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 37,
+      "window_id": "20151015_1_feat_0250_0021",
+      "pass_id": "20151015_1",
+      "center_pos": 1084.0,
+      "if_score": 0.34895257242229205,
+      "if_percentile": 33.63636363636363,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 38,
+      "window_id": "20151015_1_feat_0250_0025",
+      "pass_id": "20151015_1",
+      "center_pos": 1184.0,
+      "if_score": 0.3487971858185136,
+      "if_percentile": 34.54545454545455,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 39,
+      "window_id": "20151015_1_feat_0250_0023",
+      "pass_id": "20151015_1",
+      "center_pos": 1134.0,
+      "if_score": 0.34876262079922815,
+      "if_percentile": 35.45454545454545,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 40,
+      "window_id": "20151015_1_feat_0250_0020",
+      "pass_id": "20151015_1",
+      "center_pos": 1059.0,
+      "if_score": 0.34874821848987864,
+      "if_percentile": 36.36363636363637,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 41,
+      "window_id": "20151015_1_feat_0250_0016",
+      "pass_id": "20151015_1",
+      "center_pos": 959.0,
+      "if_score": 0.34848255921729787,
+      "if_percentile": 37.27272727272727,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 42,
+      "window_id": "20151015_1_feat_0250_0026",
+      "pass_id": "20151015_1",
+      "center_pos": 1209.0,
+      "if_score": 0.3480973497519245,
+      "if_percentile": 38.18181818181819,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 43,
+      "window_id": "20151015_1_feat_0250_0019",
+      "pass_id": "20151015_1",
+      "center_pos": 1034.0,
+      "if_score": 0.34770109728803833,
+      "if_percentile": 39.09090909090909,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 44,
+      "window_id": "20151015_1_feat_0250_0024",
+      "pass_id": "20151015_1",
+      "center_pos": 1159.0,
+      "if_score": 0.34715047091184925,
+      "if_percentile": 40.0,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 45,
+      "window_id": "20151008_1_feat_0250_0028",
+      "pass_id": "20151008_1",
+      "center_pos": 1261.0,
+      "if_score": 0.3468138167776249,
+      "if_percentile": 40.909090909090914,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 46,
+      "window_id": "20151008_1_feat_0250_0020",
+      "pass_id": "20151008_1",
+      "center_pos": 1061.0,
+      "if_score": 0.34554755011724886,
+      "if_percentile": 41.81818181818181,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 47,
+      "window_id": "20151001_1_feat_0250_0021",
+      "pass_id": "20151001_1",
+      "center_pos": 1067.0,
+      "if_score": 0.34394412903368227,
+      "if_percentile": 42.72727272727273,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 48,
+      "window_id": "20151008_1_feat_0250_0021",
+      "pass_id": "20151008_1",
+      "center_pos": 1086.0,
+      "if_score": 0.34319809516473543,
+      "if_percentile": 43.63636363636363,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 49,
+      "window_id": "20151008_1_feat_0250_0024",
+      "pass_id": "20151008_1",
+      "center_pos": 1161.0,
+      "if_score": 0.3412557204201715,
+      "if_percentile": 44.54545454545455,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 50,
+      "window_id": "20151008_1_feat_0250_0023",
+      "pass_id": "20151008_1",
+      "center_pos": 1136.0,
+      "if_score": 0.3410312465971702,
+      "if_percentile": 45.45454545454545,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 51,
+      "window_id": "20151008_1_feat_0250_0022",
+      "pass_id": "20151008_1",
+      "center_pos": 1111.0,
+      "if_score": 0.3409369939670922,
+      "if_percentile": 46.36363636363636,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 52,
+      "window_id": "20151008_1_feat_0250_0027",
+      "pass_id": "20151008_1",
+      "center_pos": 1236.0,
+      "if_score": 0.34089945652342374,
+      "if_percentile": 47.27272727272727,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 53,
+      "window_id": "20151008_1_feat_0250_0025",
+      "pass_id": "20151008_1",
+      "center_pos": 1186.0,
+      "if_score": 0.3406836170468131,
+      "if_percentile": 48.18181818181818,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 54,
+      "window_id": "20151015_1_feat_0250_0028",
+      "pass_id": "20151015_1",
+      "center_pos": 1259.0,
+      "if_score": 0.3403407862589508,
+      "if_percentile": 49.09090909090909,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 55,
+      "window_id": "20151015_1_feat_0250_0029",
+      "pass_id": "20151015_1",
+      "center_pos": 1284.0,
+      "if_score": 0.3382032040924902,
+      "if_percentile": 50.0,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 56,
+      "window_id": "20151008_1_feat_0250_0026",
+      "pass_id": "20151008_1",
+      "center_pos": 1211.0,
+      "if_score": 0.3379351088155529,
+      "if_percentile": 50.90909090909091,
+      "event_id": "E154",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 57,
+      "window_id": "20151015_1_feat_0250_0031",
+      "pass_id": "20151015_1",
+      "center_pos": 1334.0,
+      "if_score": 0.3359769148765101,
+      "if_percentile": 51.81818181818182,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 58,
+      "window_id": "20151015_1_feat_0250_0036",
+      "pass_id": "20151015_1",
+      "center_pos": 1459.0,
+      "if_score": 0.33561942958183116,
+      "if_percentile": 52.72727272727272,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 59,
+      "window_id": "20151015_1_feat_0250_0030",
+      "pass_id": "20151015_1",
+      "center_pos": 1309.0,
+      "if_score": 0.3348111220088649,
+      "if_percentile": 53.63636363636364,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 60,
+      "window_id": "20150730_1_feat_0250_0027",
+      "pass_id": "20150730_1",
+      "center_pos": 1243.0,
+      "if_score": 0.334543519834542,
+      "if_percentile": 54.54545454545454,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 61,
+      "window_id": "20151015_1_feat_0250_0032",
+      "pass_id": "20151015_1",
+      "center_pos": 1359.0,
+      "if_score": 0.33444280054014747,
+      "if_percentile": 55.45454545454545,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 62,
+      "window_id": "20151015_1_feat_0250_0037",
+      "pass_id": "20151015_1",
+      "center_pos": 1484.0,
+      "if_score": 0.33411738343521846,
+      "if_percentile": 56.36363636363636,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 63,
+      "window_id": "20151015_1_feat_0250_0035",
+      "pass_id": "20151015_1",
+      "center_pos": 1434.0,
+      "if_score": 0.33357172945410307,
+      "if_percentile": 57.27272727272727,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 64,
+      "window_id": "20150730_1_feat_0250_0023",
+      "pass_id": "20150730_1",
+      "center_pos": 1143.0,
+      "if_score": 0.33350316828335935,
+      "if_percentile": 58.18181818181818,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 65,
+      "window_id": "20150730_1_feat_0250_0022",
+      "pass_id": "20150730_1",
+      "center_pos": 1118.0,
+      "if_score": 0.3333894776389757,
+      "if_percentile": 59.09090909090909,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 66,
+      "window_id": "20151015_1_feat_0250_0034",
+      "pass_id": "20151015_1",
+      "center_pos": 1409.0,
+      "if_score": 0.33330729039136975,
+      "if_percentile": 60.0,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 67,
+      "window_id": "20150730_1_feat_0250_0019",
+      "pass_id": "20150730_1",
+      "center_pos": 1043.0,
+      "if_score": 0.3325775358412324,
+      "if_percentile": 60.909090909090914,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 68,
+      "window_id": "20150730_1_feat_0250_0021",
+      "pass_id": "20150730_1",
+      "center_pos": 1093.0,
+      "if_score": 0.332183218509265,
+      "if_percentile": 61.81818181818181,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 69,
+      "window_id": "20150730_1_feat_0250_0020",
+      "pass_id": "20150730_1",
+      "center_pos": 1068.0,
+      "if_score": 0.33195755382206954,
+      "if_percentile": 62.727272727272734,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 70,
+      "window_id": "20150730_1_feat_0250_0017",
+      "pass_id": "20150730_1",
+      "center_pos": 993.0,
+      "if_score": 0.3319496684245565,
+      "if_percentile": 63.63636363636363,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 71,
+      "window_id": "20151015_1_feat_0250_0033",
+      "pass_id": "20151015_1",
+      "center_pos": 1384.0,
+      "if_score": 0.33190292556704765,
+      "if_percentile": 64.54545454545455,
+      "event_id": "E158",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 72,
+      "window_id": "20150730_1_feat_0250_0016",
+      "pass_id": "20150730_1",
+      "center_pos": 968.0,
+      "if_score": 0.33107254392995306,
+      "if_percentile": 65.45454545454545,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 73,
+      "window_id": "20150730_1_feat_0250_0034",
+      "pass_id": "20150730_1",
+      "center_pos": 1418.0,
+      "if_score": 0.3309812454240997,
+      "if_percentile": 66.36363636363637,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 74,
+      "window_id": "20150730_1_feat_0250_0028",
+      "pass_id": "20150730_1",
+      "center_pos": 1268.0,
+      "if_score": 0.33087325119226857,
+      "if_percentile": 67.27272727272727,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 75,
+      "window_id": "20150730_1_feat_0250_0025",
+      "pass_id": "20150730_1",
+      "center_pos": 1193.0,
+      "if_score": 0.3308604192842943,
+      "if_percentile": 68.18181818181817,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 76,
+      "window_id": "20150730_1_feat_0250_0036",
+      "pass_id": "20150730_1",
+      "center_pos": 1468.0,
+      "if_score": 0.3305833160203634,
+      "if_percentile": 69.0909090909091,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 77,
+      "window_id": "20150730_1_feat_0250_0030",
+      "pass_id": "20150730_1",
+      "center_pos": 1318.0,
+      "if_score": 0.3305586971048658,
+      "if_percentile": 70.0,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 78,
+      "window_id": "20150730_1_feat_0250_0024",
+      "pass_id": "20150730_1",
+      "center_pos": 1168.0,
+      "if_score": 0.3304066215376685,
+      "if_percentile": 70.9090909090909,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 79,
+      "window_id": "20150730_1_feat_0250_0032",
+      "pass_id": "20150730_1",
+      "center_pos": 1368.0,
+      "if_score": 0.3302568759733306,
+      "if_percentile": 71.81818181818181,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 80,
+      "window_id": "20150730_1_feat_0250_0026",
+      "pass_id": "20150730_1",
+      "center_pos": 1218.0,
+      "if_score": 0.3302400827380801,
+      "if_percentile": 72.72727272727273,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 81,
+      "window_id": "20150730_1_feat_0250_0018",
+      "pass_id": "20150730_1",
+      "center_pos": 1018.0,
+      "if_score": 0.33007497784629986,
+      "if_percentile": 73.63636363636363,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 82,
+      "window_id": "20150730_1_feat_0250_0031",
+      "pass_id": "20150730_1",
+      "center_pos": 1343.0,
+      "if_score": 0.32987567905222487,
+      "if_percentile": 74.54545454545455,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 83,
+      "window_id": "20150730_1_feat_0250_0029",
+      "pass_id": "20150730_1",
+      "center_pos": 1293.0,
+      "if_score": 0.32985756260234744,
+      "if_percentile": 75.45454545454545,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 84,
+      "window_id": "20150730_1_feat_0250_0033",
+      "pass_id": "20150730_1",
+      "center_pos": 1393.0,
+      "if_score": 0.3298088470925452,
+      "if_percentile": 76.36363636363637,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 85,
+      "window_id": "20150730_2_feat_0250_0028",
+      "pass_id": "20150730_2",
+      "center_pos": 1263.0,
+      "if_score": 0.3297491736511467,
+      "if_percentile": 77.27272727272727,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 86,
+      "window_id": "20150730_1_feat_0250_0037",
+      "pass_id": "20150730_1",
+      "center_pos": 1493.0,
+      "if_score": 0.32974160214691584,
+      "if_percentile": 78.18181818181819,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 87,
+      "window_id": "20150730_2_feat_0250_0018",
+      "pass_id": "20150730_2",
+      "center_pos": 1013.0,
+      "if_score": 0.32968316168652106,
+      "if_percentile": 79.0909090909091,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 88,
+      "window_id": "20150730_1_feat_0250_0035",
+      "pass_id": "20150730_1",
+      "center_pos": 1443.0,
+      "if_score": 0.32944417438204715,
+      "if_percentile": 80.0,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 89,
+      "window_id": "20150730_2_feat_0250_0037",
+      "pass_id": "20150730_2",
+      "center_pos": 1488.0,
+      "if_score": 0.32931790590912874,
+      "if_percentile": 80.9090909090909,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 90,
+      "window_id": "20150730_2_feat_0250_0019",
+      "pass_id": "20150730_2",
+      "center_pos": 1038.0,
+      "if_score": 0.32886928116550374,
+      "if_percentile": 81.81818181818183,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 91,
+      "window_id": "20150730_2_feat_0250_0035",
+      "pass_id": "20150730_2",
+      "center_pos": 1438.0,
+      "if_score": 0.32860887874889205,
+      "if_percentile": 82.72727272727273,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 92,
+      "window_id": "20150730_2_feat_0250_0036",
+      "pass_id": "20150730_2",
+      "center_pos": 1463.0,
+      "if_score": 0.3284229297274275,
+      "if_percentile": 83.63636363636363,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 93,
+      "window_id": "20150730_1_feat_0250_0015",
+      "pass_id": "20150730_1",
+      "center_pos": 943.0,
+      "if_score": 0.328384797678679,
+      "if_percentile": 84.54545454545455,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 94,
+      "window_id": "20150730_2_feat_0250_0020",
+      "pass_id": "20150730_2",
+      "center_pos": 1063.0,
+      "if_score": 0.32820988170289717,
+      "if_percentile": 85.45454545454545,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 95,
+      "window_id": "20150730_2_feat_0250_0021",
+      "pass_id": "20150730_2",
+      "center_pos": 1088.0,
+      "if_score": 0.32803466452559477,
+      "if_percentile": 86.36363636363636,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 96,
+      "window_id": "20150730_2_feat_0250_0022",
+      "pass_id": "20150730_2",
+      "center_pos": 1113.0,
+      "if_score": 0.32785733289354685,
+      "if_percentile": 87.27272727272727,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 97,
+      "window_id": "20150730_2_feat_0250_0023",
+      "pass_id": "20150730_2",
+      "center_pos": 1138.0,
+      "if_score": 0.32776365921480305,
+      "if_percentile": 88.18181818181819,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 98,
+      "window_id": "20150730_2_feat_0250_0017",
+      "pass_id": "20150730_2",
+      "center_pos": 988.0,
+      "if_score": 0.32776110890451665,
+      "if_percentile": 89.0909090909091,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 99,
+      "window_id": "20150730_2_feat_0250_0034",
+      "pass_id": "20150730_2",
+      "center_pos": 1413.0,
+      "if_score": 0.32725694734626404,
+      "if_percentile": 90.0,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 100,
+      "window_id": "20150730_2_feat_0250_0024",
+      "pass_id": "20150730_2",
+      "center_pos": 1163.0,
+      "if_score": 0.3271848704773463,
+      "if_percentile": 90.9090909090909,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "high"
+    },
+    {
+      "rank": 101,
+      "window_id": "20150730_2_feat_0250_0029",
+      "pass_id": "20150730_2",
+      "center_pos": 1288.0,
+      "if_score": 0.32619926179246833,
+      "if_percentile": 91.81818181818183,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "medium"
+    },
+    {
+      "rank": 102,
+      "window_id": "20150730_2_feat_0250_0025",
+      "pass_id": "20150730_2",
+      "center_pos": 1188.0,
+      "if_score": 0.3259505931615971,
+      "if_percentile": 92.72727272727272,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "medium"
+    },
+    {
+      "rank": 103,
+      "window_id": "20150730_2_feat_0250_0031",
+      "pass_id": "20150730_2",
+      "center_pos": 1338.0,
+      "if_score": 0.32582458728461683,
+      "if_percentile": 93.63636363636364,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "medium"
+    },
+    {
+      "rank": 104,
+      "window_id": "20150730_2_feat_0250_0032",
+      "pass_id": "20150730_2",
+      "center_pos": 1363.0,
+      "if_score": 0.32566658475523014,
+      "if_percentile": 94.54545454545455,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "medium"
+    },
+    {
+      "rank": 105,
+      "window_id": "20150730_2_feat_0250_0033",
+      "pass_id": "20150730_2",
+      "center_pos": 1388.0,
+      "if_score": 0.32564671114673444,
+      "if_percentile": 95.45454545454545,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "medium"
+    },
+    {
+      "rank": 106,
+      "window_id": "20150730_2_feat_0250_0026",
+      "pass_id": "20150730_2",
+      "center_pos": 1213.0,
+      "if_score": 0.3255851341962705,
+      "if_percentile": 96.36363636363636,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "medium"
+    },
+    {
+      "rank": 107,
+      "window_id": "20150730_2_feat_0250_0030",
+      "pass_id": "20150730_2",
+      "center_pos": 1313.0,
+      "if_score": 0.325365220726895,
+      "if_percentile": 97.27272727272728,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "medium"
+    },
+    {
+      "rank": 108,
+      "window_id": "20150730_2_feat_0250_0027",
+      "pass_id": "20150730_2",
+      "center_pos": 1238.0,
+      "if_score": 0.32532584310280294,
+      "if_percentile": 98.18181818181819,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "medium"
+    },
+    {
+      "rank": 109,
+      "window_id": "20150730_2_feat_0250_0016",
+      "pass_id": "20150730_2",
+      "center_pos": 963.0,
+      "if_score": 0.3252988570040599,
+      "if_percentile": 99.0909090909091,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "medium"
+    },
+    {
+      "rank": 110,
+      "window_id": "20150730_2_feat_0250_0015",
+      "pass_id": "20150730_2",
+      "center_pos": 938.0,
+      "if_score": 0.3234858697108579,
+      "if_percentile": 100.0,
+      "event_id": "E151",
+      "n_blocks": 10,
+      "tier": "medium"
+    }
+  ],
+  "top_negative_anomalies": [
+    {
+      "rank": 1,
+      "window_id": "20140613_3_feat_0250_0029",
+      "pass_id": "20140613_3",
+      "center_pos": 1275.0,
+      "if_score": 0.7157868723231756,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 2,
+      "window_id": "20140613_3_feat_0250_0031",
+      "pass_id": "20140613_3",
+      "center_pos": 1325.0,
+      "if_score": 0.7154113187890359,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 3,
+      "window_id": "20140613_3_feat_0250_0030",
+      "pass_id": "20140613_3",
+      "center_pos": 1300.0,
+      "if_score": 0.715141441357024,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 4,
+      "window_id": "20140613_3_feat_0250_0028",
+      "pass_id": "20140613_3",
+      "center_pos": 1250.0,
+      "if_score": 0.7015655748152565,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 5,
+      "window_id": "20140613_3_feat_0250_0027",
+      "pass_id": "20140613_3",
+      "center_pos": 1225.0,
+      "if_score": 0.6868562683517867,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 6,
+      "window_id": "20140613_3_feat_0250_0026",
+      "pass_id": "20140613_3",
+      "center_pos": 1200.0,
+      "if_score": 0.6422171360634472,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 7,
+      "window_id": "20140613_3_feat_0250_0013",
+      "pass_id": "20140613_3",
+      "center_pos": 875.0,
+      "if_score": 0.636227973314066,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 8,
+      "window_id": "20140613_3_feat_0250_0016",
+      "pass_id": "20140613_3",
+      "center_pos": 950.0,
+      "if_score": 0.6346348450048405,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 9,
+      "window_id": "20140613_3_feat_0250_0012",
+      "pass_id": "20140613_3",
+      "center_pos": 850.0,
+      "if_score": 0.6333581876516453,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 10,
+      "window_id": "20140613_3_feat_0250_0014",
+      "pass_id": "20140613_3",
+      "center_pos": 900.0,
+      "if_score": 0.6287904527379929,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 11,
+      "window_id": "20140613_3_feat_0250_0011",
+      "pass_id": "20140613_3",
+      "center_pos": 825.0,
+      "if_score": 0.6272010984242811,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 12,
+      "window_id": "20140613_3_feat_0250_0017",
+      "pass_id": "20140613_3",
+      "center_pos": 975.0,
+      "if_score": 0.6266211670917766,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 13,
+      "window_id": "20140613_3_feat_0250_0018",
+      "pass_id": "20140613_3",
+      "center_pos": 1000.0,
+      "if_score": 0.6245052784287721,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 14,
+      "window_id": "20140613_3_feat_0250_0015",
+      "pass_id": "20140613_3",
+      "center_pos": 925.0,
+      "if_score": 0.6226647907488853,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 15,
+      "window_id": "20140411_1_feat_0250_0021",
+      "pass_id": "20140411_1",
+      "center_pos": 1087.0,
+      "if_score": 0.6191896367632467,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 16,
+      "window_id": "20140411_1_feat_0250_0022",
+      "pass_id": "20140411_1",
+      "center_pos": 1112.0,
+      "if_score": 0.6180303780095663,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 17,
+      "window_id": "20140606_1_feat_0250_0027",
+      "pass_id": "20140606_1",
+      "center_pos": 1225.0,
+      "if_score": 0.6157569281617117,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 18,
+      "window_id": "20140411_1_feat_0250_0020",
+      "pass_id": "20140411_1",
+      "center_pos": 1062.0,
+      "if_score": 0.6122442127595189,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 19,
+      "window_id": "20140606_1_feat_0250_0025",
+      "pass_id": "20140606_1",
+      "center_pos": 1175.0,
+      "if_score": 0.609238136088239,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 20,
+      "window_id": "20140606_1_feat_0250_0030",
+      "pass_id": "20140606_1",
+      "center_pos": 1300.0,
+      "if_score": 0.6082255381265284,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 21,
+      "window_id": "20140606_1_feat_0250_0002",
+      "pass_id": "20140606_1",
+      "center_pos": 600.0,
+      "if_score": 0.6070761973400373,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 22,
+      "window_id": "20140606_1_feat_0250_0022",
+      "pass_id": "20140606_1",
+      "center_pos": 1100.0,
+      "if_score": 0.6059003399305767,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 23,
+      "window_id": "20140411_1_feat_0250_0023",
+      "pass_id": "20140411_1",
+      "center_pos": 1137.0,
+      "if_score": 0.6053639883322676,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 24,
+      "window_id": "20140606_1_feat_0250_0026",
+      "pass_id": "20140606_1",
+      "center_pos": 1200.0,
+      "if_score": 0.6051531499750057,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 25,
+      "window_id": "20140606_1_feat_0250_0023",
+      "pass_id": "20140606_1",
+      "center_pos": 1125.0,
+      "if_score": 0.6046029988882001,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 26,
+      "window_id": "20140530_1_feat_0250_0004",
+      "pass_id": "20140530_1",
+      "center_pos": 660.0,
+      "if_score": 0.6034133578761118,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 27,
+      "window_id": "20140606_1_feat_0250_0024",
+      "pass_id": "20140606_1",
+      "center_pos": 1150.0,
+      "if_score": 0.5997814431242436,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 28,
+      "window_id": "20140411_1_feat_0250_0019",
+      "pass_id": "20140411_1",
+      "center_pos": 1037.0,
+      "if_score": 0.5991889354178667,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 29,
+      "window_id": "20140613_3_feat_0250_0019",
+      "pass_id": "20140613_3",
+      "center_pos": 1025.0,
+      "if_score": 0.5986366233901355,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 30,
+      "window_id": "20140606_1_feat_0250_0031",
+      "pass_id": "20140606_1",
+      "center_pos": 1325.0,
+      "if_score": 0.5982837230677875,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 31,
+      "window_id": "20140411_1_feat_0250_0026",
+      "pass_id": "20140411_1",
+      "center_pos": 1212.0,
+      "if_score": 0.598206181570709,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 32,
+      "window_id": "20140613_3_feat_0250_0024",
+      "pass_id": "20140613_3",
+      "center_pos": 1150.0,
+      "if_score": 0.5957912137742247,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 33,
+      "window_id": "20140613_1_feat_0250_0022",
+      "pass_id": "20140613_1",
+      "center_pos": 1097.0,
+      "if_score": 0.5950053442115559,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 34,
+      "window_id": "20140530_1_feat_0250_0023",
+      "pass_id": "20140530_1",
+      "center_pos": 1135.0,
+      "if_score": 0.5938180257259854,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 35,
+      "window_id": "20140606_1_feat_0250_0003",
+      "pass_id": "20140606_1",
+      "center_pos": 625.0,
+      "if_score": 0.5927917638820503,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 36,
+      "window_id": "20140411_1_feat_0250_0000",
+      "pass_id": "20140411_1",
+      "center_pos": 562.0,
+      "if_score": 0.5921758270699161,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 37,
+      "window_id": "20140606_1_feat_0250_0021",
+      "pass_id": "20140606_1",
+      "center_pos": 1075.0,
+      "if_score": 0.5919691323363584,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 38,
+      "window_id": "20140606_1_feat_0250_0000",
+      "pass_id": "20140606_1",
+      "center_pos": 550.0,
+      "if_score": 0.5902476278517276,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 39,
+      "window_id": "20140530_1_feat_0250_0031",
+      "pass_id": "20140530_1",
+      "center_pos": 1335.0,
+      "if_score": 0.5902202157088647,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 40,
+      "window_id": "20140613_3_feat_0250_0025",
+      "pass_id": "20140613_3",
+      "center_pos": 1175.0,
+      "if_score": 0.5893700798488561,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 41,
+      "window_id": "20140411_1_feat_0250_0001",
+      "pass_id": "20140411_1",
+      "center_pos": 587.0,
+      "if_score": 0.5887274559031449,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 42,
+      "window_id": "20140530_1_feat_0250_0003",
+      "pass_id": "20140530_1",
+      "center_pos": 635.0,
+      "if_score": 0.5884183694432,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 43,
+      "window_id": "20140613_1_feat_0250_0002",
+      "pass_id": "20140613_1",
+      "center_pos": 597.0,
+      "if_score": 0.5879715427911831,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 44,
+      "window_id": "20140613_3_feat_0250_0020",
+      "pass_id": "20140613_3",
+      "center_pos": 1050.0,
+      "if_score": 0.587223140155633,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 45,
+      "window_id": "20140530_1_feat_0250_0002",
+      "pass_id": "20140530_1",
+      "center_pos": 610.0,
+      "if_score": 0.5870247084637591,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 46,
+      "window_id": "20140411_1_feat_0250_0002",
+      "pass_id": "20140411_1",
+      "center_pos": 612.0,
+      "if_score": 0.5855349206959837,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 47,
+      "window_id": "20140606_1_feat_0250_0004",
+      "pass_id": "20140606_1",
+      "center_pos": 650.0,
+      "if_score": 0.5853661114059544,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 48,
+      "window_id": "20140411_1_feat_0250_0003",
+      "pass_id": "20140411_1",
+      "center_pos": 637.0,
+      "if_score": 0.5847107687073514,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 49,
+      "window_id": "20140530_1_feat_0250_0024",
+      "pass_id": "20140530_1",
+      "center_pos": 1160.0,
+      "if_score": 0.5838311682459474,
+      "type": "negative_anomaly"
+    },
+    {
+      "rank": 50,
+      "window_id": "20140530_1_feat_0250_0025",
+      "pass_id": "20140530_1",
+      "center_pos": 1185.0,
+      "if_score": 0.5836050724806076,
+      "type": "negative_anomaly"
+    }
+  ],
+  "per_pass_stats": [
+    {
+      "pass_id": "20150730_1",
+      "n_windows": 23,
+      "mean_if_score": 0.33100542766782537,
+      "max_if_score": 0.334543519834542,
+      "n_high_tier": 23
+    },
+    {
+      "pass_id": "20150730_2",
+      "n_windows": 23,
+      "mean_if_score": 0.32708993299283134,
+      "max_if_score": 0.3297491736511467,
+      "n_high_tier": 13
+    },
+    {
+      "pass_id": "20151001_1",
+      "n_windows": 22,
+      "mean_if_score": 0.3886141815099831,
+      "max_if_score": 0.4195420599350129,
+      "n_high_tier": 22
+    },
+    {
+      "pass_id": "20151008_1",
+      "n_windows": 20,
+      "mean_if_score": 0.35808619602092157,
+      "max_if_score": 0.38470252184906795,
+      "n_high_tier": 20
+    },
+    {
+      "pass_id": "20151015_1",
+      "n_windows": 22,
+      "mean_if_score": 0.34341110626278515,
+      "max_if_score": 0.36056774601403135,
+      "n_high_tier": 22
+    }
+  ],
+  "per_event_stats": [
+    {
+      "event_id": "E151",
+      "n_windows": 68,
+      "mean_if_score": 0.3483191954178637,
+      "max_if_score": 0.4195420599350129
+    },
+    {
+      "event_id": "E154",
+      "n_windows": 20,
+      "mean_if_score": 0.35808619602092157,
+      "max_if_score": 0.38470252184906795
+    },
+    {
+      "event_id": "E158",
+      "n_windows": 22,
+      "mean_if_score": 0.34341110626278515,
+      "max_if_score": 0.36056774601403135
+    }
+  ]
+}

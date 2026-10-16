@@ -1,0 +1,109 @@
+{
+  "status": "frozen_before_cached_target_inference",
+  "created_utc": "2026-10-15T06:15:05.693829+00:00",
+  "source_final_selection_sha256": "af6cdee59875ea495bc6d5c677463c0d4f59e1025826ff953edbe82bf9b9a500",
+  "models": [
+    "A_P05_PARALLEL_b100_r1",
+    "A_P07_PARALLEL_b100_r1"
+  ],
+  "baseline": "v11 CR136_051 (existing scores reused and model inference rechecked)",
+  "records": 12,
+  "conditions": {
+    "original": [
+      1,
+      1,
+      1
+    ],
+    "all_gain_090": [
+      0.9,
+      0.9,
+      0.9
+    ],
+    "all_gain_110": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "c1_gain_090": [
+      0.9,
+      1.0,
+      1.0
+    ],
+    "c1_gain_110": [
+      1.1,
+      1.0,
+      1.0
+    ],
+    "c2_gain_090": [
+      1.0,
+      0.9,
+      1.0
+    ],
+    "c2_gain_110": [
+      1.0,
+      1.1,
+      1.0
+    ],
+    "c3_gain_090": [
+      1.0,
+      1.0,
+      0.9
+    ],
+    "c3_gain_110": [
+      1.0,
+      1.0,
+      1.1
+    ],
+    "c1_polarity_flip": [
+      -1.0,
+      1.0,
+      1.0
+    ],
+    "c2_polarity_flip": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "c3_polarity_flip": [
+      1.0,
+      1.0,
+      -1.0
+    ]
+  },
+  "feature_layout": "RAW136 then PCA_COMPONENT136; unchanged12x272 cached matrices",
+  "metrics": "No AP. Absolute condition-minus-original score changes / each model own training112 score standard deviation; within12 Spearman vs own original; compare normalized sensitivity with v11; direction/region descriptive",
+  "new_model_fit_calls": 0,
+  "target_labels_read": false,
+  "raw_waveform_reopened": false,
+  "scope": "These12 previously inspected unlabeled records are robustness diagnostics, not independent labeled confirmation. No target calibration. Lower sensitivity not higher task accuracy. Polarity inversion not travel-direction transfer.",
+  "input_sha256": {
+    "protocol\\FINAL_REPRODUCTION_FREEZE.json": "af6cdee59875ea495bc6d5c677463c0d4f59e1025826ff953edbe82bf9b9a500",
+    "src\\stability_core_r1.py": "97eacb6c71c19a67b04144e5235b42712f3f4ee1ad9210799fc752e787789fc0",
+    "src\\fast_pair_solver.py": "febd1c1f98bdb3258556b0a7ccfafe7bacf1aacebb573f7090bf18c4bf82785a",
+    "inputs\\RAW.npy": "97aefd42d12b0b1cf75375ea624103c1ccd315ca681dd6bc2c2ca6a0afc903b2",
+    "inputs\\PCA_COMPONENT.npy": "534f5105b49152b1197f925d8d896b2fa8015e7b834acfdec00fa9fde0410417",
+    "../rail_denoising_iteration_20261015_v11/inputs\\source_records_label_free.csv": "fcdd53d42100ee7daf39eaa1ee3ababb8779f1378ca94a5e4ae51c2ea18d0b1b",
+    "../rail_denoising_iteration_20261015_v11/models\\CR136_051.pkl": "84466ce29aea73b55f24bec78ff1292560941504c0e03c631d9b0786591cc436",
+    "generalization\\regional_stress\\REGIONAL_STRESS_PROTOCOL_FREEZE.json": "10ef6d36c5afeb3e73e853988a0476d8e7ff769af19d5a049ae274b0e4f52c7f",
+    "generalization\\regional_stress\\RECORD_INDEX.csv": "a35b3b2772ed1eefb713133f3a3bd55f7ead3a1a1fa4310f9ac286e6d7ed2672",
+    "generalization\\regional_stress\\FROZEN_MODEL_STRESS_SCORES.csv": "46aae9799831430842da70da5fa9a1b7a05559a8d9af4f9fd80c7b30aa19e7ae",
+    "generalization\\GENERALIZATION_RECEIPT.json": "88e1fa38a485d5420e2ce564cece91abf5833a9565572bf104aceca57f0c7b45",
+    "generalization\\regional_stress\\features\\original.npy": "184ec705c66d6c67ac8786766a029b619b04bd24c99ca5f1838090224afb3d61",
+    "generalization\\regional_stress\\features\\all_gain_090.npy": "11fcad3830b8c0715e0a64d4e113f80385cde4891be7e1c948d6dace11cfe770",
+    "generalization\\regional_stress\\features\\all_gain_110.npy": "48a80dfe739c5ac4b8542374ba78ddd65d0f422f869b37941f2821a9a99a6c78",
+    "generalization\\regional_stress\\features\\c1_gain_090.npy": "212fc26e55e9468ce937a2a821d20c1cea149b0ed4f2879a0bba11da54f5287f",
+    "generalization\\regional_stress\\features\\c1_gain_110.npy": "65f3d99ba744d869bc09aca04abbab811c43d00511aa622f4d03808c62ce27bc",
+    "generalization\\regional_stress\\features\\c2_gain_090.npy": "a2179700ff28f926b926e8f892cfd134f9088ea538151d0a6499041a9dd945ac",
+    "generalization\\regional_stress\\features\\c2_gain_110.npy": "711e2a70c088153deebb1cb948917e2c4624277f082bdbd6cb0289576dd47e4b",
+    "generalization\\regional_stress\\features\\c3_gain_090.npy": "033b06eaf3f8af6bea1efa609821914433f1f10538fa70964cbb3a4d4cfb04cb",
+    "generalization\\regional_stress\\features\\c3_gain_110.npy": "39aed66c263e881c52f8dfb11c5c8349f4b589dc9a928a5a1cd16405e09a1ed3",
+    "generalization\\regional_stress\\features\\c1_polarity_flip.npy": "184ec705c66d6c67ac8786766a029b619b04bd24c99ca5f1838090224afb3d61",
+    "generalization\\regional_stress\\features\\c2_polarity_flip.npy": "184ec705c66d6c67ac8786766a029b619b04bd24c99ca5f1838090224afb3d61",
+    "generalization\\regional_stress\\features\\c3_polarity_flip.npy": "184ec705c66d6c67ac8786766a029b619b04bd24c99ca5f1838090224afb3d61",
+    "trials\\A_P05_PARALLEL_b100_r1.json": "675242135c7f5abc01453202b9157b735fb20d0bc931efe35dc3dd40b47b2aec",
+    "models\\A_P05_PARALLEL_b100_r1.pkl": "79d70ccdaaff6784c7b3aadbe30fe4b7077590348b699f1826b36d4638c23463",
+    "trials\\A_P07_PARALLEL_b100_r1.json": "5d16f8c8382b3fa540ae2269327a16ab2466e99d1b68cfe921371b9b2e3a29bf",
+    "models\\A_P07_PARALLEL_b100_r1.pkl": "707317176035361a5953999f42c899ccccc1553b9a47973de0e209efeecbb745"
+  },
+  "code_sha256": "7ab20cfccf672b14a8e5451774894092d167689f8fa52993a82cc3bb5adca0fd"
+}

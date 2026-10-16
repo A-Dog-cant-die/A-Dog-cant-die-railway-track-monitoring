@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "utc": "2026-10-15T06:25:03.562188+00:00",
+  "reflection_sha256": "eb091e6c445edb1b440f200b2159e72958f086cab60d209f310b7a8aece06939",
+  "source_sha256": {
+    "protocol/ROUND2_STABILITY_FREEZE.json": "db9dc250c8ad3679e94de59581649cef8a95ac7486fd7d2b19445828b3c8075f",
+    "audit/FINAL_TABLES_INDEPENDENT_AUDIT.json": "d493a5e3012521c83728d872f05e3168e8aaf206f4f86d1a1038a3f3d24aeb61",
+    "audit/FINAL_FIT_ACCOUNTING_v2.json": "5fa3d09cf3ed6f4aa95b8953c18452c1a287b2cb31aa092253f2fc1f961428a1",
+    "reports/data/ALL_324_FORMAL_RESULTS.csv": "059c1d9a32658a7ce2a7454324557226f9bc0e848275629a24b11692e0b1975c",
+    "reports/data/ALL_METHOD_STABILITY_SUMMARY.csv": "a73f3c49afabf6907c91dca22783cfe8acc79005320d580947c89f7401239eb7"
+  },
+  "new_fit_calls": 0,
+  "scope": "Descriptive reflection after frozen round 2; no further model or parameter search."
+}

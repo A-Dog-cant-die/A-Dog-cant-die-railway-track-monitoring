@@ -1,0 +1,18 @@
+============================================================
+COCHLEAR FEATURE VISUALIZATION
+============================================================
+
+[1/4] Loading data...
+  Pos=30449 Neg=82439
+
+[2/4] Panel A: Channel envelope profiles...
+  Saved: fig_a_channel_profiles.pdf
+
+[3/4] Panel B: Per-channel discriminability...
+  Saved: fig_b_channel_discriminability.pdf
+
+[4/4] Panel C: Channel-frequency importance map...
+  Saved: fig_c_importance_map.pdf
+
+All figures saved to: d:\RAILWAY\workspace\region5\experiments\figures
+Done.

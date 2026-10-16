@@ -1,0 +1,10 @@
+{
+  "scope": "read-only diagnostics, no predictor fitting",
+  "events": [
+    {"order": 1, "status": "failed", "error": "AttributeError: stats.nunique is a DataFrame method, not the named aggregate column", "repair": "Explicit stats['nunique']; no old outputs changed", "fit_calls": 0},
+    {"order": 2, "status": "failed", "error": "KeyError effective_C in full-budget reused trial receipt", "repair": "Follow reused_from to original CR136_051 details, retain alias spec and prediction", "fit_calls": 0},
+    {"order": 3, "status": "completed", "description": "Nine unique valid member support and metric reconstruction", "fit_calls": 0},
+    {"order": 4, "status": "completed", "description": "Added independent tie-aware AP contribution and rank damage recomputation; all diagnostic tables regenerated", "fit_calls": 0}
+  ],
+  "note": "Reconstructed train standardization and SVD are explicitly descriptive numerical audits; no learned predictor or updated prediction was produced. Script hash in DIAGNOSIS_RECEIPT identifies delivered implementation."
+}

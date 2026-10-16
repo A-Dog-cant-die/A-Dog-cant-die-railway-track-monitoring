@@ -1,0 +1,8 @@
+fault_type,n_events_s90,n_windows_s90,n_passes_s90,events_s90,passes_s90,event_ids_s90,n_events_s60,n_windows_s60,n_passes_s60,events_s60,passes_s60,event_ids_s60
+expansion_joint_replacement,3,110,5,"E151,E154,E158","20150730_1,20150730_2,20151001_1,20151008_1,20151015_1","['E151', 'E154', 'E158']",3,79,3,"E151,E154,E158","20151001_1,20151008_1,20151015_1","['E151', 'E154', 'E158']"
+frog_closure_rail_replacement,0,0,0,,,,1,14,1,E101,20150507_1,['E101']
+frog_replacement,2,12,2,"E001,E013","20140411_1,20140502_1","['E001', 'E013']",2,37,2,"E001,E013","20140411_1,20140502_1","['E001', 'E013']"
+point_replacement,3,17,4,"E101,E103,E107","20150313_1,20150507_1,20150522_1,20150611_1","['E101', 'E103', 'E107']",0,0,0,,,
+point_stock_rail_replacement,0,0,0,,,,1,14,1,E103,20150522_1,['E103']
+rail_concrete_replacement,1,5,1,E024,20140530_1,['E024'],1,14,2,E024,"20140502_1,20140530_1",['E024']
+stock_point_replacement,0,0,0,,,,1,14,1,E107,20150611_1,['E107']

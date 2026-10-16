@@ -1,0 +1,3 @@
+trial_id,status,max_abs_score_difference,bitwise_equal_scores,AP
+REPRO_A_P05_PARALLEL_b100_r1,success,0.0,True,0.9540723468338819
+REPRO_A_P07_PARALLEL_b100_r1,success,0.0,True,0.8855278806904425

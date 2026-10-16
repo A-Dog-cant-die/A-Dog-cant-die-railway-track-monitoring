@@ -1,0 +1,63 @@
+{
+  "generated": "2026-07-30T16:14:44.700077",
+  "parameters": {
+    "n_epochs": 15,
+    "batch_size": 32,
+    "embedding_dim": 128,
+    "n_repeats": 5,
+    "random_seed": 300,
+    "device": "cpu",
+    "n_unlabeled_pretrain": 1221,
+    "pretrain_time_s": 9.277018070220947
+  },
+  "probe_results": {
+    "frog_replacement": {
+      "contrastive_embedding": {
+        "pr_auc_mean": 1.0,
+        "pr_auc_std": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "baseline_summary": {
+        "pr_auc_mean": 0.9166666666666666,
+        "pr_auc_std": 0.0,
+        "values": [
+          0.9166666666666666,
+          0.9166666666666666,
+          0.9166666666666666,
+          0.9166666666666666,
+          0.9166666666666666
+        ]
+      }
+    },
+    "point_replacement": {
+      "contrastive_embedding": {
+        "pr_auc_mean": 0.3708333333333333,
+        "pr_auc_std": 0.0,
+        "values": [
+          0.3708333333333333,
+          0.3708333333333333,
+          0.3708333333333333,
+          0.3708333333333333,
+          0.3708333333333333
+        ]
+      },
+      "baseline_summary": {
+        "pr_auc_mean": 0.3638095238095238,
+        "pr_auc_std": 0.0,
+        "values": [
+          0.3638095238095238,
+          0.3638095238095238,
+          0.3638095238095238,
+          0.3638095238095238,
+          0.3638095238095238
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,116 @@
+[1/7] loading source predictions and current inputs
+[2/7] fixed source rows: train=43074 test=47613 test_passes=221
+[3/7] applying pretransform-only branch
+[4/7] fitting the single pretransform-only model
+[5/7] reloading new prediction CSV and recomputing metrics
+[6/7] outputs saved and independently reloaded
+{
+  "global_metrics": {
+    "raw": {
+      "average_precision": 0.4942599192094487,
+      "roc_auc": 0.6809427846215124
+    },
+    "pretransform_only": {
+      "average_precision": 0.48153443918793365,
+      "roc_auc": 0.6606034000301553
+    },
+    "pass_only": {
+      "average_precision": 0.4548188166772638,
+      "roc_auc": 0.6372320277342431
+    },
+    "normalized": {
+      "average_precision": 0.462989573738669,
+      "roc_auc": 0.6435850136417381
+    }
+  },
+  "deltas_minus_raw": {
+    "pretransform_only": {
+      "average_precision": -0.012725480021515023,
+      "roc_auc": -0.02033938459135709
+    },
+    "pass_only": {
+      "average_precision": -0.03944110253218486,
+      "roc_auc": -0.04371075688726922
+    },
+    "normalized": {
+      "average_precision": -0.03127034547077967,
+      "roc_auc": -0.03735777097977422
+    }
+  },
+  "ranking_diagnostics": [
+    {
+      "negative_group": "both_class_passes",
+      "positive_source": "same_154_passes",
+      "negative_pass_count": 154,
+      "negative_window_count": 18861,
+      "positive_window_count": 14339,
+      "branch": "raw",
+      "negative_score_higher_rate_tie_half": 0.397895327920098
+    },
+    {
+      "negative_group": "both_class_passes",
+      "positive_source": "same_154_passes",
+      "negative_pass_count": 154,
+      "negative_window_count": 18861,
+      "positive_window_count": 14339,
+      "branch": "pretransform_only",
+      "negative_score_higher_rate_tie_half": 0.40472343101644365
+    },
+    {
+      "negative_group": "both_class_passes",
+      "positive_source": "same_154_passes",
+      "negative_pass_count": 154,
+      "negative_window_count": 18861,
+      "positive_window_count": 14339,
+      "branch": "pass_only",
+      "negative_score_higher_rate_tie_half": 0.3397101868193982
+    },
+    {
+      "negative_group": "both_class_passes",
+      "positive_source": "same_154_passes",
+      "negative_pass_count": 154,
+      "negative_window_count": 18861,
+      "positive_window_count": 14339,
+      "branch": "normalized",
+      "negative_score_higher_rate_tie_half": 0.31592142011215407
+    },
+    {
+      "negative_group": "all_negative_passes",
+      "positive_source": "all_positive_windows",
+      "negative_pass_count": 67,
+      "negative_window_count": 14413,
+      "positive_window_count": 14339,
+      "branch": "raw",
+      "negative_score_higher_rate_tie_half": 0.2158888506627927
+    },
+    {
+      "negative_group": "all_negative_passes",
+      "positive_source": "all_positive_windows",
+      "negative_pass_count": 67,
+      "negative_window_count": 14413,
+      "positive_window_count": 14339,
+      "branch": "pretransform_only",
+      "negative_score_higher_rate_tie_half": 0.25390923714670555
+    },
+    {
+      "negative_group": "all_negative_passes",
+      "positive_source": "all_positive_windows",
+      "negative_pass_count": 67,
+      "negative_window_count": 14413,
+      "positive_window_count": 14339,
+      "branch": "pass_only",
+      "negative_score_higher_rate_tie_half": 0.392941627389865
+    },
+    {
+      "negative_group": "all_negative_passes",
+      "positive_source": "all_positive_windows",
+      "negative_pass_count": 67,
+      "negative_window_count": 14413,
+      "positive_window_count": 14339,
+      "branch": "normalized",
+      "negative_score_higher_rate_tie_half": 0.40940528351831446
+    }
+  ],
+  "output_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_pretransform_only\\run_20260912_115146"
+}
+[7/7] pretransform-only control completed; stopping at review node

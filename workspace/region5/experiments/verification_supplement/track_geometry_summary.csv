@@ -1,0 +1,2 @@
+﻿metric,median,mean,max,max_track_dist_threshold_m,inbound_mileage_range_m,outbound_mileage_range_m
+inbound_vs_outbound_lateral_distance_m,5.5,6.5,18.8,30.0,0-5670,0-5670

@@ -1,0 +1,4 @@
+{"utc": "2026-10-15T06:15:02.081570+00:00", "trial_id": "REPRO_A_P05_PARALLEL_b100_r1", "kind": "TrainingNumericalPreprocessor", "n": 112, "training_signature": "6c14bb832d423531602a9e6dbdd5cb3f031d8e540d545a869312311bdf80531a"}
+{"utc": "2026-10-15T06:15:02.085867+00:00", "trial_id": "REPRO_A_P05_PARALLEL_b100_r1", "kind": "PairLogisticSplitLBFGSB", "n": 3822, "training_signature": "6c14bb832d423531602a9e6dbdd5cb3f031d8e540d545a869312311bdf80531a"}
+{"utc": "2026-10-15T06:16:42.893557+00:00", "trial_id": "REPRO_A_P07_PARALLEL_b100_r1", "kind": "TrainingNumericalPreprocessor", "n": 112, "training_signature": "6c14bb832d423531602a9e6dbdd5cb3f031d8e540d545a869312311bdf80531a"}
+{"utc": "2026-10-15T06:16:42.899707+00:00", "trial_id": "REPRO_A_P07_PARALLEL_b100_r1", "kind": "PairLogisticSplitLBFGSB", "n": 3822, "training_signature": "6c14bb832d423531602a9e6dbdd5cb3f031d8e540d545a869312311bdf80531a"}

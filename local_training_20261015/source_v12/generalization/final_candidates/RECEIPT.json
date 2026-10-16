@@ -1,0 +1,22 @@
+{
+  "status": "complete_no_label_no_fit_diagnostic",
+  "added_candidate_models": [
+    "A_P05_PARALLEL_b100_r1",
+    "A_P07_PARALLEL_b100_r1"
+  ],
+  "new_model_fit_calls": 0,
+  "new_candidate_score_rows": 288,
+  "baseline_rechecked_score_rows": 144,
+  "all_saved_score_rows": 432,
+  "prediction_readback_passed": true,
+  "raw_waveform_reads": 0,
+  "target_labels_read": false,
+  "AP_computed": false,
+  "training_records_per_model": 112,
+  "source_cache_and_model_hashes_unchanged": true,
+  "previous_generalization_files_unchanged": true,
+  "source_raw_sha_status": "The preceding branch actually rehashed all36waveforms unchanged; this cached-inference addition never reopened raw waveforms. No fresh all-library hash claim.",
+  "code_sha256": "7ab20cfccf672b14a8e5451774894092d167689f8fa52993a82cc3bb5adca0fd",
+  "protocol_sha256": "fb70744875a30d9a9d6635e8c2c71e420b9c0974a4b3c0ccfbe514c652c823da",
+  "output_score_sha256": "7930885f5dc64db70b420ab273acadcccd58bf0672291efe51e40adbd0acdae5"
+}

@@ -16,6 +16,7 @@ Region 5 当前归档为一个**维修记录关联的轨道窗口识别案例研
 - [中文研究总结](paper/RESEARCH_STATUS_CN.md)
 - [证据索引](paper/EVIDENCE_INDEX.md)
 - [交接说明](paper/HANDOFF_CN.md)
+- [同学接手操作说明](paper/COLLABORATOR_HANDOFF_CN.md)
 - [小型证据快照](paper/evidence_snapshot_20260912/README.md)
 
 ## 代码入口

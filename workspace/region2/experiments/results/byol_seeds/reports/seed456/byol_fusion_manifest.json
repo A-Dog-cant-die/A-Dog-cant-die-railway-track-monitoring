@@ -1,0 +1,38 @@
+{
+  "experiment": "BYOL_Embedding_Fusion_LOPO",
+  "generated": "2026-07-31T17:15:07.871309",
+  "parameters": {
+    "epochs": 100,
+    "batch_size": 64,
+    "embedding_dim": 128,
+    "device": "cuda",
+    "fusion_features": 30
+  },
+  "results": {
+    "point_replacement/BYOL+Fusion": {
+      "pr_auc_mean": 0.9722222222222222,
+      "pr_auc_std": 0.039283710065919325,
+      "pr_auc_min": 0.9166666666666666,
+      "pr_auc_max": 1.0,
+      "pr_auc_values": [
+        1.0,
+        1.0,
+        0.9166666666666666
+      ],
+      "n_evaluated": 3
+    },
+    "point_replacement/BYOL": {
+      "pr_auc_mean": 0.9458333333333333,
+      "pr_auc_std": 0.0460223375716136,
+      "pr_auc_min": 0.8875,
+      "pr_auc_max": 1.0,
+      "pr_auc_values": [
+        1.0,
+        0.95,
+        0.8875
+      ],
+      "n_evaluated": 3
+    }
+  },
+  "runtime_minutes": 10.724145825703939
+}

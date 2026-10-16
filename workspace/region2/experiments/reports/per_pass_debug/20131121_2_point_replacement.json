@@ -1,0 +1,52 @@
+{
+  "pass_id": "20131121_2",
+  "status": "evaluated",
+  "n_train": 66,
+  "n_test": 2,
+  "n_pos_train": 17,
+  "n_pos_test": 0,
+  "n_neg_test": 2,
+  "models": {
+    "RandomForest": {
+      "pr_auc": null,
+      "f1": null,
+      "n_pos_correct": 0,
+      "n_pos_missed": 0,
+      "window_predictions": [
+        {
+          "window_id": "20131121_2_feat_0250_0007",
+          "true_label": 0,
+          "pred_prob": 0.055304915230511315,
+          "pred_label": 0
+        },
+        {
+          "window_id": "20131121_2_feat_0250_0001",
+          "true_label": 0,
+          "pred_prob": 0.06187088356754128,
+          "pred_label": 0
+        }
+      ]
+    },
+    "XGBoost": {
+      "pr_auc": null,
+      "f1": null,
+      "n_pos_correct": 0,
+      "n_pos_missed": 0,
+      "window_predictions": [
+        {
+          "window_id": "20131121_2_feat_0250_0007",
+          "true_label": 0,
+          "pred_prob": 0.013594824820756912,
+          "pred_label": 0
+        },
+        {
+          "window_id": "20131121_2_feat_0250_0001",
+          "true_label": 0,
+          "pred_prob": 0.023918356746435165,
+          "pred_label": 0
+        }
+      ]
+    }
+  },
+  "_sort_key": 0
+}

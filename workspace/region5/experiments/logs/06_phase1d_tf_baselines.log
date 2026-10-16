@@ -1,0 +1,104 @@
+======================================================================
+PHASE 1d (FAST): TIME-FREQUENCY BASELINES
+Per-pass continuous: decimate ONCE → slice windows → T-F
+Target FS: 500 Hz (from 6400 Hz)
+======================================================================
+
+[1] Loading metadata...
+  Windows: 112888
+  Valid passes: 583, To process: 541
+
+  Feature dimensions per axis (~500 Hz signal):
+    STFT:  ~64d (32 mel bins × 2 stats)
+    DWT:   ~21d (7 levels × 3 stats)
+    MFCC:  ~42d (13 coeffs × 3 stats + 3 global)
+    Total: ~127d × 3 axes = ~381d
+
+[2] Extracting T-F features (541 passes)...
+  [1] 20131121_1_1_1: 217w, 5.7s
+  [2] 20131121_1_1_2: 217w, 5.9s
+  [3] 20131121_5_1_1: 217w, 5.6s
+  [20/541] 1.6min, rate=0.21/s, ETA 40.7min, records=3803, fail=0
+  [40/541] 2.8min, rate=0.24/s, ETA 35.0min, records=7262, fail=0
+  [60/541] 4.4min, rate=0.23/s, ETA 35.1min, records=11533, fail=0
+  [80/541] 5.8min, rate=0.23/s, ETA 33.7min, records=15568, fail=0
+  [100/541] 7.2min, rate=0.23/s, ETA 31.6min, records=19221, fail=0
+    Checkpoint saved
+  [120/541] 8.3min, rate=0.24/s, ETA 29.1min, records=23136, fail=0
+  [140/541] 9.1min, rate=0.26/s, ETA 26.0min, records=26597, fail=0
+  [160/541] 10.1min, rate=0.26/s, ETA 24.0min, records=30937, fail=0
+  [180/541] 11.1min, rate=0.27/s, ETA 22.2min, records=35272, fail=0
+  [200/541] 12.0min, rate=0.28/s, ETA 20.5min, records=39577, fail=0
+    Checkpoint saved
+  [220/541] 13.1min, rate=0.28/s, ETA 19.2min, records=43906, fail=0
+  [240/541] 14.1min, rate=0.28/s, ETA 17.7min, records=48152, fail=0
+  [260/541] 15.0min, rate=0.29/s, ETA 16.2min, records=52433, fail=0
+  [280/541] 16.0min, rate=0.29/s, ETA 14.9min, records=56772, fail=0
+  [300/541] 17.0min, rate=0.29/s, ETA 13.6min, records=61108, fail=0
+    Checkpoint saved
+  [320/541] 18.1min, rate=0.29/s, ETA 12.5min, records=65440, fail=0
+  [340/541] 19.1min, rate=0.30/s, ETA 11.3min, records=69773, fail=0
+  [360/541] 20.0min, rate=0.30/s, ETA 10.1min, records=73958, fail=0
+  [380/541] 21.6min, rate=0.29/s, ETA 9.1min, records=78298, fail=0
+  [400/541] 23.5min, rate=0.28/s, ETA 8.3min, records=82601, fail=0
+    Checkpoint saved
+  [420/541] 26.6min, rate=0.26/s, ETA 7.7min, records=86934, fail=0
+  [440/541] 28.3min, rate=0.26/s, ETA 6.5min, records=91270, fail=0
+  [460/541] 30.0min, rate=0.26/s, ETA 5.3min, records=95578, fail=0
+  [480/541] 31.5min, rate=0.25/s, ETA 4.0min, records=99743, fail=0
+  [500/541] 33.0min, rate=0.25/s, ETA 2.7min, records=104064, fail=0
+    Checkpoint saved
+  [520/541] 35.1min, rate=0.25/s, ETA 1.4min, records=108334, fail=0
+  [540/541] 36.5min, rate=0.25/s, ETA 0.1min, records=112672, fail=0
+
+[3] Saving...
+  Shape: (112888, 422), Features: 420d
+  Saved: d:\RAILWAY\workspace\region5\data_processed\features_tf_fast.parquet
+  Total time: 37.2 min
+
+======================================================================
+EVALUATION
+======================================================================
+  Merged: 112888 windows
+  Positives: 30449, Negatives: 82439, Folds: 50
+
+  STFT (192d):
+         kNN: PR=0.8145±0.0939
+     XGBoost: PR=0.8481±0.1054
+          RF: PR=0.8418±0.0961
+
+  DWT (63d):
+         kNN: PR=0.8072±0.1057
+     XGBoost: PR=0.8569±0.0999
+          RF: PR=0.8416±0.1048
+
+  MFCC (165d):
+         kNN: PR=0.7936±0.0946
+     XGBoost: PR=0.8386±0.0950
+          RF: PR=0.8131±0.0962
+
+  TF-All (420d):
+         kNN: PR=0.8129±0.1001
+     XGBoost: PR=0.8612±0.0993
+          RF: PR=0.8517±0.0868
+
+  Cochlear-846d (846d):
+         kNN: PR=0.8854±0.1039
+     XGBoost: PR=0.9278±0.0805
+          RF: PR=0.9140±0.0983
+
+  Coch+TF (1266d):
+         kNN: PR=0.8708±0.1004
+     XGBoost: PR=0.9095±0.0870
+          RF: PR=0.8964±0.0805
+
+Summary (XGBoost):
+  Cochlear-846d        0.9278  (846d)
+  Coch+TF              0.9095  (1266d)
+  TF-All               0.8612  (420d)
+  DWT                  0.8569  (63d)
+  STFT                 0.8481  (192d)
+  MFCC                 0.8386  (165d)
+
+Saved: phase1d_tf_fast.json
+DONE.

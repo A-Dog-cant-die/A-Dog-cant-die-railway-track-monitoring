@@ -1,0 +1,198 @@
+WARNING: PyEMD not installed. Install with: pip install EMD-signal
+         Falling back to custom EMD-like decomposition via scipy.signal
+======================================================================
+ICEEMDAN VIBRATION DECOMPOSITION FEATURES
+PyEMD available: False
+N_IMFS_MAX=6, Feature dim per IMF: 22, per axis: ~137
+======================================================================
+
+[1] Loading metadata...
+  Windows: 112888
+  Valid passes: 583
+  Passes to process: 541
+
+  Resuming from final: 1084 records, 5 passes
+  Pending: 536/541 passes
+
+[2] Extracting ICEEMDAN features...
+  Strategy: SG detrend → ICEEMDAN → IMF1-6 → per-IMF stats + cross-IMF
+  [6] 20131227_4_1_2: 93 windows, 6.7s
+  [7] 20131227_4_2_1: 217 windows, 12.3s
+  [8] 20131227_4_2_2: 93 windows, 5.3s
+  [10/541] 0.8min elapsed, 0.11 pass/s, ETA 83.4min, records=1885, failed=0
+  [15/541] 1.6min elapsed, 0.10 pass/s, ETA 86.1min, records=2740, failed=0
+  [20/541] 2.8min elapsed, 0.09 pass/s, ETA 95.6min, records=3803, failed=0
+  [25/541] 3.6min elapsed, 0.09 pass/s, ETA 93.8min, records=4685, failed=0
+  [30/541] 4.4min elapsed, 0.09 pass/s, ETA 90.8min, records=5441, failed=0
+  [35/541] 5.3min elapsed, 0.09 pass/s, ETA 89.5min, records=6289, failed=0
+  [40/541] 6.3min elapsed, 0.09 pass/s, ETA 89.8min, records=7262, failed=0
+  [45/541] 7.9min elapsed, 0.08 pass/s, ETA 97.7min, records=8332, failed=0
+  [50/541] 10.2min elapsed, 0.07 pass/s, ETA 111.4min, records=9416, failed=0
+  [55/541] 13.4min elapsed, 0.06 pass/s, ETA 130.6min, records=10484, failed=0
+    Checkpoint saved (10484 records)
+  [60/541] 17.2min elapsed, 0.05 pass/s, ETA 150.8min, records=11533, failed=0
+  [65/541] 38.7min elapsed, 0.03 pass/s, ETA 307.0min, records=12570, failed=0
+  [70/541] 41.8min elapsed, 0.03 pass/s, ETA 303.2min, records=13619, failed=0
+  [75/541] 43.3min elapsed, 0.03 pass/s, ETA 288.6min, records=14495, failed=0
+  [80/541] 45.1min elapsed, 0.03 pass/s, ETA 277.1min, records=15568, failed=0
+  [85/541] 48.6min elapsed, 0.03 pass/s, ETA 276.7min, records=16653, failed=0
+  [90/541] 51.1min elapsed, 0.03 pass/s, ETA 271.2min, records=17738, failed=0
+  [95/541] 52.4min elapsed, 0.03 pass/s, ETA 259.9min, records=18565, failed=0
+  [100/541] 54.4min elapsed, 0.03 pass/s, ETA 252.5min, records=19221, failed=0
+  [105/541] 57.1min elapsed, 0.03 pass/s, ETA 249.0min, records=20256, failed=0
+    Checkpoint saved (20256 records)
+  [110/541] 58.3min elapsed, 0.03 pass/s, ETA 239.3min, records=20967, failed=0
+  [115/541] 60.6min elapsed, 0.03 pass/s, ETA 234.7min, records=22051, failed=0
+  [120/541] 64.1min elapsed, 0.03 pass/s, ETA 234.7min, records=23136, failed=0
+  [125/541] 65.5min elapsed, 0.03 pass/s, ETA 226.9min, records=23977, failed=0
+  [130/541] 67.3min elapsed, 0.03 pass/s, ETA 221.3min, records=24907, failed=0
+  [135/541] 70.6min elapsed, 0.03 pass/s, ETA 220.4min, records=25956, failed=0
+  [140/541] 71.9min elapsed, 0.03 pass/s, ETA 213.5min, records=26597, failed=0
+  [145/541] 73.6min elapsed, 0.03 pass/s, ETA 208.2min, records=27682, failed=0
+  [150/541] 77.3min elapsed, 0.03 pass/s, ETA 208.3min, records=28767, failed=0
+  [155/541] 79.9min elapsed, 0.03 pass/s, ETA 205.6min, records=29852, failed=0
+    Checkpoint saved (29852 records)
+  [160/541] 82.2min elapsed, 0.03 pass/s, ETA 202.0min, records=30937, failed=0
+  [165/541] 85.8min elapsed, 0.03 pass/s, ETA 201.7min, records=32021, failed=0
+  [170/541] 87.8min elapsed, 0.03 pass/s, ETA 197.4min, records=33105, failed=0
+  [175/541] 90.5min elapsed, 0.03 pass/s, ETA 194.9min, records=34190, failed=0
+  [180/541] 94.7min elapsed, 0.03 pass/s, ETA 195.3min, records=35272, failed=0
+  [185/541] 96.4min elapsed, 0.03 pass/s, ETA 190.7min, records=36356, failed=0
+  [190/541] 99.5min elapsed, 0.03 pass/s, ETA 188.8min, records=37439, failed=0
+  [195/541] 102.1min elapsed, 0.03 pass/s, ETA 186.0min, records=38498, failed=0
+  [200/541] 103.8min elapsed, 0.03 pass/s, ETA 181.5min, records=39577, failed=0
+  [205/541] 106.8min elapsed, 0.03 pass/s, ETA 179.4min, records=40656, failed=0
+    Checkpoint saved (40656 records)
+  [210/541] 109.5min elapsed, 0.03 pass/s, ETA 176.8min, records=41741, failed=0
+  [215/541] 111.6min elapsed, 0.03 pass/s, ETA 173.3min, records=42824, failed=0
+  [220/541] 114.8min elapsed, 0.03 pass/s, ETA 171.4min, records=43906, failed=0
+  [225/541] 116.5min elapsed, 0.03 pass/s, ETA 167.3min, records=44951, failed=0
+  [230/541] 118.9min elapsed, 0.03 pass/s, ETA 164.4min, records=46028, failed=0
+  [235/541] 121.8min elapsed, 0.03 pass/s, ETA 162.0min, records=47078, failed=0
+  [240/541] 123.5min elapsed, 0.03 pass/s, ETA 158.2min, records=48152, failed=0
+  [245/541] 126.8min elapsed, 0.03 pass/s, ETA 156.3min, records=49237, failed=0
+  [250/541] 128.5min elapsed, 0.03 pass/s, ETA 152.7min, records=50294, failed=0
+  [255/541] 129.7min elapsed, 0.03 pass/s, ETA 148.3min, records=51350, failed=0
+    Checkpoint saved (51350 records)
+  [260/541] 132.4min elapsed, 0.03 pass/s, ETA 145.9min, records=52433, failed=0
+  [265/541] 133.9min elapsed, 0.03 pass/s, ETA 142.1min, records=53517, failed=0
+  [270/541] 135.3min elapsed, 0.03 pass/s, ETA 138.3min, records=54602, failed=0
+  [275/541] 137.6min elapsed, 0.03 pass/s, ETA 135.5min, records=55687, failed=0
+  [280/541] 139.0min elapsed, 0.03 pass/s, ETA 131.9min, records=56772, failed=0
+  [285/541] 140.3min elapsed, 0.03 pass/s, ETA 128.3min, records=57857, failed=0
+  [290/541] 143.1min elapsed, 0.03 pass/s, ETA 126.0min, records=58942, failed=0
+  [295/541] 144.4min elapsed, 0.03 pass/s, ETA 122.5min, records=60025, failed=0
+  [300/541] 146.1min elapsed, 0.03 pass/s, ETA 119.4min, records=61108, failed=0
+  [305/541] 148.6min elapsed, 0.03 pass/s, ETA 116.9min, records=62190, failed=0
+    Checkpoint saved (62190 records)
+  [310/541] 151.1min elapsed, 0.03 pass/s, ETA 114.5min, records=63272, failed=0
+  [315/541] 153.1min elapsed, 0.03 pass/s, ETA 111.6min, records=64357, failed=0
+  [320/541] 154.3min elapsed, 0.03 pass/s, ETA 108.2min, records=65440, failed=0
+  [325/541] 156.4min elapsed, 0.03 pass/s, ETA 105.6min, records=66522, failed=0
+  [330/541] 158.3min elapsed, 0.03 pass/s, ETA 102.8min, records=67607, failed=0
+  [335/541] 160.1min elapsed, 0.03 pass/s, ETA 100.0min, records=68691, failed=0
+  [340/541] 162.2min elapsed, 0.03 pass/s, ETA 97.3min, records=69773, failed=0
+  [345/541] 163.3min elapsed, 0.03 pass/s, ETA 94.1min, records=70858, failed=0
+  [350/541] 165.5min elapsed, 0.03 pass/s, ETA 91.6min, records=71943, failed=0
+  [355/541] 167.1min elapsed, 0.03 pass/s, ETA 88.8min, records=72975, failed=0
+    Checkpoint saved (72975 records)
+  [360/541] 169.7min elapsed, 0.03 pass/s, ETA 86.5min, records=73958, failed=0
+  [365/541] 171.8min elapsed, 0.03 pass/s, ETA 84.0min, records=75043, failed=0
+  [370/541] 173.8min elapsed, 0.03 pass/s, ETA 81.4min, records=76128, failed=0
+  [375/541] 175.0min elapsed, 0.04 pass/s, ETA 78.5min, records=77213, failed=0
+  [380/541] 177.3min elapsed, 0.04 pass/s, ETA 76.1min, records=78298, failed=0
+  [385/541] 178.7min elapsed, 0.04 pass/s, ETA 73.4min, records=79380, failed=0
+  [390/541] 180.0min elapsed, 0.04 pass/s, ETA 70.6min, records=80465, failed=0
+  [395/541] 182.7min elapsed, 0.04 pass/s, ETA 68.4min, records=81548, failed=0
+  [400/541] 184.0min elapsed, 0.04 pass/s, ETA 65.7min, records=82601, failed=0
+  [405/541] 186.2min elapsed, 0.04 pass/s, ETA 63.3min, records=83684, failed=0
+    Checkpoint saved (83684 records)
+  [410/541] 188.5min elapsed, 0.04 pass/s, ETA 61.0min, records=84769, failed=0
+  [415/541] 190.8min elapsed, 0.04 pass/s, ETA 58.6min, records=85851, failed=0
+  [420/541] 192.7min elapsed, 0.04 pass/s, ETA 56.2min, records=86934, failed=0
+  [425/541] 194.4min elapsed, 0.04 pass/s, ETA 53.7min, records=88019, failed=0
+  [430/541] 195.9min elapsed, 0.04 pass/s, ETA 51.2min, records=89104, failed=0
+  [435/541] 200.0min elapsed, 0.04 pass/s, ETA 49.3min, records=90187, failed=0
+  [440/541] 204.6min elapsed, 0.04 pass/s, ETA 47.5min, records=91270, failed=0
+  [445/541] 208.1min elapsed, 0.04 pass/s, ETA 45.4min, records=92355, failed=0
+  [450/541] 214.0min elapsed, 0.03 pass/s, ETA 43.8min, records=93440, failed=0
+  [455/541] 217.1min elapsed, 0.03 pass/s, ETA 41.5min, records=94523, failed=0
+    Checkpoint saved (94523 records)
+  [460/541] 225.0min elapsed, 0.03 pass/s, ETA 40.1min, records=95578, failed=0
+  [465/541] 228.1min elapsed, 0.03 pass/s, ETA 37.7min, records=96567, failed=0
+  [470/541] 233.5min elapsed, 0.03 pass/s, ETA 35.7min, records=97612, failed=0
+  [475/541] 236.9min elapsed, 0.03 pass/s, ETA 33.3min, records=98684, failed=0
+  [480/541] 241.7min elapsed, 0.03 pass/s, ETA 31.0min, records=99743, failed=0
+  [485/541] 246.5min elapsed, 0.03 pass/s, ETA 28.8min, records=100828, failed=0
+  [490/541] 251.8min elapsed, 0.03 pass/s, ETA 26.5min, records=101910, failed=0
+  [495/541] 254.9min elapsed, 0.03 pass/s, ETA 23.9min, records=102992, failed=0
+  [500/541] 260.4min elapsed, 0.03 pass/s, ETA 21.6min, records=104064, failed=0
+  [505/541] 264.8min elapsed, 0.03 pass/s, ETA 19.1min, records=105110, failed=0
+    Checkpoint saved (105110 records)
+  [510/541] 271.3min elapsed, 0.03 pass/s, ETA 16.7min, records=106169, failed=0
+  [515/541] 276.2min elapsed, 0.03 pass/s, ETA 14.1min, records=107251, failed=0
+  [520/541] 280.0min elapsed, 0.03 pass/s, ETA 11.4min, records=108334, failed=0
+  [525/541] 284.9min elapsed, 0.03 pass/s, ETA 8.8min, records=109418, failed=0
+  [530/541] 288.6min elapsed, 0.03 pass/s, ETA 6.0min, records=110503, failed=0
+  [535/541] 293.6min elapsed, 0.03 pass/s, ETA 3.3min, records=111588, failed=0
+  [540/541] 298.4min elapsed, 0.03 pass/s, ETA 0.6min, records=112672, failed=0
+
+  Done: 112888 records (541 passes), 0 failed, 17936s (298.9min)
+
+[3] Building DataFrame...
+  Shape: (112888, 443), Feature columns: 441
+  Saved: d:\RAILWAY\workspace\region5\data_processed\features_iceemdan.parquet
+
+======================================================================
+EVALUATION: ICEEMDAN vs Statistical vs Cochlear
+======================================================================
+  Merged: 112888 windows, IMF features: 441d
+  Positives: 30449, Negatives: 82439
+  True baseline PR: 0.2697, Folds: 50
+
+======================================================================
+LOPO: 6 feature sets × 3 classifiers × 50 folds
+======================================================================
+
+[1/6] ICEEMDAN (441d)...
+       kNN: PR=0.5725±0.0734  [62s]
+   XGBoost: PR=0.6217±0.1123  [2005s]
+        RF: PR=0.6150±0.1174  [3996s]
+
+[2/6] Statistical-24d (24d)...
+       kNN: PR=0.6927±0.1033  [18s]
+   XGBoost: PR=0.7505±0.1000  [452s]
+        RF: PR=0.7288±0.1101  [980s]
+
+[3/6] Energy-30d (30d)...
+       kNN: PR=0.6594±0.0952  [3s]
+   XGBoost: PR=0.6848±0.1147  [487s]
+        RF: PR=0.6998±0.1242  [1299s]
+
+[4/6] IMFs+Stat (465d)...
+       kNN: PR=0.6013±0.0757  [18s]
+   XGBoost: PR=0.6586±0.1105  [859s]
+        RF: PR=0.6476±0.1205  [1812s]
+
+[5/6] IMFs+Coch (1287d)...
+       kNN: PR=0.8160±0.1078  [24s]
+   XGBoost: PR=0.8728±0.1041  [856s]
+        RF: PR=0.8528±0.0971  [1248s]
+
+[6/6] Cochlear-846d (846d)...
+       kNN: PR=0.8854±0.1039  [3s]
+   XGBoost: PR=0.9269±0.0745  [6726s]
+        RF: PR=0.9176±0.0891  [1116s]
+
+======================================================================
+ICEEMDAN — Summary (PR-AUC, XGBoost)
+======================================================================
+  Cochlear-846d             XGB=0.9269  RF=0.9176  kNN=0.8854  (846d)
+  IMFs+Coch                 XGB=0.8728  RF=0.8528  kNN=0.8160  (1287d)
+  Statistical-24d           XGB=0.7505  RF=0.7288  kNN=0.6927  (24d)
+  Energy-30d                XGB=0.6848  RF=0.6998  kNN=0.6594  (30d)
+  IMFs+Stat                 XGB=0.6586  RF=0.6476  kNN=0.6013  (465d)
+  ICEEMDAN                  XGB=0.6217  RF=0.6150  kNN=0.5725  (441d)
+
+Results saved: d:\RAILWAY\workspace\region5\experiments\results\phase2_iceemdan.json
+DONE.

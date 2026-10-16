@@ -1,0 +1,4 @@
+[1/7] loading fixed inputs and seed-42 reference
+[2/7] fixed split: train=43074 test=47613 test_passes=221
+[3/7] constructing frozen Raw and pass-relative matrices
+PROTOCOL_STOP: saved prediction columns changed

@@ -1,0 +1,36 @@
+﻿region,location_clean,target_type,mileage_center_m,mileage_start_m,mileage_end_m,date_start,date_end,n_events,spatial_confidence,rank_in_region
+2,Mt. Washington Tunnel,rail_replacement,2472.227,2322.227,2622.227,2015-07-18,2015-11-23,7,high,1
+2,Station Sq. - Panhandle Crossovers,rail_replacement,1655.8215,884.806,2426.837,2015-10-03,2015-10-10,2,high,2
+2,Panhandle Bridge Switch 5A,rail_replacement,984.806,834.806,1134.806,2015-06-07,2015-06-07,1,high,3
+2,Panhandle Bridge Switch 3,rail_replacement,984.806,834.806,1134.806,2015-05-16,2015-05-16,1,high,4
+2,Panhandle Br. Switch 7A,rail_replacement,984.806,834.806,1134.806,2014-10-25,2014-10-25,1,high,5
+2,Panhandle Br. Switch 5B,rail_replacement,984.806,834.806,1134.806,2014-10-11,2014-10-11,1,high,6
+2,First Avenue - Panhandle Bridge,surfacing,1207.3095,884.806,1529.813,2015-11-30,2015-11-30,1,high,7
+2,Station Square to Panhandle Crossover,rail_replacement,1655.8215,884.806,2426.837,2015-10-24,2015-10-24,1,high,8
+3,SHJ,rail_replacement,357.225,207.225,507.225,2014-10-04,2014-10-11,4,high,1
+3,Between Haberman Ave. and Beltzhoover Ave,rail_replacement,367.6,0.0,735.2,2014-06-23,2014-07-24,4,medium_review,2
+3,Haberman Ramp (by salt house),rail_replacement,654.3965000000001,573.593,735.2,2014-05-28,2014-06-11,3,medium_review,3
+3,Haberman - Beltzhoover,rail_replacement,367.6,0.0,735.2,2014-06-09,2014-06-20,2,medium_review,4
+5,Denise Crossover-Glenbury Crossover,tamping,1865.3715,802.206,2928.537,2014-07-28,2015-06-12,8,high,1
+5,Denise Crossover - Glenbury Crossover,tamping,1865.3715,802.206,2928.537,2014-06-17,2014-09-18,7,high,2
+5,Glenbury Crossover - Denise Crossover,tamping,1865.3715,802.206,2928.537,2014-06-12,2015-10-09,6,high,3
+5,Glenbury Crossover - Denise Crossover,surfacing,1865.3715,802.206,2928.537,2015-11-02,2015-12-04,4,high,4
+5,Glenbury to Denise,surfacing,1865.3715,802.206,2928.537,2015-10-19,2015-10-23,1,high,5
+5,Denise to Glenbury,tamping,1865.3715,802.206,2928.537,2015-09-08,2015-09-11,1,high,6
+6,Washington Junction Switch 3,rail_replacement,75.0,0.0,150.0,2016-03-21,2016-04-01,2,medium_review,1
+7,Bethel Village Crossover - South Hills Village Crossover,rail_replacement,626.0705,0.0,1252.141,2014-05-20,2014-05-20,1,medium_review,1
+7,SHV Yard Lead - Bethel Village Crossover,rail_replacement,626.0705,0.0,1252.141,2015-08-10,2015-08-14,1,medium_review,2
+8,Simmons Crossover - Kings School Crossover,tamping,1437.751,0.0,2875.502,2015-08-08,2015-09-13,5,high,1
+8,Simmons Crossover - Sandy Creek Crossover,rail_replacement,2704.8015,0.0,5409.603,2014-05-21,2014-07-07,3,high,2
+8,Mesta Crossover - Hillcrest Crossover,rail_replacement,2794.1075,0.0,5588.215,2014-04-28,2014-05-13,3,medium_review,3
+8,Kings School Crossover - Sarah Crossover,rail_replacement,2917.843,2675.502,3160.184,2014-03-27,2014-05-08,3,high,4
+8,Mesta Crossover - Sarah Crossover,surfacing,4274.199500000001,2960.184,5588.215,2015-10-26,2015-11-13,2,high,5
+8,Sarah Crossover - Mesta Crossover,surfacing,4274.199500000001,2960.184,5588.215,2015-12-07,2015-12-15,2,high,6
+8,Sarah Crossover - Mesta Crossover,rail_replacement,4274.199500000001,2960.184,5588.215,2015-09-21,2015-09-25,2,high,7
+8,Simmons Crossover-End of Line Bumper Post,tamping,87.4905,0.0,174.981,2014-07-30,2014-07-30,1,high,8
+8,Kings School Crossover - Sarah Crossover,tamping,2917.843,2675.502,3160.184,2014-05-15,2014-05-16,1,high,9
+8,Sandy Creek Crossover - Kings School Crossover,tamping,4042.5525,2675.502,5409.603,2015-09-14,2015-09-18,1,high,10
+8,Kings School Crossover - Mesta Crossover,tamping,4131.8585,2675.502,5588.215,2015-10-17,2015-10-18,1,high,11
+8,Sarah Crossover-Mesta Crossover,rail_replacement,4274.199500000001,2960.184,5588.215,2015-03-16,2015-03-17,1,high,12
+8,Sarah Crossover - Mesta Crossover,tamping,4274.199500000001,2960.184,5588.215,2014-05-14,2014-05-14,1,high,13
+8,Mesta Crossover - Sarah Crossover,tamping,4274.199500000001,2960.184,5588.215,2015-10-12,2015-10-16,1,high,14

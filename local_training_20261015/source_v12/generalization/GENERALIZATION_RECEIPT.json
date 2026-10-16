@@ -1,0 +1,47 @@
+{
+  "status": "confirmation_inputs_missing",
+  "actual_unlabeled_score_rows": 144,
+  "new_model_fit_calls": 0,
+  "new_confirmation_predictions": 0,
+  "new_independent_confirmatory_AP": null,
+  "cross_region_labels_not_fabricated": true,
+  "selected_records": 12,
+  "channels": 36,
+  "waveform_bytes_read": 205589712,
+  "source_sha_unchanged": true,
+  "numeric_waveform_copy_with_exposed455_count": 0,
+  "numeric_copy_paths": [],
+  "same_pass_GPS_acquisition_source_overlap_counts": {
+    "pass_overlap": 0,
+    "GPS_overlap": 0,
+    "acquisition_overlap": 0,
+    "source_overlap": 0
+  },
+  "conservative_temporal_event_overlap_records": 6,
+  "temporal_event_overlap_scope": "date-only all-type possible links; not physical cross-region event assertion",
+  "public_new_qualified_same_task_count": 0,
+  "public_new_candidates": 2,
+  "public_signal_download_bytes": 0,
+  "prediction_readback_passed": true,
+  "stress_max_abs_z": 30.149000386120818,
+  "training_max_abs_z": 9.258449723968948,
+  "max_gain_absolute_score_change_in_train_sd": 0.1022389275028166,
+  "polarity_max_score_change": 0.0,
+  "source_inputs": {
+    "exposed455": {
+      "path": "rail_frontend_screening_20261013_v3/inputs/source_records_label_free.csv",
+      "sha256": "955edca71b5f5d744a2f48739d40e1d1edf57585fb7328234f3102427e3e6194"
+    },
+    "prior_overlap": {
+      "path": "rail_method_development_20261014_v7/cross_region/record_overlap_evidence.csv.gz",
+      "sha256": "645608dae70f2956354fffbd29dd7b0e786abaa45d98dc95dc8f83b071d06f64"
+    }
+  },
+  "environment": {
+    "python": "3.13.7",
+    "numpy": "2.5.3",
+    "pandas": "2.2.3",
+    "pdfparser": "pypdf6.1.3 in separate .pdfdeps only"
+  },
+  "code_sha256": "e1b2750d83956a42b5385670d09754026deba02818f1d12608a6ee41a9d8f7dc"
+}

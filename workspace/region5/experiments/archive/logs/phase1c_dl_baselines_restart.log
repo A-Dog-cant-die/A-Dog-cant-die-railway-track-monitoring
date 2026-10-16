@@ -1,0 +1,23 @@
+Device: cpu
+======================================================================
+PHASE 1c: DEEP LEARNING BASELINES
+Device: cpu
+======================================================================
+
+[1] Loading data...
+  Features: (112888, 904)
+
+[2] Preparing sequence inputs...
+  Cochlear-846d: seq=[112888, 54, 72], flat=[112888, 846]
+  Energy+Stat-54d: seq=[112888, 54, 1], flat=[112888, 54]
+  AllCombined: seq=[112888, 54, 72], flat=[112888, 900]
+
+[3] Setting up labels and folds...
+  Positives: 30449, Negatives: 30000 (subsampled for DL)
+  True baseline PR: 1.0150, Folds: 30
+
+======================================================================
+LOPO: 3 feature sets × 4 encoders × 30 folds
+======================================================================
+
+  [Cochlear-846d]

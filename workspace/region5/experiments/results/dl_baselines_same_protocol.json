@@ -1,0 +1,20 @@
+{
+  "experiment": "dl_baselines_same_protocol",
+  "n_samples": 112888,
+  "n_folds": 25,
+  "n_pos": 30449,
+  "n_neg": 82439,
+  "validation": "LOPO 25-fold (same folds as complete_tf_cwt_comparison)",
+  "classifier": "XGBoost + MLP + CNN",
+  "results": {
+    "Cochlear-846d": {
+      "XGBoost": {
+        "pr_mean": 0.92525,
+        "pr_std": 0.11257,
+        "roc_mean": 0.92022,
+        "n_folds": 25,
+        "time_s": 1193.1
+      }
+    }
+  }
+}

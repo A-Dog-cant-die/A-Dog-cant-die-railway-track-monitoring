@@ -1,0 +1,129 @@
+{
+  "protocol": {
+    "records": 363,
+    "training_records": 112,
+    "evaluation_records": 251,
+    "window_count": 8,
+    "window_samples": 4096,
+    "alignment": "GPS nearest-track mileage; 8 relative route positions per record",
+    "median_route_span_m": 5655.245143939394,
+    "min_route_span_m": 5639.7003825757565,
+    "max_route_span_m": 5670.180306818182,
+    "official_pf_rpn": false,
+    "interval_centerness": false
+  },
+  "reference_v11_pooled_AP": 0.9588539637327398,
+  "reference_uniform_rawTF_SIA_top2_AP": 0.6633916483645355,
+  "results": [
+    {
+      "variant": "gpsTF_mean_all_windows",
+      "feature_dim": 51,
+      "pooled_AP": 0.6616016592967878,
+      "mAP_record_single_positive": 0.6616016592967878,
+      "date_equal_weight_AP": 0.6909314362952315,
+      "ROC_AUC": 0.49086538461538465,
+      "precision_at_26": 0.7307692307692307,
+      "recall_at_26": 0.11875,
+      "F1_at_26": 0.20430107526881722,
+      "top26_negative_weight": 7.0,
+      "active_coefficients": 36
+    },
+    {
+      "variant": "gpsTF_SIA_top1",
+      "feature_dim": 51,
+      "pooled_AP": 0.7519076897426024,
+      "mAP_record_single_positive": 0.7519076897426024,
+      "date_equal_weight_AP": 0.7757935181459915,
+      "ROC_AUC": 0.5889423076923077,
+      "precision_at_26": 0.9615384615384616,
+      "recall_at_26": 0.15625,
+      "F1_at_26": 0.26881720430107525,
+      "top26_negative_weight": 1.0,
+      "active_coefficients": 34
+    },
+    {
+      "variant": "gpsTF_SIA_top2",
+      "feature_dim": 51,
+      "pooled_AP": 0.6994273086875782,
+      "mAP_record_single_positive": 0.6994273086875782,
+      "date_equal_weight_AP": 0.7403092616597603,
+      "ROC_AUC": 0.5608516483516484,
+      "precision_at_26": 0.7307692307692307,
+      "recall_at_26": 0.11875,
+      "F1_at_26": 0.20430107526881722,
+      "top26_negative_weight": 7.0,
+      "active_coefficients": 34
+    },
+    {
+      "variant": "gpsTF_SIA_CSP_2x2",
+      "feature_dim": 51,
+      "pooled_AP": 0.6704560457950304,
+      "mAP_record_single_positive": 0.6704560457950304,
+      "date_equal_weight_AP": 0.7126447551366178,
+      "ROC_AUC": 0.4970467032967033,
+      "precision_at_26": 0.6923076923076923,
+      "recall_at_26": 0.1125,
+      "F1_at_26": 0.1935483870967742,
+      "top26_negative_weight": 8.0,
+      "active_coefficients": 30
+    },
+    {
+      "variant": "gpsRobustTF_mean_all_windows",
+      "feature_dim": 51,
+      "pooled_AP": 0.6379719368241561,
+      "mAP_record_single_positive": 0.6379719368241561,
+      "date_equal_weight_AP": 0.6586430643509653,
+      "ROC_AUC": 0.45,
+      "precision_at_26": 0.6923076923076923,
+      "recall_at_26": 0.1125,
+      "F1_at_26": 0.1935483870967742,
+      "top26_negative_weight": 8.0,
+      "active_coefficients": 38
+    },
+    {
+      "variant": "gpsRobustTF_SIA_top1",
+      "feature_dim": 51,
+      "pooled_AP": 0.7287840152908884,
+      "mAP_record_single_positive": 0.7287840152908884,
+      "date_equal_weight_AP": 0.750500517421459,
+      "ROC_AUC": 0.561195054945055,
+      "precision_at_26": 0.8076923076923077,
+      "recall_at_26": 0.13125,
+      "F1_at_26": 0.22580645161290322,
+      "top26_negative_weight": 5.0,
+      "active_coefficients": 38
+    },
+    {
+      "variant": "gpsRobustTF_SIA_top2",
+      "feature_dim": 51,
+      "pooled_AP": 0.7249806106988907,
+      "mAP_record_single_positive": 0.7249806106988907,
+      "date_equal_weight_AP": 0.75498525020331,
+      "ROC_AUC": 0.5615384615384615,
+      "precision_at_26": 0.8846153846153846,
+      "recall_at_26": 0.14375,
+      "F1_at_26": 0.24731182795698925,
+      "top26_negative_weight": 3.0,
+      "active_coefficients": 37
+    },
+    {
+      "variant": "gpsRobustTF_SIA_CSP_2x2",
+      "feature_dim": 51,
+      "pooled_AP": 0.6999611606715159,
+      "mAP_record_single_positive": 0.6999611606715159,
+      "date_equal_weight_AP": 0.7394652688130066,
+      "ROC_AUC": 0.5264423076923077,
+      "precision_at_26": 0.7692307692307693,
+      "recall_at_26": 0.125,
+      "F1_at_26": 0.21505376344086022,
+      "top26_negative_weight": 6.0,
+      "active_coefficients": 34
+    }
+  ],
+  "limitations": [
+    "record labels remain weak supervision and do not identify event intervals",
+    "relative mileage positions are aligned, but no true event-center or interval target exists",
+    "fixed Region5 evaluation only; cross-region labels remain unavailable"
+  ],
+  "elapsed_seconds": 30.07928289999836
+}

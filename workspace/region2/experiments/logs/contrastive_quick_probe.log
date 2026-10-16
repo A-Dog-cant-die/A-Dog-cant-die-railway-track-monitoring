@@ -1,0 +1,27 @@
+2026-07-30 16:14:28,743 [INFO] ============================================================
+2026-07-30 16:14:28,743 [INFO] P3: Contrastive Quick Probe (CPU) ¡ª 2026-07-30T16:14:28.743151
+2026-07-30 16:14:28,743 [INFO] Loading data...
+2026-07-30 16:14:28,810 [INFO] Sequence features: (1365, 600), df: 1365
+2026-07-30 16:14:28,826 [INFO] Preprocessed: (1365, 10, 60), mean=0.0000, std=1.0000
+2026-07-30 16:14:31,204 [INFO] Using device: cpu
+2026-07-30 16:14:31,204 [INFO] Building BYOL training loop...
+2026-07-30 16:14:31,210 [INFO] Pretrain on 1221 unlabeled windows
+2026-07-30 16:14:34,163 [INFO] Training 15 epochs, 38 batches/epoch...
+2026-07-30 16:14:37,303 [INFO]   Epoch 5/15, loss=0.0527
+2026-07-30 16:14:40,948 [INFO]   Epoch 10/15, loss=0.0448
+2026-07-30 16:14:43,442 [INFO]   Epoch 15/15, loss=0.0259
+2026-07-30 16:14:43,442 [INFO] Pretrain done in 9.3s (15 epochs)
+2026-07-30 16:14:43,445 [INFO] Saved: d:\RAILWAY\workspace\region2\experiments\contrastive\enc_quick_probe.pth
+2026-07-30 16:14:43,445 [INFO] Extracting embeddings...
+2026-07-30 16:14:43,489 [INFO] Embeddings: (1365, 128)
+2026-07-30 16:14:43,521 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:14:43,521 [INFO] Linear probe evaluation...
+2026-07-30 16:14:44,557 [INFO] Probing: frog_replacement
+2026-07-30 16:14:44,604 [INFO]   frog_replacement: Embedding=1.0000 ¡À 0.0000, Baseline=0.9167 ¡À 0.0000, ¦¤=+0.0833
+2026-07-30 16:14:44,604 [INFO] Probing: point_replacement
+2026-07-30 16:14:44,700 [INFO]   point_replacement: Embedding=0.3708 ¡À 0.0000, Baseline=0.3638 ¡À 0.0000, ¦¤=+0.0070
+2026-07-30 16:14:44,701 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:14:44,702 [INFO] Probe results saved: d:\RAILWAY\workspace\region2\experiments\contrastive\linear_probe_results.json
+2026-07-30 16:14:44,702 [INFO] DONE
+2026-07-30 16:14:44,702 [INFO]   frog_replacement: Embedding=1.0000 | Baseline=0.9167 | ¦¤=+0.0833
+2026-07-30 16:14:44,702 [INFO]   point_replacement: Embedding=0.3708 | Baseline=0.3638 | ¦¤=+0.0070

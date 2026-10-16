@@ -1,0 +1,12 @@
+{
+  "fold": "20150611_1",
+  "n_windows": 38,
+  "n_pos": 4,
+  "n_neg": 34,
+  "bl_auc": 0.95,
+  "byol_auc": 0.8541666666666666,
+  "bl_mean_score": 0.01968421052631579,
+  "byol_mean_score": 0.006368421052631579,
+  "bl_pos_mean": 0.134,
+  "byol_pos_mean": 0.0445
+}

@@ -1,0 +1,153 @@
+{
+  "protocol": {
+    "records": 363,
+    "training_records": 112,
+    "evaluation_records": 251,
+    "window_count": 8,
+    "window_samples": 4096,
+    "window_fs_nominal": 1651.6129201621338,
+    "token_dimension": 51,
+    "input": "raw three-axis vibration -> local FFT band-power tokens",
+    "official_pf_rpn": false,
+    "interval_centerness": false
+  },
+  "reference_v11_pooled_AP": 0.9588539637327398,
+  "results": [
+    {
+      "variant": "rawTF_mean_all_windows",
+      "feature_dim": 51,
+      "pooled_AP": 0.569216883273176,
+      "mAP_record_single_positive": 0.569216883273176,
+      "date_equal_weight_AP": 0.5626985137161342,
+      "ROC_AUC": 0.35968406593406593,
+      "precision_at_26": 0.5384615384615384,
+      "recall_at_26": 0.0875,
+      "F1_at_26": 0.15053763440860216,
+      "top26_negative_weight": 12.0,
+      "active_coefficients": 35
+    },
+    {
+      "variant": "rawTF_SIA_top1",
+      "feature_dim": 51,
+      "pooled_AP": 0.6559147426287883,
+      "mAP_record_single_positive": 0.6559147426287883,
+      "date_equal_weight_AP": 0.6597789792636144,
+      "ROC_AUC": 0.510782967032967,
+      "precision_at_26": 0.5,
+      "recall_at_26": 0.08125,
+      "F1_at_26": 0.13978494623655913,
+      "top26_negative_weight": 13.0,
+      "active_coefficients": 37
+    },
+    {
+      "variant": "rawTF_SIA_top2",
+      "feature_dim": 51,
+      "pooled_AP": 0.6633916483645355,
+      "mAP_record_single_positive": 0.6633916483645355,
+      "date_equal_weight_AP": 0.6842712756094949,
+      "ROC_AUC": 0.5330357142857143,
+      "precision_at_26": 0.6923076923076923,
+      "recall_at_26": 0.1125,
+      "F1_at_26": 0.1935483870967742,
+      "top26_negative_weight": 8.0,
+      "active_coefficients": 32
+    },
+    {
+      "variant": "rawTF_SIA_CSP_2x2",
+      "feature_dim": 51,
+      "pooled_AP": 0.6411472687677064,
+      "mAP_record_single_positive": 0.6411472687677064,
+      "date_equal_weight_AP": 0.6530507425198722,
+      "ROC_AUC": 0.5238324175824176,
+      "precision_at_26": 0.6153846153846154,
+      "recall_at_26": 0.1,
+      "F1_at_26": 0.17204301075268819,
+      "top26_negative_weight": 10.0,
+      "active_coefficients": 34
+    },
+    {
+      "variant": "rawTF_SIA_soft",
+      "feature_dim": 51,
+      "pooled_AP": 0.6487440713369923,
+      "mAP_record_single_positive": 0.6487440713369923,
+      "date_equal_weight_AP": 0.6698906385076832,
+      "ROC_AUC": 0.5074175824175824,
+      "precision_at_26": 0.6923076923076923,
+      "recall_at_26": 0.1125,
+      "F1_at_26": 0.1935483870967742,
+      "top26_negative_weight": 8.0,
+      "active_coefficients": 32
+    },
+    {
+      "variant": "robustTF_mean_all_windows",
+      "feature_dim": 51,
+      "pooled_AP": 0.5628230663760795,
+      "mAP_record_single_positive": 0.5628230663760795,
+      "date_equal_weight_AP": 0.5587454012549264,
+      "ROC_AUC": 0.3467032967032967,
+      "precision_at_26": 0.5,
+      "recall_at_26": 0.08125,
+      "F1_at_26": 0.13978494623655913,
+      "top26_negative_weight": 13.0,
+      "active_coefficients": 36
+    },
+    {
+      "variant": "robustTF_SIA_top1",
+      "feature_dim": 51,
+      "pooled_AP": 0.6084094847896138,
+      "mAP_record_single_positive": 0.6084094847896138,
+      "date_equal_weight_AP": 0.5925934526184716,
+      "ROC_AUC": 0.43509615384615385,
+      "precision_at_26": 0.5,
+      "recall_at_26": 0.08125,
+      "F1_at_26": 0.13978494623655913,
+      "top26_negative_weight": 13.0,
+      "active_coefficients": 36
+    },
+    {
+      "variant": "robustTF_SIA_top2",
+      "feature_dim": 51,
+      "pooled_AP": 0.64826314799708,
+      "mAP_record_single_positive": 0.64826314799708,
+      "date_equal_weight_AP": 0.6738720204741893,
+      "ROC_AUC": 0.50625,
+      "precision_at_26": 0.6538461538461539,
+      "recall_at_26": 0.10625,
+      "F1_at_26": 0.1827956989247312,
+      "top26_negative_weight": 9.0,
+      "active_coefficients": 35
+    },
+    {
+      "variant": "robustTF_SIA_CSP_2x2",
+      "feature_dim": 51,
+      "pooled_AP": 0.6224795978662868,
+      "mAP_record_single_positive": 0.6224795978662868,
+      "date_equal_weight_AP": 0.6476053003655388,
+      "ROC_AUC": 0.4606456043956044,
+      "precision_at_26": 0.6923076923076923,
+      "recall_at_26": 0.1125,
+      "F1_at_26": 0.1935483870967742,
+      "top26_negative_weight": 8.0,
+      "active_coefficients": 36
+    },
+    {
+      "variant": "robustTF_SIA_soft",
+      "feature_dim": 51,
+      "pooled_AP": 0.601251465922992,
+      "mAP_record_single_positive": 0.601251465922992,
+      "date_equal_weight_AP": 0.61232330499865,
+      "ROC_AUC": 0.41806318681318677,
+      "precision_at_26": 0.5384615384615384,
+      "recall_at_26": 0.0875,
+      "F1_at_26": 0.15053763440860216,
+      "top26_negative_weight": 12.0,
+      "active_coefficients": 34
+    }
+  ],
+  "limitations": [
+    "record labels are assigned to all windows in a record; this is weak supervision",
+    "no interval/event boundaries, so CG-QS centerness and IoU mAP are not evaluated",
+    "fixed Region5 record evaluation only; no independent region labels were available"
+  ],
+  "elapsed_seconds": 14.324070999999094
+}

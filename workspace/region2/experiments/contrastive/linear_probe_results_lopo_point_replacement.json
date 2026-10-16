@@ -1,0 +1,239 @@
+{
+  "fault_type": "point_replacement",
+  "baseline_pr_auc_mean": 0.9347222222222222,
+  "contrastive_pr_auc_mean": 0.8953703703703704,
+  "contrastive_pr_auc_std": 0.15587076749385081,
+  "paired_bootstrap": {
+    "mean_diff": 0.0,
+    "ci_lower": 0.0,
+    "ci_upper": 0.0,
+    "p_value": 2.0,
+    "n_pairs": 3
+  },
+  "per_pass_baseline": [
+    {
+      "test_pass": "20131227_2",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20140411_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20140502_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20140530_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20140613_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20140613_3",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20150313_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20150507_1",
+      "pr_auc": 1.0
+    },
+    {
+      "test_pass": "20150522_1",
+      "pr_auc": 1.0
+    },
+    {
+      "test_pass": "20150611_1",
+      "pr_auc": 0.8041666666666667
+    },
+    {
+      "test_pass": "20150730_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20150730_2",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20151001_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20151015_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20151029_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20151029_2",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20151203_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160105_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160105_2",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160105_4",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160105_5",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160105_6",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160324_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160324_5",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160408_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160414_2",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160414_3",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160414_8",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160414_9",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160505_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160505_2",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160505_3",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160519_1",
+      "pr_auc": null
+    }
+  ],
+  "per_pass_contrastive": [
+    {
+      "fault": "point_replacement",
+      "test_pass": "20150507_1",
+      "seed": 300,
+      "pr_auc": 1.0,
+      "best_C": 1.0,
+      "n_train": 62,
+      "n_test": 6,
+      "n_pos_test": 4
+    },
+    {
+      "fault": "point_replacement",
+      "test_pass": "20150507_1",
+      "seed": 301,
+      "pr_auc": 1.0,
+      "best_C": 1.0,
+      "n_train": 62,
+      "n_test": 6,
+      "n_pos_test": 4
+    },
+    {
+      "fault": "point_replacement",
+      "test_pass": "20150507_1",
+      "seed": 302,
+      "pr_auc": 1.0,
+      "best_C": 1.0,
+      "n_train": 62,
+      "n_test": 6,
+      "n_pos_test": 4
+    },
+    {
+      "fault": "point_replacement",
+      "test_pass": "20150522_1",
+      "seed": 300,
+      "pr_auc": 1.0,
+      "best_C": 1.0,
+      "n_train": 62,
+      "n_test": 6,
+      "n_pos_test": 4
+    },
+    {
+      "fault": "point_replacement",
+      "test_pass": "20150522_1",
+      "seed": 301,
+      "pr_auc": 1.0,
+      "best_C": 1.0,
+      "n_train": 62,
+      "n_test": 6,
+      "n_pos_test": 4
+    },
+    {
+      "fault": "point_replacement",
+      "test_pass": "20150522_1",
+      "seed": 302,
+      "pr_auc": 1.0,
+      "best_C": 1.0,
+      "n_train": 62,
+      "n_test": 6,
+      "n_pos_test": 4
+    },
+    {
+      "fault": "point_replacement",
+      "test_pass": "20150611_1",
+      "seed": 300,
+      "pr_auc": 0.6458333333333333,
+      "best_C": 0.1,
+      "n_train": 62,
+      "n_test": 6,
+      "n_pos_test": 4
+    },
+    {
+      "fault": "point_replacement",
+      "test_pass": "20150611_1",
+      "seed": 301,
+      "pr_auc": 0.6083333333333333,
+      "best_C": 0.1,
+      "n_train": 62,
+      "n_test": 6,
+      "n_pos_test": 4
+    },
+    {
+      "fault": "point_replacement",
+      "test_pass": "20150611_1",
+      "seed": 302,
+      "pr_auc": 0.8041666666666667,
+      "best_C": 0.1,
+      "n_train": 62,
+      "n_test": 6,
+      "n_pos_test": 4
+    }
+  ]
+}

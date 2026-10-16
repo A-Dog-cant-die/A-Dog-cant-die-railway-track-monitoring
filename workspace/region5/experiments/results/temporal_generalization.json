@@ -1,0 +1,38 @@
+{
+  "A_2014_to_2015": {
+    "train_year": 2014,
+    "test_year": 2015,
+    "n_train": 43074,
+    "n_test": 47613,
+    "train_pos": 16110,
+    "train_neg": 26964,
+    "test_pos": 14339,
+    "test_neg": 33274,
+    "PR_AUC": 0.4942599192094487,
+    "ROC_AUC": 0.6809427846215124,
+    "PR_boot_ci95": [
+      0.48589654015388484,
+      0.5029346938876069
+    ]
+  },
+  "B_2015_to_2014": {
+    "train_year": 2015,
+    "test_year": 2014,
+    "n_train": 47613,
+    "n_test": 43074,
+    "train_pos": 14339,
+    "train_neg": 33274,
+    "test_pos": 16110,
+    "test_neg": 26964,
+    "PR_AUC": 0.5718041528988775,
+    "ROC_AUC": 0.7075079426314654,
+    "PR_boot_ci95": [
+      0.5637588365256376,
+      0.5799320775932475
+    ]
+  },
+  "C_reference_LOPO_846d": {
+    "PR_AUC": 0.929,
+    "note": "冻结协议 LOPO 25-fold（无时间漂移上界，引自 complete_tf_cwt_comparison.json）"
+  }
+}

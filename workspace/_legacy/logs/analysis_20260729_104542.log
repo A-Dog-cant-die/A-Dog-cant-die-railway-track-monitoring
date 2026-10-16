@@ -1,0 +1,183 @@
+10:45:42 | INFO    | ======================================================================
+10:45:42 | INFO    | 铁路轨道故障数据集 — 五维综合分析
+10:45:42 | INFO    | 启动时间: 2026-07-29 10:45:42
+10:45:42 | INFO    | ======================================================================
+10:45:42 | INFO    | ============================================================
+10:45:42 | INFO    | 加载数据...
+10:45:42 | INFO    |   维修事件: 180 条, 180 个唯一事件
+10:45:42 | INFO    |   Campaigns: 52 个
+10:45:42 | INFO    |   位置映射: 74 个
+10:45:42 | INFO    |   里程映射: 74 个位置
+10:45:42 | INFO    |   轨道区域长度: 14 条 (region×direction)
+10:45:42 | INFO    |   总里程 inbound: 19.8 km, outbound: 18.7 km
+10:45:42 | INFO    | ============================================================
+10:45:42 | INFO    | 维度1: 故障类型分类统计
+10:45:42 | INFO    |   一级分类 (8 类):
+10:45:42 | INFO    |     turnout_switch_geometry                 :  42 次 ( 23.3%)
+10:45:42 | INFO    |     rail_replacement                        :  38 次 ( 21.1%)
+10:45:42 | INFO    |     tamping_geometry_support                :  35 次 ( 19.4%)
+10:45:42 | INFO    |     other_unclear                           :  29 次 ( 16.1%)
+10:45:42 | INFO    |     substructure_drainage_support           :  21 次 ( 11.7%)
+10:45:42 | INFO    |     vegetation_cleanup                      :   8 次 (  4.4%)
+10:45:42 | INFO    |     tie_sleeper_work                        :   6 次 (  3.3%)
+10:45:42 | INFO    |     structure_or_tunnel                     :   1 次 (  0.6%)
+10:45:42 | INFO    |   二级分类 (5 级):
+10:45:42 | INFO    |     G1_high_direct_track_component: 80 次
+10:45:42 | INFO    |     G2_medium_high_geometry_support: 41 次
+10:45:42 | INFO    |     G3_medium_indirect_support: 22 次
+10:45:42 | INFO    |     G4_low_unclear: 29 次
+10:45:42 | INFO    |     G5_low_not_track_fault: 8 次
+10:45:42 | INFO    |   交叉统计表: 8 类型 × 5 等级
+10:45:42 | INFO    |   按类型的里程窗口宽度 (m):
+10:45:42 | INFO    |     rail_replacement: 均值=1364m, 中位数=735m, 范围=[150, 5588]
+10:45:42 | INFO    |     surfacing: 均值=2031m, 中位数=2126m, 范围=[645, 2628]
+10:45:42 | INFO    |     tamping: 均值=2086m, 中位数=2126m, 范围=[175, 2913]
+10:45:43 | INFO    |   图表已保存: dim1_fault_type_distribution.png
+10:45:43 | INFO    | ============================================================
+10:45:43 | INFO    | 维度2: 区域分布分析
+10:45:43 | INFO    |   空间可靠事件: 110/180
+10:45:43 | INFO    |   各 region 故障次数:
+10:45:43 | INFO    |     Region 2: 21 次
+10:45:43 | INFO    |     Region 3: 18 次
+10:45:43 | INFO    |     Region 5: 27 次
+10:45:43 | INFO    |     Region 6: 2 次
+10:45:43 | INFO    |     Region 7: 4 次
+10:45:43 | INFO    |     Region 8: 38 次
+10:45:43 | INFO    |   区域故障密度 (次/km):
+10:45:43 | INFO    |     Region 2: 7.3 次/km
+10:45:43 | INFO    |     Region 3: 24.7 次/km
+10:45:43 | INFO    |     Region 5: 4.8 次/km
+10:45:43 | INFO    |     Region 6: 2.2 次/km
+10:45:43 | INFO    |     Region 7: 2.1 次/km
+10:45:43 | INFO    |     Region 8: 6.2 次/km
+10:45:43 | INFO    |   Region × 故障类型交叉表: (6, 8)
+10:45:43 | INFO    |   热点区段: 35 个 campaign 位置
+10:45:43 | INFO    |   TOP 5 高频区段:
+10:45:43 | INFO    |     #1: Region 5, 里程 802-2929m, tamping, 8次, 位置: Denise Crossover-Glenbury Crossover
+10:45:43 | INFO    |     #2: Region 5, 里程 802-2929m, tamping, 7次, 位置: Denise Crossover - Glenbury Crossover
+10:45:43 | INFO    |     #3: Region 2, 里程 2322-2622m, rail_replacement, 7次, 位置: Mt. Washington Tunnel
+10:45:43 | INFO    |     #4: Region 5, 里程 802-2929m, tamping, 6次, 位置: Glenbury Crossover - Denise Crossover
+10:45:43 | INFO    |     #5: Region 8, 里程 0-2876m, tamping, 5次, 位置: Simmons Crossover - Kings School Crossov
+10:45:43 | INFO    |   方向分布: {'inbound': np.int64(55), 'outbound': np.int64(47), 'both': np.int64(8)}
+10:45:43 | INFO    | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+10:45:43 | INFO    | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+10:45:43 | INFO    | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+10:45:43 | INFO    | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+10:45:44 | INFO    |   图表已保存: dim2_region_distribution.png
+10:45:44 | INFO    | ============================================================
+10:45:44 | INFO    | 维度3: 维修时间分析
+10:45:44 | INFO    |   可解析日期的事件: 180
+10:45:44 | INFO    |   日期范围: 2014-03-27 ~ 2016-03-28
+10:45:44 | INFO    |   年度统计:
+10:45:44 | INFO    |     2014: 98 次
+10:45:44 | INFO    |     2015: 74 次
+10:45:44 | INFO    |     2016: 8 次
+10:45:44 | INFO    |   月度频次:
+10:45:44 | INFO    |      1月:  0 次 
+10:45:44 | INFO    |      2月:  0 次 
+10:45:44 | INFO    |      3月: 11 次 ███████████
+10:45:44 | INFO    |      4月:  9 次 █████████
+10:45:44 | INFO    |      5月: 20 次 ████████████████████
+10:45:44 | INFO    |      6月: 30 次 ██████████████████████████████
+10:45:44 | INFO    |      7月: 25 次 █████████████████████████
+10:45:44 | INFO    |      8月: 31 次 ███████████████████████████████
+10:45:44 | INFO    |      9月: 18 次 ██████████████████
+10:45:44 | INFO    |     10月: 20 次 ████████████████████
+10:45:44 | INFO    |     11月: 11 次 ███████████
+10:45:44 | INFO    |     12月:  5 次 █████
+10:45:44 | INFO    |   季度统计:
+10:45:44 | INFO    |     2014 Q1: 1 次
+10:45:44 | INFO    |     2014 Q2: 44 次
+10:45:44 | INFO    |     2014 Q3: 38 次
+10:45:44 | INFO    |     2014 Q4: 15 次
+10:45:44 | INFO    |     2015 Q1: 2 次
+10:45:44 | INFO    |     2015 Q2: 15 次
+10:45:44 | INFO    |     2015 Q3: 36 次
+10:45:44 | INFO    |     2015 Q4: 21 次
+10:45:44 | INFO    |     2016 Q1: 8 次
+10:45:44 | INFO    |   维护间隔统计 (106 个间隔):
+10:45:44 | INFO    |     均值: 38 天
+10:45:44 | INFO    |     中位数: 7 天
+10:45:44 | INFO    |     最小值: 0 天
+10:45:44 | INFO    |     最大值: 495 天
+10:45:45 | INFO    |   图表已保存: dim3_temporal_analysis.png
+10:45:45 | INFO    | ============================================================
+10:45:45 | INFO    | 维度4: 发生频率分析
+10:45:45 | INFO    |   数据跨度: 2014-03-27 ~ 2016-03-28 (732天 ≈ 2.0年)
+10:45:45 | INFO    |   整体频率:
+10:45:45 | INFO    |     总事件数: 180
+10:45:45 | INFO    |     年均: 89.8 次/年
+10:45:45 | INFO    |     月均: 7.5 次/月
+10:45:45 | INFO    |   区域频率 (次/km/年):
+10:45:45 | INFO    |     Region 2: 3.8 次/km/年 (22次 / 2.87km)
+10:45:45 | INFO    |     Region 3: 21.4 次/km/年 (31次 / 0.72km)
+10:45:45 | INFO    |     Region 5: 4.8 次/km/年 (55次 / 5.67km)
+10:45:45 | INFO    |     Region 6: 16.5 次/km/年 (30次 / 0.91km)
+10:45:45 | INFO    |     Region 7: 1.1 次/km/年 (4次 / 1.87km)
+10:45:45 | INFO    |     Region 8: 3.5 次/km/年 (48次 / 6.75km)
+10:45:45 | INFO    |   各类型年均频率:
+10:45:45 | INFO    |     turnout_switch_geometry: 20.96 次/年
+10:45:45 | INFO    |     rail_replacement: 18.96 次/年
+10:45:45 | INFO    |     tamping_geometry_support: 17.46 次/年
+10:45:45 | INFO    |     other_unclear: 14.47 次/年
+10:45:45 | INFO    |     substructure_drainage_support: 10.48 次/年
+10:45:45 | INFO    |     vegetation_cleanup: 3.99 次/年
+10:45:45 | INFO    |     tie_sleeper_work: 2.99 次/年
+10:45:45 | INFO    |     structure_or_tunnel: 0.50 次/年
+10:45:45 | INFO    |   复发率:
+10:45:45 | INFO    |     不同位置数: 74
+10:45:45 | INFO    |     复发 (同位置同类型≥2次) 的位置数: 33
+10:45:45 | INFO    |     复发率: 44.6%
+10:45:45 | INFO    |     TOP 5 复发位置:
+10:45:45 | INFO    |       McFarland Crossover-Neeld Crossover (other_unclear): 15 次
+10:45:45 | INFO    |       Boggs Crossover - Denise Crossover (tamping_geometry_support): 8 次
+10:45:45 | INFO    |       Denise Crossover-Glenbury Crossover (tamping_geometry_support): 8 次
+10:45:45 | INFO    |       Denise Crossover - Glenbury Crossover (tamping_geometry_support): 7 次
+10:45:45 | INFO    |       Mt. Washington Tunnel (rail_replacement): 7 次
+10:45:46 | INFO    |   图表已保存: dim4_frequency_analysis.png
+10:45:46 | INFO    | ============================================================
+10:45:46 | INFO    | 维度5: 活动情况分析
+10:45:46 | INFO    |   作业里程窗口统计 (35 个有窗口的 campaign):
+10:45:46 | INFO    |     均值: 1686 m
+10:45:46 | INFO    |     中位数: 1542 m
+10:45:46 | INFO    |     P25: 392 m
+10:45:46 | INFO    |     P75: 2628 m
+10:45:46 | INFO    |     局部小修 (<500m): 11 次
+10:45:46 | INFO    |     中等区段 (500-2000m): 7 次
+10:45:46 | INFO    |     区段大修 (>2000m): 17 次
+10:45:46 | INFO    |   按类型的窗口宽度 (m):
+10:45:46 | INFO    |     rail_replacement: 均值=1364, 中位数=735
+10:45:46 | INFO    |     surfacing: 均值=2031, 中位数=2126
+10:45:46 | INFO    |     tamping: 均值=2086, 中位数=2126
+10:45:46 | INFO    |   活动聚集月份 (同region≥3个campaign): 2 个
+10:45:46 | INFO    |     2014-05 Region 8: 3 个 campaign
+10:45:46 | INFO    |     2015-10 Region 8: 3 个 campaign
+10:45:46 | INFO    |   振动分析就绪度:
+10:45:46 | INFO    |     ready: 21 个 campaign
+10:45:46 | INFO    |     partial: 14 个 campaign
+10:45:46 | INFO    |     excluded_no_mileage: 9 个 campaign
+10:45:46 | INFO    |     excluded_low_spatial: 8 个 campaign
+10:45:46 | INFO    |   其中 ready (可直接用于振动分析): 21 个
+10:45:46 | INFO    |   图表已保存: dim5_activity_analysis.png
+10:45:46 | INFO    | ============================================================
+10:45:46 | INFO    | 产出: 三张核心表
+10:45:46 | INFO    |   A. 故障总览表: (7, 9) → d:\RAILWAY\workspace\outputs\tables\A_fault_overview_region_x_type.csv
+10:45:46 | INFO    |   A. 故障明细表: 190 行 → d:\RAILWAY\workspace\outputs\tables\A_fault_overview_detail.csv
+10:45:46 | INFO    |   B. 热点区段清单: 35 条 → d:\RAILWAY\workspace\outputs\tables\B_hotspot_sections.csv
+10:45:47 | INFO    |   C. 事件-窗口映射表: 52 条 → d:\RAILWAY\workspace\outputs\tables\C_event_vibration_windows_ALL.csv
+10:45:47 | INFO    |      就绪 (ready): 21 条
+10:45:47 | INFO    |      部分 (partial): 14 条
+10:45:47 | INFO    |      排除: 17 条
+10:45:47 | INFO    | ======================================================================
+10:45:47 | INFO    | 分析完成! 耗时 4.8 秒
+10:45:47 | INFO    | 图表输出: d:\RAILWAY\workspace\outputs\figures
+10:45:47 | INFO    | 表格输出: d:\RAILWAY\workspace\outputs\tables
+10:45:47 | INFO    | 日志文件: d:\RAILWAY\workspace\logs
+10:45:47 | INFO    | ======================================================================
+10:45:47 | INFO    | 
+★ 关键结论:
+10:45:47 | INFO    |   1. 最频发故障类型: turnout_switch_geometry (42次)
+10:45:47 | INFO    |   2. 最密集区域: Region 3 (24.7 次/km)
+10:45:47 | INFO    |   3. 复发率: 44.6% 的位置出现过同类型重复维护
+10:45:47 | INFO    |   4. 可直接用于振动分析的事件: 21 个 campaign
+10:45:47 | INFO    |   5. 年均故障频率: 89.8 次/年

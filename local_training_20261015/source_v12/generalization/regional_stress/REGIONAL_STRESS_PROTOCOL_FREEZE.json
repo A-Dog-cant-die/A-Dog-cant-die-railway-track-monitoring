@@ -1,0 +1,92 @@
+{
+  "status": "frozen_before_new_waveform_read",
+  "created_utc": "2026-10-15T05:57:09.448690+00:00",
+  "task": "unlabeled_regional_support_and_fixed_gain_polarity_stress",
+  "population": "v11 selected 12 LRV4306 records in 2016, 4 each Region2/5/8; unchanged convenience sample",
+  "selection_sha256": "3be85145db9b13be9a36143122d201c3c8c1b1d73432943e81cdb09632cf09b4",
+  "prior_waveform_receipts_sha256": "70d98bb31246a2d85ee8b08201458aec51b288231df68abfce886f56edc21af8",
+  "source_model": "v11 CR136_051",
+  "model_sha256": "84466ce29aea73b55f24bec78ff1292560941504c0e03c631d9b0786591cc436",
+  "source_code_sha256": {
+    "src/signals.py": "6f3df2bcc8bc749131816121515ae84c2545ab37ea9b16348c7581d32914603e",
+    "src/legacy_frontends.py": "92386ca6f180c78c98cf1d49a0d144921c63f5ad2b91e5474b4c76c39f85e7da",
+    "src/ranking_core.py": "f65005301c7cff56f2fad368c766d0d9cdf427c831d9f3fdbb186c3d831af958",
+    "src/fast_pair_solver.py": "febd1c1f98bdb3258556b0a7ccfafe7bacf1aacebb573f7090bf18c4bf82785a"
+  },
+  "new_code_sha256": "55ed2e8a0a04bc897886ea362cbd02557feac75dfba1ccbadaa77c255ee94261",
+  "conditions": {
+    "original": [
+      1,
+      1,
+      1
+    ],
+    "all_gain_090": [
+      0.9,
+      0.9,
+      0.9
+    ],
+    "all_gain_110": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "c1_gain_090": [
+      0.9,
+      1.0,
+      1.0
+    ],
+    "c1_gain_110": [
+      1.1,
+      1.0,
+      1.0
+    ],
+    "c2_gain_090": [
+      1.0,
+      0.9,
+      1.0
+    ],
+    "c2_gain_110": [
+      1.0,
+      1.1,
+      1.0
+    ],
+    "c3_gain_090": [
+      1.0,
+      1.0,
+      0.9
+    ],
+    "c3_gain_110": [
+      1.0,
+      1.0,
+      1.1
+    ],
+    "c1_polarity_flip": [
+      -1.0,
+      1.0,
+      1.0
+    ],
+    "c2_polarity_flip": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "c3_polarity_flip": [
+      1.0,
+      1.0,
+      -1.0
+    ]
+  },
+  "features": "complete-record RAW136 and record-local PCA_COMPONENT136 from unchanged v11 code; float32; concatenate RAW then PCA",
+  "labels_read": false,
+  "target_fit_calls": 0,
+  "frequency": "cycles/sample, no physical Hz claim",
+  "inference": "frozen v11 model only; training numerical guard/scaler untouched",
+  "statistics": "finite scores, z range/support, nearest training distance, frozen score changes normalized by training score SD, within-12 rank stability",
+  "limitations": [
+    "No AP or healthy/fault labels; no independent Region5 confirmation",
+    "Polarity and gain are synthetic stress, not verified physical sensor errors",
+    "Same held-out convenience records; no regional population estimates",
+    "The frozen model score is a ranking score, not a probability",
+    "No new calibration or label-informed clipping; negative scores do not establish health"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "generated": "2026-07-30T16:02:26.871797",
+  "script": "select_discriminative_faults.py",
+  "inputs": {
+    "features_parquet": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\windows\\250\\features_windows_250.parquet",
+    "features_npz": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\windows\\250\\feature_vectors_summary.npz",
+    "features_seq_npz": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\windows\\250\\feature_vectors_seq.npz",
+    "labels_s60": "d:\\RAILWAY\\workspace\\region2\\data_processed\\labels_strict60.csv",
+    "labels_s90": "d:\\RAILWAY\\workspace\\region2\\experiments\\data\\labels_strict90.csv",
+    "manifest": "d:\\RAILWAY\\workspace\\region2\\data_processed\\manifest_windows_new40.csv"
+  },
+  "input_hashes": {
+    "features_npz": "6da3adca7978",
+    "labels_s60": "3e42d2da09f5",
+    "labels_s90": "d2b622393963"
+  },
+  "parameters": {
+    "top_k": 5,
+    "min_freq": 3,
+    "effect_thresh": 0.5,
+    "n_neg_per_pos": 3,
+    "fdr_alpha": 0.05,
+    "random_seed": 42,
+    "primary_label": "strict90"
+  },
+  "results": {
+    "n_selected_faults": 3,
+    "selected_fault_types": [
+      "frog_replacement",
+      "point_replacement",
+      "expansion_joint_replacement"
+    ]
+  },
+  "output_files": {
+    "selected_faults_json": "d:\\RAILWAY\\workspace\\region2\\experiments\\data\\selected_faults\\selected_faults.json",
+    "per_fault_stats_csv": "d:\\RAILWAY\\workspace\\region2\\experiments\\data\\selected_faults\\per_fault_stats.csv",
+    "fault_counts_csv": "d:\\RAILWAY\\workspace\\region2\\experiments\\data\\selected_faults\\fault_counts.csv",
+    "plots": [
+      "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\fault_selection\\barplot_counts_strict60_vs_90.png",
+      "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\fault_selection\\boxplots_top_features_expansion_joint_replacement_strict90.png",
+      "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\fault_selection\\boxplots_top_features_frog_replacement_strict90.png",
+      "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\fault_selection\\boxplots_top_features_point_replacement_strict90.png",
+      "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\fault_selection\\effectsize_comparison_scatter.png",
+      "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\fault_selection\\feature_effect_barplot_expansion_joint_replacement_strict60.png",
+      "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\fault_selection\\feature_effect_barplot_expansion_joint_replacement_strict90.png",
+      "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\fault_selection\\feature_effect_barplot_frog_replacement_strict60.png",
+      "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\fault_selection\\feature_effect_barplot_frog_replacement_strict90.png",
+      "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\fault_selection\\feature_effect_barplot_point_replacement_strict90.png",
+      "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\fault_selection\\pca_umap_frog_replacement_strict90.png"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "experiment": "time_frequency_vs_cochlear_fair_comparison",
+  "n_samples": 112888,
+  "n_folds": 25,
+  "classifier": "XGBoost (n=300, depth=6, lr=0.1)",
+  "validation": "LOPO 25-fold",
+  "results": {
+    "Cochlear-846d": {
+      "dim": 846,
+      "pr_mean": 0.92898,
+      "pr_std": 0.10325,
+      "roc_mean": 0.91952,
+      "n_folds": 25,
+      "time_s": 6435.9
+    },
+    "z_ch_envelope-144d": {
+      "dim": 144,
+      "pr_mean": 0.89392,
+      "pr_std": 0.11499,
+      "roc_mean": 0.88746,
+      "n_folds": 25,
+      "time_s": 2447.6
+    },
+    "Energy+Stat-54d": {
+      "dim": 42,
+      "pr_mean": 0.7511,
+      "pr_std": 0.1335,
+      "roc_mean": 0.71492,
+      "n_folds": 25,
+      "time_s": 1106.9
+    },
+    "STFT-mel-192d": {
+      "dim": 192,
+      "pr_mean": 0.8888,
+      "pr_std": 0.11916,
+      "roc_mean": 0.86488,
+      "n_folds": 25,
+      "time_s": 1459.0
+    },
+    "MFCC-165d": {
+      "dim": 165,
+      "pr_mean": 0.87929,
+      "pr_std": 0.10125,
+      "roc_mean": 0.85564,
+      "n_folds": 25,
+      "time_s": 356.8
+    },
+    "DWT-63d": {
+      "dim": 63,
+      "pr_mean": 0.87902,
+      "pr_std": 0.09041,
+      "roc_mean": 0.84804,
+      "n_folds": 25,
+      "time_s": 187.3
+    },
+    "STFT+MFCC+DWT-420d": {
+      "dim": 420,
+      "pr_mean": 0.90166,
+      "pr_std": 0.09779,
+      "roc_mean": 0.87492,
+      "n_folds": 25,
+      "time_s": 1103.2
+    }
+  }
+}

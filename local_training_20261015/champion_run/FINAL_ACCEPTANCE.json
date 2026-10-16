@@ -1,0 +1,56 @@
+{
+  "status": "passed_developmental_run_acceptance",
+  "utc": "2026-10-15T06:25:36.450099+00:00",
+  "task": "Region5 complete-pass association with observed tamping schedule within +/-60 days; not physical-defect truth",
+  "evaluation_records": 251,
+  "positive_records": 160,
+  "evaluation_dates": 56,
+  "same_records_labels_and_primary_metric": true,
+  "development_only": true,
+  "formal_registered_cells": 324,
+  "formal_registered_cells_complete": 324,
+  "main_trial_receipts": 329,
+  "main_status_counts": {
+    "reused": 26,
+    "success": 303
+  },
+  "main_fit_calls": 1704,
+  "portable_reproduction_fit_calls": 4,
+  "total_actual_fit_calls": 1708,
+  "initial_unexecuted_conceptual_cells": "superseded before formal search by ROUND1_STABILITY_FREEZE; not incomplete experiments",
+  "retained_full_budget_best_AP": 0.9588539637327398,
+  "further_full_budget_AP_improvement": false,
+  "low_budget_instability_fully_resolved": false,
+  "new_representative_AP": {
+    "A_P05_PARALLEL_b100_r1": 0.9540723468338819,
+    "A_P07_PARALLEL_b100_r1": 0.8855278806904425
+  },
+  "independent_confirmation": "confirmation_inputs_missing",
+  "independent_confirmation_fits": 0,
+  "independent_confirmation_predictions": 0,
+  "unlabeled_regional_diagnostic_scores": 432,
+  "all_main_trial_prediction_readbacks": 329,
+  "metric_absolute_tolerance": 1e-12,
+  "audit_sha256": {
+    "BASELINE_ACCEPTANCE.json": "149fd763a4f0c63d25cb91d5edded5f6980f6105270680207be1876ca4d9698e",
+    "R1_TRIALS_INDEPENDENT_AUDIT.json": "683e61e4e353921a338668d64f5b08ddc556cb09ab47e06796290b5ab384a3cf",
+    "R2_TRIALS_INDEPENDENT_AUDIT.json": "b5a2051816bd4875909e16f458e8c6c29211f208c7542f96fcf9d024ffb58ed7",
+    "FINAL_REPRODUCTION_AUDIT.json": "70ad224a6fe0cb2455b342b2b7f5cb77f5febc9d32a9ab9f2abe2b7ca7f7ac58",
+    "FINAL_REPRODUCTION_TRIALS_INDEPENDENT_AUDIT.json": "99eba9ee5f479ac806e7b802b2cbcb99252766337687f1226beec6022746c6d9",
+    "FINAL_FIT_ACCOUNTING_v2.json": "5fa3d09cf3ed6f4aa95b8953c18452c1a287b2cb31aa092253f2fc1f961428a1",
+    "FINAL_INPUT_IMMUTABILITY.json": "42c78d75f40de33d1bc8db502a65c30975c7801e7021634bdb405c15a64cd56f",
+    "FINAL_TABLES_INDEPENDENT_AUDIT.json": "d493a5e3012521c83728d872f05e3168e8aaf206f4f86d1a1038a3f3d24aeb61",
+    "GENERALIZATION_INDEPENDENT_AUDIT.json": "811e48f9bdcd2e7096371c4c5d33e6573107760d93b1de1e45f846ab3a2462ad",
+    "portable_reproduction/PORTABLE_REPRODUCTION_INDEPENDENT.json": "ed5ee7117d57a8a656b9419806cdd87717a3d8a131a15b84ea340b5011e59262"
+  },
+  "final_report_sha256": "023cd35158bce55e131b3cf85f08280f16a86406922c438ad7f10182adeb9409",
+  "input_manifest_sha256": "c2a1bb1088729c3cdc6c77731e94a5bfeddcd92bd32171a85eeed9759c31a1fd",
+  "packaging_code_sha256": "87d488e83382d5960a784e071d2f02461dcc5fc8bb485c022fb4950f730d4293",
+  "no_new_model_training_in_acceptance_or_packaging": true,
+  "limitations": [
+    "2015 repeatedly used for development selection",
+    "9 draws are not independent confirmations",
+    "single positive conservative evaluation dependency component",
+    "some branches use additional unlabeled training features and are reported separately"
+  ]
+}

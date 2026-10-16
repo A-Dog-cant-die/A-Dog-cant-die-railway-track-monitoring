@@ -1,0 +1,89 @@
+{
+  "timestamp": "2026-07-30T10:05:16.864316",
+  "parameters": {
+    "fs_hz": 6400,
+    "block_size_m": 25,
+    "scales": [
+      250,
+      125,
+      50
+    ],
+    "psd": {
+      "nperseg": 1024,
+      "noverlap": 512,
+      "nfft": 2048,
+      "bands": [
+        [
+          0,
+          50
+        ],
+        [
+          50,
+          200
+        ],
+        [
+          200,
+          1000
+        ]
+      ]
+    },
+    "dwt": {
+      "wavelet": "db4",
+      "level": 3
+    },
+    "features_per_axis": [
+      "mean",
+      "std",
+      "rms",
+      "peak",
+      "peak_to_peak",
+      "energy",
+      "skewness",
+      "kurtosis",
+      "zero_crossing_rate",
+      "crest_factor",
+      "psd_0-50Hz",
+      "psd_50-200Hz",
+      "psd_200-1000Hz",
+      "psd_total",
+      "dwt_level1_energy",
+      "dwt_level2_energy",
+      "dwt_level3_energy",
+      "dwt_approx_energy",
+      "envelope_rms",
+      "envelope_peak"
+    ],
+    "n_features_per_axis": 20,
+    "total_features_seq_250m": 600,
+    "total_features_seq_125m": 300,
+    "total_features_seq_50m": 120,
+    "total_features_summary": 240,
+    "min_samples_psd": 512,
+    "min_samples_dwt": 256
+  },
+  "results": {
+    "passes_processed": 38,
+    "passes_failed": 2,
+    "total_time_s": 90.6,
+    "avg_time_per_pass_s": 2.4,
+    "windows_per_scale": {
+      "250": 1365,
+      "125": 1555,
+      "50": 1669
+    },
+    "windows_with_low_samples": {
+      "250": 1,
+      "125": 1,
+      "50": 1
+    },
+    "total_windows": 4589
+  },
+  "output_paths": {
+    "per_block": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\per_block",
+    "windows_250": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\windows\\250",
+    "windows_125": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\windows\\125",
+    "windows_50": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\windows\\50",
+    "stats": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\stats\\per_pass_feature_stats.json",
+    "summary": "d:\\RAILWAY\\workspace\\region2\\experiments\\reports\\feature_extraction_summary_new40.json"
+  }
+}

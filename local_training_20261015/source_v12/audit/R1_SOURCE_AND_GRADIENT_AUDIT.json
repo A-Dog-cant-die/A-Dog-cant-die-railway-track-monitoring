@@ -1,0 +1,357 @@
+{
+  "status": "passed_mathematical_and_training_contract_checks",
+  "utc": "2026-10-15T06:02:47.536284+00:00",
+  "protocol_sha256": "724c5a53bc24ceaf04d5ba9c25a7a676e193da397a0661697ebed8613ba8bfa5",
+  "code_sha256": {
+    "src/common.py": "73237634be1c3837217dea9d921fecb996fefe31f95de267321f3b4b5d3302bc",
+    "src/diagnose_low_budget_readonly.py": "d7adb1115e5eb983a83dc7ff873873bcddec94bc69dcf9b4348ce2f16149e307",
+    "src/fast_pair_solver.py": "febd1c1f98bdb3258556b0a7ccfafe7bacf1aacebb573f7090bf18c4bf82785a",
+    "src/ranking_core.py": "f65005301c7cff56f2fad368c766d0d9cdf427c831d9f3fdbb186c3d831af958",
+    "src/run_stability.py": "0e6e545068b44905cdfae34cb18187ea2e1c60fdc40c4e4dcdaaeb7efdeb3603",
+    "src/setup_and_freeze.py": "92018ac8b0b49e118a2404ea797ad15895f1d3912fb50a7dc3af4c645c1c8186",
+    "src/stability_core.py": "76b9f57170974f436a01dc3454b160bfcfda1ca43811556c816875c7a433293a"
+  },
+  "gradient_cases": [
+    {
+      "weight_scale": 0.0,
+      "tau": 0.05,
+      "gradient_max_error": 3.862411779298469e-11,
+      "split_gradient_max_error": 5.37034028358363e-10
+    },
+    {
+      "weight_scale": 0.0,
+      "tau": 0.5,
+      "gradient_max_error": 4.5751569199836695e-11,
+      "split_gradient_max_error": 9.009185064634551e-10
+    },
+    {
+      "weight_scale": 0.0,
+      "tau": 1.0,
+      "gradient_max_error": 1.4796555647400567e-10,
+      "split_gradient_max_error": 2.7622171216989955e-10
+    },
+    {
+      "weight_scale": 0.0,
+      "tau": 10.0,
+      "gradient_max_error": 7.969046048050821e-10,
+      "split_gradient_max_error": 1.337046140470477e-09
+    },
+    {
+      "weight_scale": 0.1,
+      "tau": 0.05,
+      "gradient_max_error": 5.877284769972846e-11,
+      "split_gradient_max_error": 2.7792303874951685e-10
+    },
+    {
+      "weight_scale": 0.1,
+      "tau": 0.5,
+      "gradient_max_error": 1.0049588244909202e-10,
+      "split_gradient_max_error": 1.5704677835959302e-10
+    },
+    {
+      "weight_scale": 0.1,
+      "tau": 1.0,
+      "gradient_max_error": 1.15580267578963e-10,
+      "split_gradient_max_error": 1.8378726318601935e-10
+    },
+    {
+      "weight_scale": 0.1,
+      "tau": 10.0,
+      "gradient_max_error": 9.26340670837078e-10,
+      "split_gradient_max_error": 6.602142305078829e-10
+    },
+    {
+      "weight_scale": 1.0,
+      "tau": 0.05,
+      "gradient_max_error": 1.134449131856563e-10,
+      "split_gradient_max_error": 2.2691987178191653e-10
+    },
+    {
+      "weight_scale": 1.0,
+      "tau": 0.5,
+      "gradient_max_error": 1.2061951437658536e-10,
+      "split_gradient_max_error": 1.8150669855998558e-10
+    },
+    {
+      "weight_scale": 1.0,
+      "tau": 1.0,
+      "gradient_max_error": 2.966237949708628e-10,
+      "split_gradient_max_error": 1.8550228020330906e-10
+    },
+    {
+      "weight_scale": 1.0,
+      "tau": 10.0,
+      "gradient_max_error": 5.098036576223208e-10,
+      "split_gradient_max_error": 1.0519985611801008e-09
+    },
+    {
+      "weight_scale": 20.0,
+      "tau": 0.05,
+      "gradient_max_error": 7.775235566498395e-09,
+      "split_gradient_max_error": 1.0807033046233983e-10
+    },
+    {
+      "weight_scale": 20.0,
+      "tau": 0.5,
+      "gradient_max_error": 7.748590324929694e-09,
+      "split_gradient_max_error": 1.1621636986092199e-10
+    },
+    {
+      "weight_scale": 20.0,
+      "tau": 1.0,
+      "gradient_max_error": 6.0710028115806836e-09,
+      "split_gradient_max_error": 9.715700466372823e-11
+    },
+    {
+      "weight_scale": 20.0,
+      "tau": 10.0,
+      "gradient_max_error": 5.038119699207755e-09,
+      "split_gradient_max_error": 1.2027291385052763e-09
+    }
+  ],
+  "synthetic_train_contract_cases": [
+    {
+      "method_id": "P00_reference",
+      "preprocessor_scope": "members",
+      "synthetic_fitx_rows": 9,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P01_support_sqrt",
+      "preprocessor_scope": "members",
+      "synthetic_fitx_rows": 9,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P02_support_linear",
+      "preprocessor_scope": "members",
+      "synthetic_fitx_rows": 9,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P03_half_date_weight",
+      "preprocessor_scope": "members",
+      "synthetic_fitx_rows": 9,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P04_record_pair_weight",
+      "preprocessor_scope": "members",
+      "synthetic_fitx_rows": 9,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P05_clip8",
+      "preprocessor_scope": "members",
+      "synthetic_fitx_rows": 9,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P06_clip4",
+      "preprocessor_scope": "members",
+      "synthetic_fitx_rows": 9,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P07_asinh",
+      "preprocessor_scope": "members",
+      "synthetic_fitx_rows": 9,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P08_shrinkage_LDA",
+      "preprocessor_scope": "members",
+      "synthetic_fitx_rows": 9,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P09_date_centroids",
+      "preprocessor_scope": "members",
+      "synthetic_fitx_rows": 9,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P10_training112_unlabeled_scale",
+      "preprocessor_scope": "training112_unlabeled",
+      "synthetic_fitx_rows": 12,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P11_training112_unlabeled_PCA90",
+      "preprocessor_scope": "training112_unlabeled",
+      "synthetic_fitx_rows": 12,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P12_datepair_DRO05",
+      "preprocessor_scope": "members",
+      "synthetic_fitx_rows": 9,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "method_id": "P13_datepair_DRO1",
+      "preprocessor_scope": "members",
+      "synthetic_fitx_rows": 9,
+      "hooks": [
+        [
+          "TrainingNumericalPreprocessor",
+          9
+        ],
+        [
+          "GroupPairLogistic",
+          40
+        ]
+      ],
+      "passed": true
+    }
+  ],
+  "actual_optimizer_calls": 0,
+  "actual_classifier_fits": 0,
+  "source_review": {
+    "training_input_scope": "members except explicitly separate P10/P11 training112_unlabeled; evaluation feature matrix is assembled only for prediction",
+    "date_weights": "P/(positive_date_count*negative_date_count*positive_date_size*negative_date_size); each date pair equal total mass",
+    "support_C": "C0*(harmonic_training_positive_negative_dates/12.9375)^power; effective sample-row C cancels pair count in mean-loss regularization",
+    "centroids": "Training transformed records averaged within training date; original record-level evaluation retained",
+    "dro": "Smooth maximum over within-date-pair mean logistic losses; gradient independently finite-differenced including u-v elastic-net split",
+    "kkt": "Signed active-coordinate residual and zero-coordinate subgradient interval; requires optimizer success and max residual <= 1e-4",
+    "forbidden_predictors": "assemble uses only frozen signal matrices and matrix-row keys; evaluation labels/date and M do not enter predictor"
+  },
+  "caveats": [
+    "Runner status success does not by itself mean numerical eligibility; downstream ranking must require numerically_eligible true and retain ineligible results.",
+    "The fixed 12.9375 reference uses historical full-2014 label support (23 positive/9 negative dates); disclose historical development information, not newly independent low-budget method design.",
+    "No date-specific evaluation correction is registered; 2015 remains adaptively used development data.",
+    "Interrupted status started is not auto-resumed by this frozen runner; retain failure and use a separately registered retry rather than overwrite.",
+    "Gradient tests establish implementation consistency, not empirical robustness or independent validation."
+  ],
+  "script_sha256": "dba449654bfcc894b8ca98f26dd58cab141c5046abf9b29173e5279865d3005a"
+}

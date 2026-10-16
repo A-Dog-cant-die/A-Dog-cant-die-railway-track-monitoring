@@ -1,0 +1,4 @@
+fault_type,n_top20_s90,n_top20_s60,overlap_count,jaccard,shared_features
+frog_replacement,20,20,5,0.14285714285714285,"y_dwt_level1_energy_max,y_psd_total_max,z_envelope_rms_mean,z_envelope_rms_median,z_skewness_mean"
+point_replacement,20,0,0,0.0,
+expansion_joint_replacement,20,20,5,0.14285714285714285,"x_crest_factor_mean,x_dwt_level3_energy_std,x_energy_mean,x_envelope_rms_std,x_std_mean"

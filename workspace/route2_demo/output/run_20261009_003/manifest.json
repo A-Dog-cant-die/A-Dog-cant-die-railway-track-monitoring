@@ -1,0 +1,90 @@
+{
+  "status": "complete",
+  "reported_date": "2026-10-09",
+  "execution_utc": "2026-10-09T12:54:57.246854+00:00",
+  "config": {
+    "lookback_days": 60,
+    "washout_days": 7,
+    "campaign_gap_days": 30,
+    "tolerance_m": 75.0,
+    "control_buffer_m": 300.0,
+    "spatial_bin_m": 250.0,
+    "min_dates_per_side": 2,
+    "bootstrap_draws": 1000,
+    "seed": 42,
+    "report_date": "2026-10-09"
+  },
+  "python": "3.9.21",
+  "software_versions": {
+    "numpy": "1.26.0",
+    "pandas": "2.2.3",
+    "pyarrow": "21.0.0",
+    "scikit-learn": "1.6.1",
+    "threadpoolctl": "3.6.0",
+    "plotly": "6.0.1"
+  },
+  "inputs": {
+    "features": {
+      "path": "workspace\\region5\\data_processed\\features_region5_cochlear_v3.parquet",
+      "sha256": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f"
+    },
+    "windows": {
+      "path": "workspace\\region5\\data_processed\\windows_region5.parquet",
+      "sha256": "f8a5f06802a0d6b8b3a507159319f49f3afe9d569ae8e777a12fd120363a5ec1"
+    },
+    "events": {
+      "path": "railwaydata\\maintenance_event_spatial_candidates_all.csv",
+      "sha256": "dae8ea5e5a0b2fcf9d95df33c2accb73e52594263fea163ec6af0a5244b43c5d"
+    },
+    "labels": {
+      "path": "workspace\\region5\\data_processed\\labels_strict60_region5.csv",
+      "sha256": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631"
+    }
+  },
+  "source_sha256": "80a3235204ece9d772cd89106d191492b1b7c160b7cd7bbdf3e8afbeb020f92e",
+  "dashboard_source_sha256": "3969c2096cfd5385f91201281ef4e21dde575e5935f9cf63b5556f4244dc1f59",
+  "outputs_sha256": {
+    "browser_check.json": "db7fd996296af685fcbe64bda645bf8ff689d3abd16b1aed1d59b20f1d091f2f",
+    "demo.html": "ee68fab374cc5eb925bd98a518f4185938284c007e6822eb2f9f313c2d5ca8b8",
+    "development_predictions.csv": "7ca6a393aa63b7de28dcc401a73715fb98c9c7d4f918e487d4f41b6746182937",
+    "labelled_dates.csv": "dc446721b50ef0344ef9668bb9eb35ab5c88c244f7e31b920f4bc79ba3b3cdb3",
+    "label_budget.csv": "40677a81c94ca86e5757f8d0ed5ef0a4b3dae6c53c3be7e2fb145d8e6a41870f",
+    "preview.png": "c10bc2e2ce8298a79d2bde1188c265dfa141486dc0ec9a58789946af3734c989",
+    "results.json": "f79be05b67d4bd4e7d6af0b11d697575248648b87bba5db430df308ad4e31b01",
+    "RESULTS_CN.md": "62ba38ce05ac28fb12fd494a5bb52b033727f5169c98ff2c3c3b6a7378beea65",
+    "v0_coverage.csv": "c88189fd07830d1bb822a2921b0b34e2c0029894f8cb19b56fc2b1a5e4efe3f6",
+    "v0_effects.csv": "dccbc6ca621c23cc7cc8051a2cbacda2db4861f183403053ca9d77d3da637115",
+    "v0_trajectories.csv": "0a6f1d682ac7413b84dae67d8c903234be3b1a811ed73142b95a401627d836fd",
+    "v1_coverage.csv": "560705a89a42ed4b6024f8888d08bf2b604e3d03ef1f8a5aa7528ef541955a2b",
+    "v1_effects.csv": "3c9b3fa9fd4831a16887ddf058bb821b34428eb6bdcbfd2cc0d575644dbe1a3a",
+    "v1_trajectories.csv": "0ed489e572dea01b3b3c7e0fb13cba31923452723f963cf111757d8be3036d72",
+    "v2_coverage.csv": "7266ea053d0b249d5fd057d0a1339e34bf59b58d68671aaa51908654abab59ed",
+    "v2_effects.csv": "13ea297ef276f79fc44b19a9848fbdd3502443086cdf74e25c03f09d87bc0b59",
+    "v2_trajectories.csv": "47c3e70abc93d4ded32d58de116312b76671a5ec228c44e64fc45109dd571246",
+    "validation.json": "8eda264de696414b9122aad4bb8474c50e727fec8441251238c459bf70aab4d2"
+  },
+  "presentation_reexported_from_unchanged_results": true,
+  "validation": {
+    "synthetic_analysis_checks": {
+      "passed": 4,
+      "cases": [
+        "transitive grouping",
+        "completion date and washout",
+        "common spatial coverage",
+        "shared-change removal and local-change retention"
+      ]
+    },
+    "notebook_cells_sequentially_executed": 8,
+    "notebook_validation": [
+      "saved-prediction metrics",
+      "training/evaluation year separation",
+      "nested date budgets"
+    ],
+    "separate_jupyter_kernel_used": false,
+    "browser_status": "passed",
+    "browser_selector_checks": 9,
+    "numerical_results_equal_to_run_002": true,
+    "source_and_output_hash_checks": "passed"
+  },
+  "delivered_notebook_sha256": "7093238ad20c28279eb731968ebdbdb8c9d591e619eb07c955db1e2a3b7256dc"
+}

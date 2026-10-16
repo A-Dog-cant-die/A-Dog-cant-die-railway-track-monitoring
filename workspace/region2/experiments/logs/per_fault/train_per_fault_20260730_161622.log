@@ -1,0 +1,54 @@
+2026-07-30 16:16:22,776 [INFO] ============================================================
+2026-07-30 16:16:22,777 [INFO] P1: Per-fault RF/XGB Training ¡ª 2026-07-30T16:16:22.777127
+2026-07-30 16:16:22,777 [INFO] Loading data...
+2026-07-30 16:16:22,882 [INFO] Loaded 240 stable features from d:\RAILWAY\workspace\region2\experiments\features\selected_feature_list.txt
+2026-07-30 16:16:22,883 [INFO] Feature arms: full_240d=240, stable_42=240, union=240
+2026-07-30 16:16:24,072 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:16:24,072 [INFO] Training for: frog_replacement
+2026-07-30 16:16:24,082 [INFO]   Pos: (12, 240), Neg: (36, 240)
+2026-07-30 16:16:24,082 [INFO]   Positive passes: ['20140411_1', '20140502_1']
+2026-07-30 16:16:24,083 [INFO]   Combined: 48 samples, 12 pos, 36 neg
+2026-07-30 16:16:24,083 [INFO]   Arm: full_240d (240 features)
+2026-07-30 16:16:31,052 [INFO]     full_240d/RandomForest: PR-AUC = 0.7179 ¡À 0.2713 [5/5]
+2026-07-30 16:16:31,052 [INFO]     full_240d/XGBoost: PR-AUC = 0.4783 ¡À 0.1758 [5/5]
+2026-07-30 16:16:31,052 [INFO]   Arm: stable_42 (240 features)
+2026-07-30 16:16:38,437 [INFO]     stable_42/RandomForest: PR-AUC = 0.7179 ¡À 0.2713 [5/5]
+2026-07-30 16:16:38,437 [INFO]     stable_42/XGBoost: PR-AUC = 0.4783 ¡À 0.1758 [5/5]
+2026-07-30 16:16:38,437 [INFO]   Arm: union (240 features)
+2026-07-30 16:16:44,106 [INFO]     union/RandomForest: PR-AUC = 0.7179 ¡À 0.2713 [5/5]
+2026-07-30 16:16:44,108 [INFO]     union/XGBoost: PR-AUC = 0.4783 ¡À 0.1758 [5/5]
+2026-07-30 16:16:44,108 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:16:44,108 [INFO] Training for: point_replacement
+2026-07-30 16:16:44,116 [INFO]   Pos: (17, 240), Neg: (51, 240)
+2026-07-30 16:16:44,116 [INFO]   Positive passes: ['20150313_1', '20150507_1', '20150522_1', '20150611_1']
+2026-07-30 16:16:44,116 [INFO]   Combined: 68 samples, 17 pos, 51 neg
+2026-07-30 16:16:44,116 [INFO]   Arm: full_240d (240 features)
+2026-07-30 16:16:49,856 [INFO]     full_240d/RandomForest: PR-AUC = 0.6410 ¡À 0.1734 [5/5]
+2026-07-30 16:16:49,857 [INFO]     full_240d/XGBoost: PR-AUC = 0.6831 ¡À 0.1377 [5/5]
+2026-07-30 16:16:49,857 [INFO]   Arm: stable_42 (240 features)
+2026-07-30 16:16:56,412 [INFO]     stable_42/RandomForest: PR-AUC = 0.6410 ¡À 0.1734 [5/5]
+2026-07-30 16:16:56,413 [INFO]     stable_42/XGBoost: PR-AUC = 0.6831 ¡À 0.1377 [5/5]
+2026-07-30 16:16:56,413 [INFO]   Arm: union (240 features)
+2026-07-30 16:17:04,424 [INFO]     union/RandomForest: PR-AUC = 0.6410 ¡À 0.1734 [5/5]
+2026-07-30 16:17:04,425 [INFO]     union/XGBoost: PR-AUC = 0.6831 ¡À 0.1377 [5/5]
+2026-07-30 16:17:04,425 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:17:04,425 [INFO] Computing permutation importance...
+2026-07-30 16:17:20,898 [INFO]   frog_replacement/full_240d: top5 = ['x_mean_mean', 'x_std_mean', 'y_psd_200-1000Hz_max', 'y_psd_total_max', 'y_dwt_level1_energy_max']
+2026-07-30 16:17:39,044 [INFO]   frog_replacement/stable_42: top5 = ['x_mean_mean', 'x_std_mean', 'y_psd_200-1000Hz_max', 'y_psd_total_max', 'y_dwt_level1_energy_max']
+2026-07-30 16:17:53,085 [INFO]   point_replacement/full_240d: top5 = ['x_psd_50-200Hz_median', 'x_crest_factor_max', 'x_mean_mean', 'z_energy_max', 'y_psd_total_max']
+2026-07-30 16:18:07,107 [INFO]   point_replacement/stable_42: top5 = ['x_psd_50-200Hz_median', 'x_crest_factor_max', 'x_mean_mean', 'z_energy_max', 'y_psd_total_max']
+2026-07-30 16:18:07,127 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:18:07,127 [INFO] Report saved: d:\RAILWAY\workspace\region2\experiments\reports\per_fault\per_fault_rf_xgb_report.json
+2026-07-30 16:18:07,128 [INFO] DONE. Key outputs in experiments/{models,reports,plots,data}/per_fault/
+2026-07-30 16:18:07,128 [INFO]   frog_replacement | full_240d | RandomForest: 0.7179 ¡À 0.2713
+2026-07-30 16:18:07,128 [INFO]   frog_replacement | full_240d | XGBoost: 0.4783 ¡À 0.1758
+2026-07-30 16:18:07,129 [INFO]   frog_replacement | stable_42 | RandomForest: 0.7179 ¡À 0.2713
+2026-07-30 16:18:07,129 [INFO]   frog_replacement | stable_42 | XGBoost: 0.4783 ¡À 0.1758
+2026-07-30 16:18:07,130 [INFO]   frog_replacement | union | RandomForest: 0.7179 ¡À 0.2713
+2026-07-30 16:18:07,130 [INFO]   frog_replacement | union | XGBoost: 0.4783 ¡À 0.1758
+2026-07-30 16:18:07,130 [INFO]   point_replacement | full_240d | RandomForest: 0.6410 ¡À 0.1734
+2026-07-30 16:18:07,131 [INFO]   point_replacement | full_240d | XGBoost: 0.6831 ¡À 0.1377
+2026-07-30 16:18:07,131 [INFO]   point_replacement | stable_42 | RandomForest: 0.6410 ¡À 0.1734
+2026-07-30 16:18:07,131 [INFO]   point_replacement | stable_42 | XGBoost: 0.6831 ¡À 0.1377
+2026-07-30 16:18:07,131 [INFO]   point_replacement | union | RandomForest: 0.6410 ¡À 0.1734
+2026-07-30 16:18:07,131 [INFO]   point_replacement | union | XGBoost: 0.6831 ¡À 0.1377

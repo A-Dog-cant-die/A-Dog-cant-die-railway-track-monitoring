@@ -1,0 +1,23 @@
+{
+  "run_id": "seed302_repeat3",
+  "seed": 302,
+  "repeat": 3,
+  "pretrain_pass_count": 32,
+  "pretrain_window_count": 1145,
+  "test_pass_count": 6,
+  "test_window_count": 220,
+  "overlap_count": 0,
+  "pretrain_time_s": 8.32190465927124,
+  "epochs": 15,
+  "scaler_fit_on_train_only": true,
+  "probe_results": [
+    {
+      "fault_type": "point_replacement",
+      "n_train": 58,
+      "n_test": 10,
+      "n_pos_train": 13,
+      "n_pos_test": 4,
+      "pr_auc": 0.8303571428571428
+    }
+  ]
+}

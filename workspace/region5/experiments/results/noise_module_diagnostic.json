@@ -1,0 +1,18 @@
+{
+  "experiment": "first_principles_noise_module_diagnostic",
+  "note": "诊断完成；raw vs 除噪的 XGBoost PR 对比未跑完(被用户终止)，故此文件只存诊断部分",
+  "region": "5",
+  "n_cochlear_features": 846,
+  "n_pos": 30449,
+  "n_neg": 82439,
+  "feature_type_breakdown": {
+    "energy_like_log_2way": 675,
+    "scale_invariant_2way": 162,
+    "other_unhandled": 9
+  },
+  "variance_explained": {
+    "before": {"pass_gain_pct": 97.5, "location_gain_pct": 83.6},
+    "after": {"pass_gain_pct": 48.4, "location_gain_pct": 43.7}
+  },
+  "interpretation": "原始耳蜗特征 97.5% 方差是 pass 增益(速度/载荷/轮对), 83.6% 是位置增益(传感器/道床)。乘法噪音模型成立：信号被噪音淹没。标量双向中位数抛光把 pass 增益压到 48.4%——剩余部分说明 pass 增益非标量, 而是频率相关(速度改变频谱形状)且可能含 pass×位置交互(速度沿线路变化)。"
+}

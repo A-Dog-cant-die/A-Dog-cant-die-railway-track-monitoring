@@ -1,0 +1,3 @@
+coverage_group,unique_position_count,window_count,positive_windows,negative_windows,positive_rate
+seen_in_2014,2819,46101,14060,32041,0.30498253833973232
+unseen_in_2014,432,1512,279,1233,0.18452380952380953

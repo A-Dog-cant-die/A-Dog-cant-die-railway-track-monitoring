@@ -1,0 +1,103 @@
+======================================================================
+COCHLEAR MULTI-VARIANT FRONT-END v3 — Per-Pass Continuous
+======================================================================
+
+[1/5] Designing GammaTone filterbanks...
+  coch_low: 8ch, 5-150Hz, fs=500Hz, CF=[5.0..150.0]Hz
+  coch_mid: 16ch, 10-300Hz, fs=1000Hz, CF=[10.0..300.0]Hz
+  coch_wide: 24ch, 20-800Hz, fs=2000Hz, CF=[20.0..800.0]Hz
+  Done (0.0s)
+
+  Feature dimensions per config per axis:
+    coch_low: 58d × 3 axes = 174d
+    coch_mid: 94d × 3 axes = 282d
+    coch_wide: 130d × 3 axes = 390d
+    TOTAL: 846d
+
+[2/5] Loading window metadata...
+  Windows: 112888
+  Valid passes: 583
+  Passes to process: 541
+
+[3/5] Processing passes (per-pass continuous cochleogram)...
+  Strategy: decimate → filterbank → hilbert ONCE per pass, then slice windows
+  [1] 20131121_1_1_1: 217 windows, 26.3s
+  [2] 20131121_1_1_2: 217 windows, 24.8s
+  [3] 20131121_5_1_1: 217 windows, 23.4s
+  [4] 20131121_5_1_2: 216 windows, 30.9s
+  [5] 20131227_4_1_1: 217 windows, 25.7s
+  [10/541] 4.1min elapsed, 0.04 pass/s, ETA 219.3min, records=1885, failed=0
+  [20/541] 8.2min elapsed, 0.04 pass/s, ETA 214.6min, records=3803, failed=0
+  [30/541] 11.9min elapsed, 0.04 pass/s, ETA 203.1min, records=5441, failed=0
+  [40/541] 16.0min elapsed, 0.04 pass/s, ETA 200.1min, records=7262, failed=0
+  [50/541] 20.2min elapsed, 0.04 pass/s, ETA 198.2min, records=9416, failed=0
+  [60/541] 24.5min elapsed, 0.04 pass/s, ETA 196.4min, records=11533, failed=0
+  [70/541] 28.9min elapsed, 0.04 pass/s, ETA 194.4min, records=13619, failed=0
+  [80/541] 33.0min elapsed, 0.04 pass/s, ETA 190.0min, records=15568, failed=0
+  [90/541] 37.9min elapsed, 0.04 pass/s, ETA 190.0min, records=17738, failed=0
+  [100/541] 41.7min elapsed, 0.04 pass/s, ETA 184.1min, records=19221, failed=0
+    Checkpoint saved (6.2s)
+  [110/541] 46.1min elapsed, 0.04 pass/s, ETA 180.8min, records=20967, failed=0
+  [120/541] 50.2min elapsed, 0.04 pass/s, ETA 176.2min, records=23136, failed=0
+  [130/541] 54.2min elapsed, 0.04 pass/s, ETA 171.5min, records=24907, failed=0
+  [140/541] 58.3min elapsed, 0.04 pass/s, ETA 166.9min, records=26597, failed=0
+  [150/541] 63.1min elapsed, 0.04 pass/s, ETA 164.4min, records=28767, failed=0
+  [160/541] 68.0min elapsed, 0.04 pass/s, ETA 162.0min, records=30937, failed=0
+  [170/541] 72.8min elapsed, 0.04 pass/s, ETA 159.0min, records=33105, failed=0
+  [180/541] 77.9min elapsed, 0.04 pass/s, ETA 156.3min, records=35272, failed=0
+  [190/541] 82.9min elapsed, 0.04 pass/s, ETA 153.2min, records=37439, failed=0
+  [200/541] 87.8min elapsed, 0.04 pass/s, ETA 149.7min, records=39577, failed=0
+    Checkpoint saved (15.4s)
+  [210/541] 93.3min elapsed, 0.04 pass/s, ETA 147.0min, records=41741, failed=0
+  [220/541] 98.3min elapsed, 0.04 pass/s, ETA 143.4min, records=43906, failed=0
+  [230/541] 103.2min elapsed, 0.04 pass/s, ETA 139.5min, records=46028, failed=0
+  [240/541] 107.9min elapsed, 0.04 pass/s, ETA 135.3min, records=48152, failed=0
+  [250/541] 112.7min elapsed, 0.04 pass/s, ETA 131.1min, records=50294, failed=0
+  [260/541] 117.0min elapsed, 0.04 pass/s, ETA 126.4min, records=52433, failed=0
+  [270/541] 122.0min elapsed, 0.04 pass/s, ETA 122.4min, records=54602, failed=0
+  [280/541] 126.9min elapsed, 0.04 pass/s, ETA 118.3min, records=56772, failed=0
+  [290/541] 131.8min elapsed, 0.04 pass/s, ETA 114.1min, records=58942, failed=0
+  [300/541] 136.9min elapsed, 0.04 pass/s, ETA 110.0min, records=61108, failed=0
+    Checkpoint saved (63.7s)
+  [310/541] 143.1min elapsed, 0.04 pass/s, ETA 106.6min, records=63272, failed=0
+  [320/541] 148.1min elapsed, 0.04 pass/s, ETA 102.3min, records=65440, failed=0
+  [330/541] 153.2min elapsed, 0.04 pass/s, ETA 98.0min, records=67607, failed=0
+  [340/541] 158.4min elapsed, 0.04 pass/s, ETA 93.7min, records=69773, failed=0
+  [350/541] 163.5min elapsed, 0.04 pass/s, ETA 89.2min, records=71943, failed=0
+  [360/541] 167.6min elapsed, 0.04 pass/s, ETA 84.3min, records=73958, failed=0
+  [370/541] 172.6min elapsed, 0.04 pass/s, ETA 79.8min, records=76128, failed=0
+  [380/541] 177.6min elapsed, 0.04 pass/s, ETA 75.2min, records=78298, failed=0
+  [390/541] 182.7min elapsed, 0.04 pass/s, ETA 70.7min, records=80465, failed=0
+  [400/541] 188.0min elapsed, 0.04 pass/s, ETA 66.3min, records=82601, failed=0
+    Checkpoint saved (90.9s)
+  [410/541] 194.7min elapsed, 0.04 pass/s, ETA 62.2min, records=84769, failed=0
+  [420/541] 199.7min elapsed, 0.04 pass/s, ETA 57.5min, records=86934, failed=0
+  [430/541] 204.9min elapsed, 0.03 pass/s, ETA 52.9min, records=89104, failed=0
+  [440/541] 209.8min elapsed, 0.03 pass/s, ETA 48.2min, records=91270, failed=0
+  [450/541] 214.9min elapsed, 0.03 pass/s, ETA 43.5min, records=93440, failed=0
+  [460/541] 220.5min elapsed, 0.03 pass/s, ETA 38.8min, records=95578, failed=0
+  [470/541] 225.1min elapsed, 0.03 pass/s, ETA 34.0min, records=97612, failed=0
+  [480/541] 230.4min elapsed, 0.03 pass/s, ETA 29.3min, records=99743, failed=0
+  [490/541] 235.5min elapsed, 0.03 pass/s, ETA 24.5min, records=101910, failed=0
+  [500/541] 240.6min elapsed, 0.03 pass/s, ETA 19.7min, records=104064, failed=0
+    Checkpoint saved (167.8s)
+  [510/541] 248.7min elapsed, 0.03 pass/s, ETA 15.1min, records=106169, failed=0
+  [520/541] 254.0min elapsed, 0.03 pass/s, ETA 10.3min, records=108334, failed=0
+  [530/541] 258.1min elapsed, 0.03 pass/s, ETA 5.4min, records=110503, failed=0
+  [540/541] 263.3min elapsed, 0.03 pass/s, ETA 0.5min, records=112672, failed=0
+
+  Done: 112888 records, 0 failed, 15829s (263.8min)
+
+[4/5] Building feature DataFrame...
+  Shape: (112888, 848), Feature columns: 846
+  Merged: 112888 windows
+
+[5/5] Saving...
+  Saved: d:\RAILWAY\workspace\region5\data_processed\features_region5_cochlear_v3.parquet
+
+======================================================================
+EXTRACTION COMPLETE
+Passes: 541/541
+Time: 263.8 min
+Features: 846 cochlear columns
+======================================================================

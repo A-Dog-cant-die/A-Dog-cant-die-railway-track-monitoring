@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "utc": "2026-10-15T06:15:24.784834+00:00",
+  "independent_rank_AP_contribution_formula": "For each positive record, precision among every record with score>=its score divided by160; ties receive same precision; sum equals pooledAP",
+  "rounds": [
+    {
+      "round": "round1",
+      "per_draw_rows": 252,
+      "pair_rows": 252,
+      "summary_rows": 28,
+      "full_predictions": 28,
+      "record_deltas": 7028,
+      "date_direction_groups": 1624,
+      "all_numeric_comparisons_atol": 1e-12
+    },
+    {
+      "round": "round2",
+      "per_draw_rows": 72,
+      "pair_rows": 72,
+      "summary_rows": 8,
+      "full_predictions": 8,
+      "record_deltas": 2008,
+      "date_direction_groups": 464,
+      "all_numeric_comparisons_atol": 1e-12
+    }
+  ],
+  "table_sha256": {
+    "tables/round1/full_date_direction_changes.csv": "6a59032ebff547557a0cfea8680a1777e3c23959484ef488986e054137430114",
+    "tables/round1/full_record_changes.csv": "6ef6db5badf81c9acecfa487f78b6b658268f3283d4045de178cff33a4de10cb",
+    "tables/round1/paired_comparisons.csv": "af5bb73299a48a45351c6353a13bda57b39f8c0b92025cf0098fc275a873c8e4",
+    "tables/round1/per_draw_metrics.csv": "831f1cb71ccd2024901a96f42c26b2de8af15927f7c53e00412af74e84df34c8",
+    "tables/round1/stability_summary.csv": "8a963915b05c7dbaef0dcb360d0bb8b234f06bb3a54f4842bf87cb5b7adf5ae3",
+    "tables/round2/full_date_direction_changes.csv": "e28657019f2e6c235ce9c53dab9e3cdcc8e8e46dc6c160f3e1aeb391c5c8ebda",
+    "tables/round2/full_record_changes.csv": "a72938212be252c3c7d97c273d0160503a41396ac1e2e86e59efe46e055b999d",
+    "tables/round2/paired_comparisons.csv": "0c83d3150824092d1c78f352ebc8e1a72c0fd6f8e8601c5f85096a877d4b28c6",
+    "tables/round2/per_draw_metrics.csv": "86712a87abcc51f1b5991a248f1783b50ed79d1bc93d44e336d8a50c8b712af5",
+    "tables/round2/stability_summary.csv": "07cbf976860cb52cdeff33cdbb70d22175f227dbe8cdc810b609eed78deb76e1"
+  },
+  "predeclared_8_partial_members_separate_from_full": true,
+  "no_causal_group_claim": true,
+  "script_sha256": "c49662f3accd3e0545dc00f3f6088f48a22a8df65c4872fd71f2a6ce9c671df9"
+}

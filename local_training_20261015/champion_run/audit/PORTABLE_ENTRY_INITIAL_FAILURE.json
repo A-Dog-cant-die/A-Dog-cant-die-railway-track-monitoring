@@ -1,0 +1,8 @@
+{
+  "status": "engineering failures retained; not a model performance failure",
+  "cause": "Runner preflights four calls, so ceiling4 allowed the first two-call model but stopped before the second two-call model.",
+  "observed_actual_fit_calls_before_repair": 2,
+  "repair": "Versioned helper sets ceiling6 for four actual planned calls and resumes after validating hashes; completed first model retained. Scientific parameters and membership unchanged.",
+  "additional_repair_attempt": "An inline shell command intended to create v2 failed Python syntax parsing before file creation; zero fits and zero input changes. Replaced by a literal versioned source file.",
+  "new_search_trials": 0
+}

@@ -1,0 +1,6 @@
+kind,fit_calls
+TrainingNumericalPreprocessor,843
+PairLogisticSplitLBFGSB,788
+GroupPairLogistic,37
+ShrinkageLDA,18
+TrainingPCA,18

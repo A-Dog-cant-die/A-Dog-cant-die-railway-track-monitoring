@@ -1,0 +1,32 @@
+{
+  "LogisticRegression": {
+    "mean": 0.29760575689646285,
+    "std": 0.014160716221923577,
+    "ci_lower": 0.26995195619080725,
+    "ci_upper": 0.32490453696944427
+  },
+  "kNN": {
+    "mean": 0.5217002596288896,
+    "std": 0.01915300586915008,
+    "ci_lower": 0.48105687725885266,
+    "ci_upper": 0.5580340039903848,
+    "pr_auc_diff_vs_LR": 0.2156,
+    "ci_overlap_with_LR": false
+  },
+  "RandomForest": {
+    "mean": 0.5138018585874852,
+    "std": 0.019786746055678255,
+    "ci_lower": 0.4726805238712219,
+    "ci_upper": 0.5484471962802476,
+    "pr_auc_diff_vs_LR": 0.224,
+    "ci_overlap_with_LR": false
+  },
+  "XGBoost": {
+    "mean": 0.5031658452684005,
+    "std": 0.020020941659551525,
+    "ci_lower": 0.4594998097213023,
+    "ci_upper": 0.5410468049130891,
+    "pr_auc_diff_vs_LR": 0.1953,
+    "ci_overlap_with_LR": false
+  }
+}

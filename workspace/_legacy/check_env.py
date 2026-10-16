@@ -1,0 +1,10 @@
+"""Verify Python environment for railway vibration analysis."""
+import numpy; print(f'numpy: {numpy.__version__}')
+import scipy; print(f'scipy: {scipy.__version__}')
+import matplotlib; print(f'matplotlib: {matplotlib.__version__}')
+import pandas; print(f'pandas: {pandas.__version__}')
+import h5py; print(f'h5py: {h5py.__version__}')
+import sklearn; print(f'sklearn: {sklearn.__version__}')
+import pywt; print(f'pywt: {pywt.__version__}')
+import tqdm; print(f'tqdm: {tqdm.__version__}')
+print('All packages imported successfully!')

@@ -1,0 +1,412 @@
+2026-07-31 10:48:16,001 [ERROR] FAILED 20140221_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:48:24,541 [ERROR] FAILED 20140411_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:48:33,876 [ERROR] FAILED 20140502_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:48:40,529 [ERROR] FAILED 20140530_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:48:53,001 [ERROR] FAILED 20140606_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:49:00,205 [ERROR] FAILED 20140613_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:49:07,318 [ERROR] FAILED 20150409_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:49:17,291 [ERROR] FAILED 20150409_2: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:49:24,774 [ERROR] FAILED 20150507_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:49:34,801 [ERROR] FAILED 20150522_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:49:47,487 [ERROR] FAILED 20150611_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:49:57,174 [ERROR] FAILED 20150730_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:50:04,630 [ERROR] FAILED 20151001_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:50:10,405 [ERROR] FAILED 20151008_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:50:22,452 [ERROR] FAILED 20151015_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:50:30,781 [ERROR] FAILED 20151029_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:50:39,323 [ERROR] FAILED 20151029_2: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:50:47,143 [ERROR] FAILED 20151203_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:50:58,212 [ERROR] FAILED 20160105_1: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 10:51:08,352 [ERROR] FAILED 20160105_2: ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 259, in <module>
+    block_df.to_parquet(OUT_DIR/"per_block"/f"{pass_id}_blocks.parquet", index=False)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+  File "D:\anaconda\envs\myenv\lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+
+2026-07-31 11:03:42,859 [ERROR] FAILED 20131227_1: ValueError: GPS too far from track
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 181, in <module>
+    if good.sum() < 10: raise ValueError("GPS too far from track")
+ValueError: GPS too far from track
+
+2026-07-31 11:10:06,645 [ERROR] FAILED 20160519_2: ValueError: GPS too far from track
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\cochlear_feature_extraction.py", line 181, in <module>
+    if good.sum() < 10: raise ValueError("GPS too far from track")
+ValueError: GPS too far from track
+

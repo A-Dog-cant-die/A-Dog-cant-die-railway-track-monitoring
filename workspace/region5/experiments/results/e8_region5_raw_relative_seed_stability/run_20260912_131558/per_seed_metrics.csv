@@ -1,0 +1,7 @@
+seed,branch,average_precision,roc_auc,ap_delta_vs_raw,roc_delta_vs_raw,model_parameters
+42,raw,0.49425991920944867,0.68094278462151236,0,0,"{""random_state"": 42, ""reused_reference"": true}"
+42,raw_plus_pass_relative,0.51320104151685253,0.67583724826970026,0.018941122307403857,-0.0051055363518121011,"{""random_state"": 42, ""reused_reference"": true}"
+123,raw,0.49425991920944867,0.68094278462151236,0,0,"{""learning_rate"": 0.1, ""max_depth"": 6, ""n_estimators"": 300, ""n_jobs"": -1, ""random_state"": 123, ""scale_pos_weight"": 1.6737430167597764, ""verbosity"": 0}"
+123,raw_plus_pass_relative,0.51320104151685253,0.67583724826970026,0.018941122307403857,-0.0051055363518121011,"{""learning_rate"": 0.1, ""max_depth"": 6, ""n_estimators"": 300, ""n_jobs"": -1, ""random_state"": 123, ""scale_pos_weight"": 1.6737430167597764, ""verbosity"": 0}"
+456,raw,0.49425991920944867,0.68094278462151236,0,0,"{""learning_rate"": 0.1, ""max_depth"": 6, ""n_estimators"": 300, ""n_jobs"": -1, ""random_state"": 456, ""scale_pos_weight"": 1.6737430167597764, ""verbosity"": 0}"
+456,raw_plus_pass_relative,0.51320104151685253,0.67583724826970026,0.018941122307403857,-0.0051055363518121011,"{""learning_rate"": 0.1, ""max_depth"": 6, ""n_estimators"": 300, ""n_jobs"": -1, ""random_state"": 456, ""scale_pos_weight"": 1.6737430167597764, ""verbosity"": 0}"

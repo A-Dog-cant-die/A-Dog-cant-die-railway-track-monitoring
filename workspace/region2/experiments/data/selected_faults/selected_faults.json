@@ -1,0 +1,763 @@
+{
+  "generated": "2026-07-30T16:02:20.994841",
+  "parameters": {
+    "top_k": 5,
+    "min_freq": 3,
+    "effect_thresh": 0.5,
+    "n_neg_per_pos": 3,
+    "fdr_alpha": 0.05,
+    "random_seed": 42,
+    "primary_label_set": "strict90",
+    "n_features": 240,
+    "n_windows_total": 1365
+  },
+  "selected_faults": [
+    {
+      "fault_type": "frog_replacement",
+      "n_events_s90": 2,
+      "n_events_s60": 2,
+      "n_windows_s90": 12,
+      "n_windows_s60": 37,
+      "median_abs_d_s90": 0.5409614506358998,
+      "median_abs_d_s60": 0.38999686536127465,
+      "n_sig_s90": 43,
+      "n_sig_s60": 118,
+      "top_features_s90": [
+        {
+          "rank": 1,
+          "feature": "z_dwt_level1_energy_median",
+          "cohens_d": 3.0457698518090317,
+          "pval_fdr": 1.4608704090296e-06,
+          "mwu_pval": 3.158183434009336e-08
+        },
+        {
+          "rank": 2,
+          "feature": "z_psd_total_median",
+          "cohens_d": 2.717275626610933,
+          "pval_fdr": 1.4608704090296e-06,
+          "mwu_pval": 2.9513690105855798e-08
+        },
+        {
+          "rank": 3,
+          "feature": "y_dwt_level1_energy_max",
+          "cohens_d": 2.61903610052645,
+          "pval_fdr": 1.4608704090296e-06,
+          "mwu_pval": 2.6359644863013767e-08
+        },
+        {
+          "rank": 4,
+          "feature": "y_psd_total_max",
+          "cohens_d": 2.4888260801448125,
+          "pval_fdr": 1.4608704090296e-06,
+          "mwu_pval": 3.083853153225386e-08
+        },
+        {
+          "rank": 5,
+          "feature": "z_std_mean",
+          "cohens_d": 2.3050442717251047,
+          "pval_fdr": 1.4608704090296e-06,
+          "mwu_pval": 4.0085790498658565e-08
+        },
+        {
+          "rank": 6,
+          "feature": "z_dwt_approx_energy_median",
+          "cohens_d": 2.2601761278420343,
+          "pval_fdr": 1.4608704090296e-06,
+          "mwu_pval": 6.357044156566647e-08
+        },
+        {
+          "rank": 7,
+          "feature": "z_psd_total_mean",
+          "cohens_d": 2.2434924359817243,
+          "pval_fdr": 1.4608704090296e-06,
+          "mwu_pval": 5.224837308787932e-08
+        },
+        {
+          "rank": 8,
+          "feature": "z_energy_mean",
+          "cohens_d": 2.127667985769873,
+          "pval_fdr": 1.5160477443031543e-06,
+          "mwu_pval": 7.580238721515772e-08
+        },
+        {
+          "rank": 9,
+          "feature": "z_envelope_rms_median",
+          "cohens_d": 2.097266149252415,
+          "pval_fdr": 1.4608704090296e-06,
+          "mwu_pval": 6.695656041385666e-08
+        },
+        {
+          "rank": 10,
+          "feature": "z_rms_mean",
+          "cohens_d": 2.0632709954028936,
+          "pval_fdr": 1.4608704090296e-06,
+          "mwu_pval": 3.2835844287333336e-08
+        },
+        {
+          "rank": 11,
+          "feature": "z_dwt_approx_energy_mean",
+          "cohens_d": 2.033057408660148,
+          "pval_fdr": 1.4608704090296e-06,
+          "mwu_pval": 6.667344776867937e-08
+        },
+        {
+          "rank": 12,
+          "feature": "z_dwt_level1_energy_mean",
+          "cohens_d": 1.9566820594442946,
+          "pval_fdr": 1.4608704090296e-06,
+          "mwu_pval": 5.4261634047949214e-08
+        },
+        {
+          "rank": 13,
+          "feature": "z_skewness_mean",
+          "cohens_d": 1.7660052711660872,
+          "pval_fdr": 1.8071103095567489e-06,
+          "mwu_pval": 1.0541476805747702e-07
+        },
+        {
+          "rank": 14,
+          "feature": "z_envelope_rms_mean",
+          "cohens_d": 1.7301069950866255,
+          "pval_fdr": 1.8180177208990193e-06,
+          "mwu_pval": 1.136261075561887e-07
+        },
+        {
+          "rank": 15,
+          "feature": "z_crest_factor_mean",
+          "cohens_d": 1.6916286975206398,
+          "pval_fdr": 3.489325026882589e-06,
+          "mwu_pval": 2.471605227375167e-07
+        },
+        {
+          "rank": 16,
+          "feature": "z_crest_factor_median",
+          "cohens_d": 1.565564127754698,
+          "pval_fdr": 3.228520920383497e-05,
+          "mwu_pval": 2.5559123953036013e-06
+        },
+        {
+          "rank": 17,
+          "feature": "y_dwt_approx_energy_mean",
+          "cohens_d": 1.546952965126352,
+          "pval_fdr": 3.404763142453879e-05,
+          "mwu_pval": 2.8373026187115656e-06
+        },
+        {
+          "rank": 18,
+          "feature": "y_std_median",
+          "cohens_d": 1.5297328520603726,
+          "pval_fdr": 5.90550260025962e-05,
+          "mwu_pval": 5.659439991915469e-06
+        },
+        {
+          "rank": 19,
+          "feature": "y_envelope_rms_mean",
+          "cohens_d": 1.507635514186903,
+          "pval_fdr": 1.8071103095567489e-06,
+          "mwu_pval": 1.0541285383643462e-07
+        },
+        {
+          "rank": 20,
+          "feature": "z_psd_0-50Hz_mean",
+          "cohens_d": 1.500795359841119,
+          "pval_fdr": 1.8367802469247241e-06,
+          "mwu_pval": 1.2245201646164828e-07
+        }
+      ],
+      "top_features_s60": [
+        {
+          "rank": 1,
+          "feature": "z_peak_to_peak_mean",
+          "cohens_d": 0.8664526842375627,
+          "pval_fdr": 0.00028083093812404777,
+          "mwu_pval": 3.510386726550597e-05
+        },
+        {
+          "rank": 2,
+          "feature": "z_dwt_level3_energy_mean",
+          "cohens_d": 0.8621547532782449,
+          "pval_fdr": 0.00025696264674390123,
+          "mwu_pval": 2.997897545345514e-05
+        },
+        {
+          "rank": 3,
+          "feature": "z_dwt_level3_energy_median",
+          "cohens_d": 0.8522685379590443,
+          "pval_fdr": 0.0016956216210402017,
+          "mwu_pval": 0.0004309704953477179
+        },
+        {
+          "rank": 4,
+          "feature": "z_peak_to_peak_max",
+          "cohens_d": 0.8482251408827429,
+          "pval_fdr": 0.0002682314771305159,
+          "mwu_pval": 3.2411303486604e-05
+        },
+        {
+          "rank": 5,
+          "feature": "x_zero_crossing_rate_max",
+          "cohens_d": 0.825639031621437,
+          "pval_fdr": 0.004267927231897628,
+          "mwu_pval": 0.001315944229835102
+        },
+        {
+          "rank": 6,
+          "feature": "y_dwt_level1_energy_max",
+          "cohens_d": 0.8228740657967448,
+          "pval_fdr": 4.5005948995249553e-07,
+          "mwu_pval": 2.1910273275856975e-09
+        },
+        {
+          "rank": 7,
+          "feature": "y_psd_200-1000Hz_max",
+          "cohens_d": 0.8203157571533823,
+          "pval_fdr": 0.14539645916998634,
+          "mwu_pval": 0.08706086634931773
+        },
+        {
+          "rank": 8,
+          "feature": "y_mean_max",
+          "cohens_d": 0.8181682612945784,
+          "pval_fdr": 2.3580964545018798e-05,
+          "mwu_pval": 6.284004980695967e-07
+        },
+        {
+          "rank": 9,
+          "feature": "y_psd_total_max",
+          "cohens_d": 0.8073820983535156,
+          "pval_fdr": 4.5005948995249553e-07,
+          "mwu_pval": 3.750495749604129e-09
+        },
+        {
+          "rank": 10,
+          "feature": "y_psd_200-1000Hz_mean",
+          "cohens_d": 0.8033232541936034,
+          "pval_fdr": 2.3580964545018798e-05,
+          "mwu_pval": 1.2773022461885183e-06
+        },
+        {
+          "rank": 11,
+          "feature": "y_mean_mean",
+          "cohens_d": 0.8033232541936034,
+          "pval_fdr": 2.3580964545018798e-05,
+          "mwu_pval": 1.2773022461885183e-06
+        },
+        {
+          "rank": 12,
+          "feature": "z_peak_to_peak_median",
+          "cohens_d": 0.8033215448007689,
+          "pval_fdr": 2.3580964545018798e-05,
+          "mwu_pval": 1.2773022461885183e-06
+        },
+        {
+          "rank": 13,
+          "feature": "z_envelope_rms_median",
+          "cohens_d": 0.7987594196468403,
+          "pval_fdr": 8.278340314968493e-07,
+          "mwu_pval": 1.7246542322851027e-08
+        },
+        {
+          "rank": 14,
+          "feature": "z_skewness_mean",
+          "cohens_d": 0.7905155169005803,
+          "pval_fdr": 5.345604530479369e-07,
+          "mwu_pval": 6.6820056630992115e-09
+        },
+        {
+          "rank": 15,
+          "feature": "z_skewness_max",
+          "cohens_d": 0.7758341091132004,
+          "pval_fdr": 0.1568342619469571,
+          "mwu_pval": 0.09932836589973949
+        },
+        {
+          "rank": 16,
+          "feature": "z_envelope_rms_mean",
+          "cohens_d": 0.775669432956294,
+          "pval_fdr": 6.713024091509093e-07,
+          "mwu_pval": 1.1188373485848487e-08
+        },
+        {
+          "rank": 17,
+          "feature": "x_zero_crossing_rate_std",
+          "cohens_d": 0.771459199666627,
+          "pval_fdr": 0.0018363864569307642,
+          "mwu_pval": 0.0004794680971167185
+        },
+        {
+          "rank": 18,
+          "feature": "x_dwt_level3_energy_max",
+          "cohens_d": 0.7690126317708992,
+          "pval_fdr": 0.00031421166518491713,
+          "mwu_pval": 4.582253450613375e-05
+        },
+        {
+          "rank": 19,
+          "feature": "z_zero_crossing_rate_median",
+          "cohens_d": 0.7170492753623003,
+          "pval_fdr": 0.011165437814298096,
+          "mwu_pval": 0.004187039180361786
+        },
+        {
+          "rank": 20,
+          "feature": "y_zero_crossing_rate_max",
+          "cohens_d": 0.7132085194324551,
+          "pval_fdr": 0.16600709991806595,
+          "mwu_pval": 0.10790461494674287
+        }
+      ],
+      "selection_rank": 1
+    },
+    {
+      "fault_type": "point_replacement",
+      "n_events_s90": 3,
+      "n_events_s60": 0,
+      "n_windows_s90": 17,
+      "n_windows_s60": 0,
+      "median_abs_d_s90": 0.1616376878254689,
+      "median_abs_d_s60": null,
+      "n_sig_s90": 66,
+      "n_sig_s60": 0,
+      "top_features_s90": [
+        {
+          "rank": 1,
+          "feature": "z_kurtosis_std",
+          "cohens_d": -1.144241494738518,
+          "pval_fdr": 8.30512660326284e-06,
+          "mwu_pval": 3.460469418026183e-08
+        },
+        {
+          "rank": 2,
+          "feature": "y_peak_to_peak_median",
+          "cohens_d": 0.9970034727977012,
+          "pval_fdr": 0.00270857355389873,
+          "mwu_pval": 0.00020314301654240474
+        },
+        {
+          "rank": 3,
+          "feature": "z_peak_to_peak_std",
+          "cohens_d": -0.8915747554126223,
+          "pval_fdr": 0.006626948182632545,
+          "mwu_pval": 0.0007455316705461614
+        },
+        {
+          "rank": 4,
+          "feature": "y_psd_200-1000Hz_median",
+          "cohens_d": 0.8514968494386971,
+          "pval_fdr": 0.00959007786217665,
+          "mwu_pval": 0.0011798439391785837
+        },
+        {
+          "rank": 5,
+          "feature": "x_peak_mean",
+          "cohens_d": -0.8288447494748046,
+          "pval_fdr": 0.0018930850911317442,
+          "mwu_pval": 3.155141818552907e-05
+        },
+        {
+          "rank": 6,
+          "feature": "y_dwt_level1_energy_median",
+          "cohens_d": 0.7708272937756981,
+          "pval_fdr": 0.026230491923999184,
+          "mwu_pval": 0.005246098384799837
+        },
+        {
+          "rank": 7,
+          "feature": "y_kurtosis_median",
+          "cohens_d": 0.7705067698429702,
+          "pval_fdr": 0.018620704504663195,
+          "mwu_pval": 0.0032505815403394123
+        },
+        {
+          "rank": 8,
+          "feature": "y_dwt_level2_energy_median",
+          "cohens_d": 0.7400855414296739,
+          "pval_fdr": 0.023194132836948857,
+          "mwu_pval": 0.004252257686773957
+        },
+        {
+          "rank": 9,
+          "feature": "x_envelope_peak_std",
+          "cohens_d": -0.6110116468172642,
+          "pval_fdr": 0.187524616493526,
+          "mwu_pval": 0.11095206475866956
+        },
+        {
+          "rank": 10,
+          "feature": "x_psd_50-200Hz_mean",
+          "cohens_d": -0.5869558681519842,
+          "pval_fdr": 0.041822276376447275,
+          "mwu_pval": 0.010455569094111819
+        },
+        {
+          "rank": 11,
+          "feature": "x_mean_mean",
+          "cohens_d": -0.5628838432307546,
+          "pval_fdr": 0.1532784408805304,
+          "mwu_pval": 0.07919386112160737
+        },
+        {
+          "rank": 12,
+          "feature": "x_peak_to_peak_mean",
+          "cohens_d": -0.5390292504894595,
+          "pval_fdr": 0.26073656694546643,
+          "mwu_pval": 0.16187395197864374
+        },
+        {
+          "rank": 13,
+          "feature": "y_skewness_median",
+          "cohens_d": 0.5278117080719846,
+          "pval_fdr": 0.04105037228845369,
+          "mwu_pval": 0.009980699732861616
+        },
+        {
+          "rank": 14,
+          "feature": "x_dwt_approx_energy_std",
+          "cohens_d": -0.5098537596649659,
+          "pval_fdr": 0.6466833443565223,
+          "mwu_pval": 0.5263480146938195
+        },
+        {
+          "rank": 15,
+          "feature": "x_kurtosis_mean",
+          "cohens_d": -0.508286858422064,
+          "pval_fdr": 0.22765203552435034,
+          "mwu_pval": 0.13848832161064645
+        },
+        {
+          "rank": 16,
+          "feature": "x_dwt_level3_energy_std",
+          "cohens_d": -0.5069185432305333,
+          "pval_fdr": 0.3007451221291673,
+          "mwu_pval": 0.19673743405949695
+        },
+        {
+          "rank": 17,
+          "feature": "z_dwt_approx_energy_std",
+          "cohens_d": -0.4868574852688184,
+          "pval_fdr": 0.2802710532378352,
+          "mwu_pval": 0.17633720432880462
+        },
+        {
+          "rank": 18,
+          "feature": "y_envelope_peak_std",
+          "cohens_d": -0.4727775085936134,
+          "pval_fdr": 0.11922039185773323,
+          "mwu_pval": 0.0531524247032394
+        },
+        {
+          "rank": 19,
+          "feature": "z_zero_crossing_rate_max",
+          "cohens_d": 0.4694685274686587,
+          "pval_fdr": 0.026230491923999184,
+          "mwu_pval": 0.005148487481000567
+        },
+        {
+          "rank": 20,
+          "feature": "y_envelope_rms_std",
+          "cohens_d": -0.4502569333618193,
+          "pval_fdr": 0.08214234990689523,
+          "mwu_pval": 0.03046112142380698
+        }
+      ],
+      "top_features_s60": [],
+      "selection_rank": 2
+    },
+    {
+      "fault_type": "expansion_joint_replacement",
+      "n_events_s90": 3,
+      "n_events_s60": 3,
+      "n_windows_s90": 110,
+      "n_windows_s60": 79,
+      "median_abs_d_s90": 0.0367982233268712,
+      "median_abs_d_s60": 0.06115848387074332,
+      "n_sig_s90": 33,
+      "n_sig_s60": 0,
+      "top_features_s90": [
+        {
+          "rank": 1,
+          "feature": "x_dwt_level3_energy_std",
+          "cohens_d": 0.49297228189605613,
+          "pval_fdr": 0.00014696809269808877,
+          "mwu_pval": 1.2247341058174063e-06
+        },
+        {
+          "rank": 2,
+          "feature": "z_rms_std",
+          "cohens_d": 0.43637010230149076,
+          "pval_fdr": 2.2667826775817793e-05,
+          "mwu_pval": 9.444927823257414e-08
+        },
+        {
+          "rank": 3,
+          "feature": "x_envelope_peak_std",
+          "cohens_d": 0.4199961040740633,
+          "pval_fdr": 0.002921241460249808,
+          "mwu_pval": 8.520287592395274e-05
+        },
+        {
+          "rank": 4,
+          "feature": "x_psd_200-1000Hz_std",
+          "cohens_d": 0.38457163777859815,
+          "pval_fdr": 0.03333407245893687,
+          "mwu_pval": 0.004166759057367108
+        },
+        {
+          "rank": 5,
+          "feature": "x_envelope_rms_std",
+          "cohens_d": 0.3769963298390491,
+          "pval_fdr": 0.0008601993015983021,
+          "mwu_pval": 1.792081878329796e-05
+        },
+        {
+          "rank": 6,
+          "feature": "y_envelope_rms_std",
+          "cohens_d": 0.36280481749706917,
+          "pval_fdr": 0.018912493413547626,
+          "mwu_pval": 0.0012608328942365083
+        },
+        {
+          "rank": 7,
+          "feature": "x_dwt_level1_energy_std",
+          "cohens_d": 0.32827214127694093,
+          "pval_fdr": 0.001075362518578305,
+          "mwu_pval": 2.6884062964457625e-05
+        },
+        {
+          "rank": 8,
+          "feature": "x_kurtosis_max",
+          "cohens_d": -0.3119988205453884,
+          "pval_fdr": 0.3916685331417601,
+          "mwu_pval": 0.15013960437100804
+        },
+        {
+          "rank": 9,
+          "feature": "z_mean_std",
+          "cohens_d": 0.28033337977916684,
+          "pval_fdr": 0.08553283034191009,
+          "mwu_pval": 0.015411670370298338
+        },
+        {
+          "rank": 10,
+          "feature": "y_dwt_level3_energy_std",
+          "cohens_d": 0.26946514953746764,
+          "pval_fdr": 0.07466545380083882,
+          "mwu_pval": 0.011199818070125822
+        },
+        {
+          "rank": 11,
+          "feature": "z_peak_std",
+          "cohens_d": 0.2645766335600511,
+          "pval_fdr": 0.10828961523168584,
+          "mwu_pval": 0.021298289726275187
+        },
+        {
+          "rank": 12,
+          "feature": "y_psd_50-200Hz_median",
+          "cohens_d": -0.2549204091202761,
+          "pval_fdr": 0.22263367715213742,
+          "mwu_pval": 0.06771774346710846
+        },
+        {
+          "rank": 13,
+          "feature": "y_envelope_peak_std",
+          "cohens_d": 0.23464011194120366,
+          "pval_fdr": 0.10828961523168584,
+          "mwu_pval": 0.02165792304633717
+        },
+        {
+          "rank": 14,
+          "feature": "y_kurtosis_median",
+          "cohens_d": -0.23363524901561467,
+          "pval_fdr": 0.28078822867582615,
+          "mwu_pval": 0.09131466953051558
+        },
+        {
+          "rank": 15,
+          "feature": "x_dwt_level2_energy_std",
+          "cohens_d": 0.23053832133682,
+          "pval_fdr": 0.6798463246530785,
+          "mwu_pval": 0.3909116366755201
+        },
+        {
+          "rank": 16,
+          "feature": "x_std_mean",
+          "cohens_d": -0.22792378040893901,
+          "pval_fdr": 0.8239742030180186,
+          "mwu_pval": 0.652312910722598
+        },
+        {
+          "rank": 17,
+          "feature": "x_crest_factor_mean",
+          "cohens_d": -0.2088116819176331,
+          "pval_fdr": 0.9626299210423684,
+          "mwu_pval": 0.8963725554178945
+        },
+        {
+          "rank": 18,
+          "feature": "y_zero_crossing_rate_median",
+          "cohens_d": -0.2025327454037965,
+          "pval_fdr": 0.36927249287473113,
+          "mwu_pval": 0.13679686610201927
+        },
+        {
+          "rank": 19,
+          "feature": "x_energy_mean",
+          "cohens_d": -0.2002612778835572,
+          "pval_fdr": 0.9626299210423684,
+          "mwu_pval": 0.8798222766775171
+        },
+        {
+          "rank": 20,
+          "feature": "y_peak_to_peak_median",
+          "cohens_d": -0.19251930043470714,
+          "pval_fdr": 0.3526988771011981,
+          "mwu_pval": 0.12344460698541934
+        }
+      ],
+      "top_features_s60": [
+        {
+          "rank": 1,
+          "feature": "y_energy_median",
+          "cohens_d": -0.37644906651878757,
+          "pval_fdr": 0.1790910451866202,
+          "mwu_pval": 0.0011545845186975677
+        },
+        {
+          "rank": 2,
+          "feature": "y_psd_0-50Hz_median",
+          "cohens_d": -0.3744498706143078,
+          "pval_fdr": 0.1790910451866202,
+          "mwu_pval": 0.0034746360442273385
+        },
+        {
+          "rank": 3,
+          "feature": "y_crest_factor_median",
+          "cohens_d": -0.36616360635526923,
+          "pval_fdr": 0.1790910451866202,
+          "mwu_pval": 0.0017057013647919306
+        },
+        {
+          "rank": 4,
+          "feature": "y_skewness_median",
+          "cohens_d": -0.365990741177859,
+          "pval_fdr": 0.1790910451866202,
+          "mwu_pval": 0.004477276129665505
+        },
+        {
+          "rank": 5,
+          "feature": "y_dwt_level1_energy_std",
+          "cohens_d": -0.35861812603521026,
+          "pval_fdr": 0.20111677308447512,
+          "mwu_pval": 0.006432510929478963
+        },
+        {
+          "rank": 6,
+          "feature": "y_psd_200-1000Hz_std",
+          "cohens_d": -0.34779093363320224,
+          "pval_fdr": 0.28097222007468137,
+          "mwu_pval": 0.01845756829174844
+        },
+        {
+          "rank": 7,
+          "feature": "y_psd_total_std",
+          "cohens_d": -0.3192562931375092,
+          "pval_fdr": 0.3286962499310647,
+          "mwu_pval": 0.04225856814769709
+        },
+        {
+          "rank": 8,
+          "feature": "x_std_mean",
+          "cohens_d": -0.29785418686698334,
+          "pval_fdr": 0.9522053268502574,
+          "mwu_pval": 0.6038569899505509
+        },
+        {
+          "rank": 9,
+          "feature": "z_dwt_level3_energy_std",
+          "cohens_d": -0.28916858325970113,
+          "pval_fdr": 0.4767302106822972,
+          "mwu_pval": 0.11530980918244577
+        },
+        {
+          "rank": 10,
+          "feature": "z_psd_total_max",
+          "cohens_d": -0.28436290595231184,
+          "pval_fdr": 0.32334943572744235,
+          "mwu_pval": 0.03907139015039928
+        },
+        {
+          "rank": 11,
+          "feature": "z_crest_factor_max",
+          "cohens_d": -0.27147888586349006,
+          "pval_fdr": 0.2857642275390527,
+          "mwu_pval": 0.02738573847249255
+        },
+        {
+          "rank": 12,
+          "feature": "x_energy_mean",
+          "cohens_d": -0.2674982614089931,
+          "pval_fdr": 0.9018597664337341,
+          "mwu_pval": 0.43965663613644534
+        },
+        {
+          "rank": 13,
+          "feature": "x_envelope_rms_std",
+          "cohens_d": 0.2659978033585207,
+          "pval_fdr": 0.32334943572744235,
+          "mwu_pval": 0.037048988548149316
+        },
+        {
+          "rank": 14,
+          "feature": "x_zero_crossing_rate_mean",
+          "cohens_d": 0.2577781425371278,
+          "pval_fdr": 0.4083603479799467,
+          "mwu_pval": 0.07826906669615645
+        },
+        {
+          "rank": 15,
+          "feature": "x_crest_factor_median",
+          "cohens_d": -0.2567166456619924,
+          "pval_fdr": 0.28097222007468137,
+          "mwu_pval": 0.01674087533222173
+        },
+        {
+          "rank": 16,
+          "feature": "x_crest_factor_mean",
+          "cohens_d": -0.2551277770870106,
+          "pval_fdr": 0.9522053268502574,
+          "mwu_pval": 0.6027252617040246
+        },
+        {
+          "rank": 17,
+          "feature": "z_dwt_level1_energy_max",
+          "cohens_d": -0.2540322306496962,
+          "pval_fdr": 0.41931157433110605,
+          "mwu_pval": 0.08386231486622121
+        },
+        {
+          "rank": 18,
+          "feature": "y_dwt_approx_energy_std",
+          "cohens_d": -0.25225621174488716,
+          "pval_fdr": 0.3752826429192173,
+          "mwu_pval": 0.06411078483203296
+        },
+        {
+          "rank": 19,
+          "feature": "x_dwt_level3_energy_std",
+          "cohens_d": 0.24556078128070236,
+          "pval_fdr": 0.1790910451866202,
+          "mwu_pval": 0.004441502650834914
+        },
+        {
+          "rank": 20,
+          "feature": "z_psd_50-200Hz_std",
+          "cohens_d": -0.24555072181186333,
+          "pval_fdr": 0.3453557575635514,
+          "mwu_pval": 0.04622818235368913
+        }
+      ],
+      "selection_rank": 0
+    }
+  ]
+}

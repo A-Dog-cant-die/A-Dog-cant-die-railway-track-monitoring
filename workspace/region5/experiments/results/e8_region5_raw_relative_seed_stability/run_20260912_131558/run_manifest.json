@@ -1,0 +1,67 @@
+{
+  "status": "completed",
+  "run_id": "run_20260912_131558",
+  "started_utc": "2026-09-12T05:15:58.479178+00:00",
+  "protocol": "Region 5 fixed 2014->2015 seed stability: Raw vs Raw + Pass-relative; seeds 42, 123, 456; full negatives; no location correction",
+  "seed_policy": {
+    "reused_seed": 42,
+    "new_seeds_trained": [
+      123,
+      456
+    ],
+    "models_trained_this_run": 4
+  },
+  "development_boundary": "2015 was used in prior method development and diagnostic selection; this split is not a pristine confirmation set",
+  "input_files": {
+    "features": "D:\\RAILWAY\\workspace\\region5\\data_processed\\features_region5_cochlear_v3.parquet",
+    "labels": "D:\\RAILWAY\\workspace\\region5\\data_processed\\labels_strict60_region5.csv",
+    "seed42_predictions": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_plus_pass_relative\\run_20260912_122826\\test_window_predictions_raw_plus_pass_relative.csv",
+    "seed42_summary": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_plus_pass_relative\\run_20260912_122826\\summary.json",
+    "seed42_manifest": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_plus_pass_relative\\run_20260912_122826\\run_manifest.json"
+  },
+  "output_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_131558",
+  "software_versions": {
+    "python": "3.9.21",
+    "numpy": "1.26.0",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "xgboost": "2.0.3"
+  },
+  "git": {
+    "head": "fd918427d0998242f6e69cccfac4c6d025ed8f07",
+    "status_short": "M region5/src/noise_module.py\n?? region5/src/audit_cross_year_ap_aggregation.py\n?? region5/src/audit_region5_label_consistency.py\n?? region5/src/audit_region5_strict60_task_definition.py\n?? region5/src/eval_noise_region5_cross_year.py\n?? region5/src/eval_noise_region5_lopo.py\n?? region5/src/eval_noise_region5_pass_only.py\n?? region5/src/eval_noise_region5_pretransform_only.py\n?? region5/src/eval_noise_region5_raw_plus_pass_relative.py\n?? region5/src/eval_noise_region5_raw_relative_seed_stability.py\n?? region5/src/eval_noise_single_fold.py\n?? region5/src/test_noise_normalizer_isolation.py"
+  },
+  "input_sha256_before": {
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "seed42_predictions": "024c937f31f5518f38ba54eabfe0899d4c3265a78e88a5f187f801e5377d871f",
+    "seed42_summary": "2b2ec3828455942e848447fe1cb6ddb86d1a866805aff6709e7c561bfb6b664a",
+    "seed42_manifest": "c6b6cb0cf4e8fd0e86564645b82b28af7bbe664d1ab648b040d334239f56d3eb"
+  },
+  "code_sha256": {
+    "eval_noise_region5_raw_relative_seed_stability.py": "0d15193def08c31c7f541e264051573fd9aa8f79084c1078e04290ebe8f0ddf8",
+    "eval_noise_region5_raw_plus_pass_relative.py": "a72e10eaa71d6097bdc4a2a440cdc65b4dde06bf6fb0a1436c252a533e4411e0",
+    "eval_noise_single_fold.py": "1f2a83e976d98f1099dac5331e04e73a75d365cdbf6bfb13d866bb92b6f6cbe0",
+    "eval_noise_module.py": "1cf598cddc0b396190602ea67d4a9bfa1018932659c0203643c143da82f137a1",
+    "noise_module.py": "21cf4fe83abf39fa552e26756977db83550fb7307dd31c0c18a3605cdd5819db"
+  },
+  "finished_utc": "2026-09-12T05:20:56.969140+00:00",
+  "elapsed_seconds": 298.4919648170471,
+  "input_sha256_after": {
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "seed42_predictions": "024c937f31f5518f38ba54eabfe0899d4c3265a78e88a5f187f801e5377d871f",
+    "seed42_summary": "2b2ec3828455942e848447fe1cb6ddb86d1a866805aff6709e7c561bfb6b664a",
+    "seed42_manifest": "c6b6cb0cf4e8fd0e86564645b82b28af7bbe664d1ab648b040d334239f56d3eb"
+  },
+  "outputs": {
+    "summary_json": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_131558\\summary.json",
+    "per_seed_metrics_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_131558\\per_seed_metrics.csv",
+    "per_pass_metrics_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_131558\\per_pass_metrics.csv",
+    "per_date_metrics_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_131558\\per_date_metrics.csv",
+    "ranking_diagnostics_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_131558\\ranking_diagnostics.csv",
+    "report_markdown": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_131558\\STABILITY_REPORT_CN.md",
+    "prediction_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_131558\\predictions",
+    "run_log": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_131558\\run.log"
+  }
+}

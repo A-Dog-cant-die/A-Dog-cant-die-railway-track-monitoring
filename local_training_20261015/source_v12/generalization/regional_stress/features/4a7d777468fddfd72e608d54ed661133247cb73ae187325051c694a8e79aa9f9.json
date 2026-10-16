@@ -1,0 +1,34 @@
+{
+  "variant_id": "LRV4306|region5|30066_20160519_2_2_5_1gps.mat",
+  "protocol_sha256": "10ef6d36c5afeb3e73e853988a0476d8e7ff769af19d5a049ae274b0e4f52c7f",
+  "sources": [
+    {
+      "path": "新建文件夹_20250710_093411/data_files/LRV4306/accelerometer_data/30067_20160519_2_2_5_1_1.mat",
+      "bytes": 6951912,
+      "sha256_before": "c14be090c59521ced202e5c152d42d3296ad9276796b7c27aac09328dc4a3dc5",
+      "numeric_sha256": "e00c8b85caa5ad2b355a728e8c0a76eec2e5b586b73c8af263b54d85ba7a1197",
+      "samples": 868750,
+      "sha256_after": "c14be090c59521ced202e5c152d42d3296ad9276796b7c27aac09328dc4a3dc5"
+    },
+    {
+      "path": "新建文件夹_20250710_093411/data_files/LRV4306/accelerometer_data/30068_20160519_2_2_5_1_2.mat",
+      "bytes": 6951912,
+      "sha256_before": "6db3ded98398ac3e7b52bd01d0920f60504af6c285dc6ca77eab0b927ae72ee8",
+      "numeric_sha256": "118a50e27662f65e283a8afb08cbc354d9cbde3165d3a6b1d5abf24e1e634a06",
+      "samples": 868750,
+      "sha256_after": "6db3ded98398ac3e7b52bd01d0920f60504af6c285dc6ca77eab0b927ae72ee8"
+    },
+    {
+      "path": "新建文件夹_20250710_093411/data_files/LRV4306/accelerometer_data/30069_20160519_2_2_5_1_3.mat",
+      "bytes": 6951912,
+      "sha256_before": "596cbc552aba34e0f6e7fc310e5d8a2ff2190666864f45f4a75f483b2c09f731",
+      "numeric_sha256": "c24f981f58ccfcc089044ada6aad7133b1577505c6edf226039ce070901a95f2",
+      "samples": 868750,
+      "sha256_after": "596cbc552aba34e0f6e7fc310e5d8a2ff2190666864f45f4a75f483b2c09f731"
+    }
+  ],
+  "cache_sha256": "a5c5deabcc9e00d015684a64a80336e570e0dd96b3bd72efc9791320e263d8fb",
+  "seconds": 5.045695199994952,
+  "record_local_covariance_decompositions": 12,
+  "model_fit_calls": 0
+}

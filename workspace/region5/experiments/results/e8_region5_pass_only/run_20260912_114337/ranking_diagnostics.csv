@@ -1,0 +1,7 @@
+negative_group,positive_source,negative_pass_count,negative_window_count,positive_window_count,branch,negative_score_higher_rate_tie_half
+both_class_passes,same_154_passes,154,18861,14339,raw,0.39789532792009802
+both_class_passes,same_154_passes,154,18861,14339,normalized,0.31592142011215407
+both_class_passes,same_154_passes,154,18861,14339,pass_only,0.33971018681939819
+all_negative_passes,all_positive_windows,67,14413,14339,raw,0.2158888506627927
+all_negative_passes,all_positive_windows,67,14413,14339,normalized,0.40940528351831446
+all_negative_passes,all_positive_windows,67,14413,14339,pass_only,0.39294162738986499

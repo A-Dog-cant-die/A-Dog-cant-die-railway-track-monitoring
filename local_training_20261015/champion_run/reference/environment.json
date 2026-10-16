@@ -1,0 +1,16 @@
+{
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.5.3",
+  "pandas": "2.2.3",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "pywavelets": "1.8.0",
+  "h5py": "3.16.0",
+  "torch": "2.8.0+cpu",
+  "CUDA_available": false,
+  "threads_per_fit": 2,
+  "extraction_workers": 1,
+  "memory_policy": "one record and one cleaned branch at a time; no stored waveform cache",
+  "dependency_source": "isolated v3 .deps copied to v11, hashes frozen; no global changes"
+}

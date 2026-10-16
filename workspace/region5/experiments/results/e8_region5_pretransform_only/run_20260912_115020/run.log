@@ -1,0 +1,5 @@
+[1/7] loading source predictions and current inputs
+[2/7] fixed source rows: train=43074 test=47613 test_passes=221
+[3/7] applying pretransform-only branch
+[4/7] fitting the single pretransform-only model
+[5/7] reloading new prediction CSV and recomputing metrics

@@ -1,0 +1,100 @@
+[
+  {
+    "branch": "RAW",
+    "file": "features/matrices/RAW.npy",
+    "sha256": "97aefd42d12b0b1cf75375ea624103c1ccd315ca681dd6bc2c2ca6a0afc903b2",
+    "records": 363,
+    "dimensions": 136,
+    "unused_92_rows": "NaN placeholders never used; fixed mask required"
+  },
+  {
+    "branch": "HAMP8",
+    "file": "features/matrices/HAMP8.npy",
+    "sha256": "a1a9f36e8ab9e217e0370609c7c1b1e627b1caa23110fdfcd09f6e3e58c9d249",
+    "records": 363,
+    "dimensions": 136,
+    "unused_92_rows": "NaN placeholders never used; fixed mask required"
+  },
+  {
+    "branch": "HAMP3",
+    "file": "features/matrices/HAMP3.npy",
+    "sha256": "06275a4c88e9bc68b412a46743f4689dd688a6003a27f0422c224c88e9b613f9",
+    "records": 363,
+    "dimensions": 136,
+    "unused_92_rows": "NaN placeholders never used; fixed mask required"
+  },
+  {
+    "branch": "DETREND2049",
+    "file": "features/matrices/DETREND2049.npy",
+    "sha256": "c5cf9a31f3fe7f76aed871212ee43e1a059280e300e6bc9d4f14ee9e9a6e5513",
+    "records": 363,
+    "dimensions": 136,
+    "unused_92_rows": "NaN placeholders never used; fixed mask required"
+  },
+  {
+    "branch": "LOW020",
+    "file": "features/matrices/LOW020.npy",
+    "sha256": "705cdbc4207970a9d5eaed6bfc090d64ada450973b48fca39da25cd22d02c3da",
+    "records": 363,
+    "dimensions": 136,
+    "unused_92_rows": "NaN placeholders never used; fixed mask required"
+  },
+  {
+    "branch": "WAVE_BAYES",
+    "file": "features/matrices/WAVE_BAYES.npy",
+    "sha256": "247b349310c1d71c56b6afc2525f3f8ce5dda50dd300629b067c11bf9f7adeb3",
+    "records": 363,
+    "dimensions": 136,
+    "unused_92_rows": "NaN placeholders never used; fixed mask required"
+  },
+  {
+    "branch": "WAVE_SOFT025",
+    "file": "features/matrices/WAVE_SOFT025.npy",
+    "sha256": "720cc970ddbfb1fe3d53dd8959da32aced11e63768de325bbdc93e47f0a522d4",
+    "records": 363,
+    "dimensions": 136,
+    "unused_92_rows": "NaN placeholders never used; fixed mask required"
+  },
+  {
+    "branch": "STFT20",
+    "file": "features/matrices/STFT20.npy",
+    "sha256": "2ed4c331d8262d683c0b5d6aa7a37175f31641eb832ed2c84cd76bc938c21106",
+    "records": 363,
+    "dimensions": 136,
+    "unused_92_rows": "NaN placeholders never used; fixed mask required"
+  },
+  {
+    "branch": "PCA_RES",
+    "file": "features/matrices/PCA_RES.npy",
+    "sha256": "91a05e8bdf3c318c180e2df0e5e1efd1c7b5bec6168879fa27039dd2e97fb567",
+    "records": 363,
+    "dimensions": 136,
+    "unused_92_rows": "NaN placeholders never used; fixed mask required"
+  },
+  {
+    "branch": "PCA_COMPONENT",
+    "file": "features/matrices/PCA_COMPONENT.npy",
+    "sha256": "534f5105b49152b1197f925d8d896b2fa8015e7b834acfdec00fa9fde0410417",
+    "records": 363,
+    "dimensions": 136,
+    "unused_92_rows": "NaN placeholders never used; fixed mask required"
+  },
+  {
+    "branch": "COMMON_MEDIAN",
+    "file": "features/matrices/COMMON_MEDIAN.npy",
+    "sha256": "6e1c74d4bbf7a7395864465f33a814ce6e4f0147c0dfc02fed6880bfecf38f47",
+    "records": 363,
+    "dimensions": 136,
+    "unused_92_rows": "NaN placeholders never used; fixed mask required"
+  },
+  {
+    "branch": "RAW_DUP",
+    "file": "features/matrices/RAW.npy",
+    "sha256": "97aefd42d12b0b1cf75375ea624103c1ccd315ca681dd6bc2c2ca6a0afc903b2",
+    "records": 363,
+    "dimensions": 136,
+    "unused_92_rows": "NaN placeholders never used; fixed mask required",
+    "alias_only": true,
+    "registered_in": "protocol/DUPLICATION_CONTROL_FREEZE.json"
+  }
+]

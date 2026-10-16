@@ -1,0 +1,9 @@
+{
+  "stage": "independent_trial_audit",
+  "status": "corrected_audit_ancestry_resolution",
+  "error": "KeyError: kkt_max",
+  "cause": "FR_024 and FR_043 reused receipts intentionally omit original optimizer details.",
+  "correction": "Read CR136_051 and CR136_052 receipts directly from verified v11 archive; preserve them under audit/reference_numerical_ancestry and check saved original objective/gradient as well as new predictions.",
+  "model_fits": 0,
+  "experiment_files_modified": 0
+}

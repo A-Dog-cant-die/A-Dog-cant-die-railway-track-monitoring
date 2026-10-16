@@ -1,0 +1,149 @@
+2026-07-30 11:27:01,777 [INFO] ======================================================================
+2026-07-30 11:27:01,778 [INFO] RANDOMIZED OUTER-SPLIT TRAINING — 40-PASS BENCHMARK
+2026-07-30 11:27:01,778 [INFO] ======================================================================
+2026-07-30 11:27:01,778 [INFO] Loading data...
+2026-07-30 11:27:01,877 [INFO]   Features: (1365, 240), parquet: 1365 windows
+2026-07-30 11:27:01,883 [WARNING]   2 rows unmerged, retrying exact center_pos
+2026-07-30 11:27:01,895 [INFO]   38 passes: 9 pos, 29 neg
+2026-07-30 11:27:01,895 [INFO]   Windows: 1365, pos_ratio=0.1260
+2026-07-30 11:27:03,514 [INFO] 
+============================================================
+2026-07-30 11:27:03,514 [INFO] REPEAT 1/10 (seed=42)
+2026-07-30 11:27:03,514 [INFO] ============================================================
+2026-07-30 11:27:03,515 [INFO]   Train+Val: 31 passes (pos=3)
+2026-07-30 11:27:03,515 [INFO]   Test: 7 passes (pos=6)
+2026-07-30 11:27:03,515 [INFO]   Test passes: ['20140411_1', '20140502_1', '20140530_1', '20150611_1', '20151008_1', '20151015_1', '20160414_2']
+2026-07-30 11:27:03,523 [WARNING]     Fold 0: moved positive 20150507_1 from val to train
+2026-07-30 11:27:13,972 [INFO]   LogisticRegression: PR-AUC=0.6105, F1=0.6374, loc_median=0.0
+2026-07-30 11:27:14,144 [INFO]   SVM: PR-AUC=0.3931, F1=0.6324, loc_median=0.0
+2026-07-30 11:27:14,189 [INFO]   kNN: PR-AUC=0.4549, F1=0.6324, loc_median=0.0
+2026-07-30 11:27:14,958 [INFO]   RandomForest: PR-AUC=0.3964, F1=0.6324, loc_median=0.0
+2026-07-30 11:28:31,207 [INFO]   XGBoost: PR-AUC=0.3924, F1=0.6429, loc_median=0.0
+2026-07-30 11:28:31,208 [INFO] 
+============================================================
+2026-07-30 11:28:31,208 [INFO] REPEAT 2/10 (seed=43)
+2026-07-30 11:28:31,208 [INFO] ============================================================
+2026-07-30 11:28:31,210 [INFO]   Train+Val: 31 passes (pos=5)
+2026-07-30 11:28:31,210 [INFO]   Test: 7 passes (pos=4)
+2026-07-30 11:28:31,210 [INFO]   Test passes: ['20150507_1', '20150522_1', '20150730_1', '20151001_1', '20151015_1', '20151203_1', '20160408_1']
+2026-07-30 11:28:40,972 [INFO]   LogisticRegression: PR-AUC=0.3868, F1=0.4896, loc_median=0.0
+2026-07-30 11:28:41,204 [INFO]   SVM: PR-AUC=0.3771, F1=0.4970, loc_median=0.0
+2026-07-30 11:28:41,255 [INFO]   kNN: PR-AUC=0.3201, F1=0.4740, loc_median=0.0
+2026-07-30 11:28:42,023 [INFO]   RandomForest: PR-AUC=0.3811, F1=0.5322, loc_median=0.0
+2026-07-30 11:30:02,338 [INFO]   XGBoost: PR-AUC=0.4649, F1=0.4834, loc_median=0.0
+2026-07-30 11:30:02,338 [INFO] 
+============================================================
+2026-07-30 11:30:02,338 [INFO] REPEAT 3/10 (seed=44)
+2026-07-30 11:30:02,339 [INFO] ============================================================
+2026-07-30 11:30:02,339 [INFO]   Train+Val: 31 passes (pos=5)
+2026-07-30 11:30:02,340 [INFO]   Test: 7 passes (pos=4)
+2026-07-30 11:30:02,340 [INFO]   Test passes: ['20140411_1', '20140530_1', '20150522_1', '20151008_1', '20160105_1', '20160105_4', '20160324_5']
+2026-07-30 11:30:13,205 [INFO]   LogisticRegression: PR-AUC=0.4289, F1=0.4452, loc_median=0.0
+2026-07-30 11:30:13,674 [INFO]   SVM: PR-AUC=0.3938, F1=0.4481, loc_median=0.0
+2026-07-30 11:30:13,716 [INFO]   kNN: PR-AUC=0.4466, F1=0.4486, loc_median=45.0
+2026-07-30 11:30:14,517 [INFO]   RandomForest: PR-AUC=0.5830, F1=0.5147, loc_median=0.0
+2026-07-30 11:31:36,176 [INFO]   XGBoost: PR-AUC=0.5345, F1=0.5047, loc_median=44.0
+2026-07-30 11:31:36,176 [INFO] 
+============================================================
+2026-07-30 11:31:36,176 [INFO] REPEAT 4/10 (seed=45)
+2026-07-30 11:31:36,176 [INFO] ============================================================
+2026-07-30 11:31:36,177 [INFO]   Train+Val: 31 passes (pos=6)
+2026-07-30 11:31:36,177 [INFO]   Test: 7 passes (pos=3)
+2026-07-30 11:31:36,178 [INFO]   Test passes: ['20131121_2', '20140502_1', '20140530_1', '20150313_1', '20150730_2', '20151008_1', '20160105_3']
+2026-07-30 11:31:46,974 [INFO]   LogisticRegression: PR-AUC=0.2542, F1=0.3736, loc_median=0.0
+2026-07-30 11:31:47,223 [INFO]   SVM: PR-AUC=0.1966, F1=0.3719, loc_median=0.0
+2026-07-30 11:31:47,281 [INFO]   kNN: PR-AUC=0.2003, F1=0.3510, loc_median=0.0
+2026-07-30 11:31:48,040 [INFO]   RandomForest: PR-AUC=0.2754, F1=0.4162, loc_median=0.0
+2026-07-30 11:32:56,269 [INFO]   XGBoost: PR-AUC=0.3009, F1=0.4828, loc_median=0.0
+2026-07-30 11:32:56,269 [INFO] 
+============================================================
+2026-07-30 11:32:56,269 [INFO] REPEAT 5/10 (seed=46)
+2026-07-30 11:32:56,269 [INFO] ============================================================
+2026-07-30 11:32:56,270 [INFO]   Train+Val: 31 passes (pos=4)
+2026-07-30 11:32:56,270 [INFO]   Test: 7 passes (pos=5)
+2026-07-30 11:32:56,270 [INFO]   Test passes: ['20140502_1', '20150507_1', '20150730_1', '20151001_1', '20151008_1', '20151015_1', '20160408_2']
+2026-07-30 11:33:05,512 [INFO]   LogisticRegression: PR-AUC=0.6260, F1=0.6438, loc_median=0.0
+2026-07-30 11:33:05,687 [INFO]   SVM: PR-AUC=0.5762, F1=0.6276, loc_median=0.0
+2026-07-30 11:33:05,732 [INFO]   kNN: PR-AUC=0.5115, F1=0.6066, loc_median=0.0
+2026-07-30 11:33:06,439 [INFO]   RandomForest: PR-AUC=0.6244, F1=0.6066, loc_median=0.0
+2026-07-30 11:34:55,778 [INFO]   XGBoost: PR-AUC=0.5893, F1=0.6196, loc_median=0.0
+2026-07-30 11:34:55,778 [INFO] 
+============================================================
+2026-07-30 11:34:55,779 [INFO] REPEAT 6/10 (seed=47)
+2026-07-30 11:34:55,779 [INFO] ============================================================
+2026-07-30 11:34:55,779 [WARNING]   Split found after 2 attempts
+2026-07-30 11:34:55,779 [INFO]   Train+Val: 31 passes (pos=3)
+2026-07-30 11:34:55,779 [INFO]   Test: 7 passes (pos=6)
+2026-07-30 11:34:55,779 [INFO]   Test passes: ['20140502_1', '20140530_1', '20150507_1', '20150522_1', '20150611_1', '20150730_1', '20151001_1']
+2026-07-30 11:35:06,293 [INFO]   LogisticRegression: PR-AUC=0.4672, F1=0.5529, loc_median=21.0
+2026-07-30 11:35:06,525 [INFO]   SVM: PR-AUC=0.4586, F1=0.5565, loc_median=20.0
+2026-07-30 11:35:06,570 [INFO]   kNN: PR-AUC=0.4337, F1=0.5465, loc_median=20.0
+2026-07-30 11:35:07,311 [INFO]   RandomForest: PR-AUC=0.6249, F1=0.6010, loc_median=29.0
+2026-07-30 11:36:41,998 [INFO]   XGBoost: PR-AUC=0.5349, F1=0.5465, loc_median=20.0
+2026-07-30 11:36:41,998 [INFO] 
+============================================================
+2026-07-30 11:36:41,998 [INFO] REPEAT 7/10 (seed=48)
+2026-07-30 11:36:41,999 [INFO] ============================================================
+2026-07-30 11:36:41,999 [INFO]   Train+Val: 31 passes (pos=9)
+2026-07-30 11:36:41,999 [INFO]   Test: 7 passes (pos=0)
+2026-07-30 11:36:41,999 [INFO]   Test passes: ['20131227_2', '20140613_1', '20160105_3', '20160105_5', '20160324_5', '20160414_9', '20160505_2']
+2026-07-30 11:36:55,101 [ERROR]   LogisticRegression retrain failed: Only one class present in y_true. ROC AUC score is not defined in that case.
+2026-07-30 11:36:55,479 [ERROR]   SVM retrain failed: Only one class present in y_true. ROC AUC score is not defined in that case.
+2026-07-30 11:36:55,522 [ERROR]   kNN retrain failed: Only one class present in y_true. ROC AUC score is not defined in that case.
+2026-07-30 11:36:56,181 [ERROR]   RandomForest retrain failed: Only one class present in y_true. ROC AUC score is not defined in that case.
+2026-07-30 11:36:56,875 [ERROR]   XGBoost retrain failed: Only one class present in y_true. ROC AUC score is not defined in that case.
+2026-07-30 11:36:56,875 [INFO] 
+============================================================
+2026-07-30 11:36:56,875 [INFO] REPEAT 8/10 (seed=49)
+2026-07-30 11:36:56,875 [INFO] ============================================================
+2026-07-30 11:36:56,876 [INFO]   Train+Val: 31 passes (pos=7)
+2026-07-30 11:36:56,876 [INFO]   Test: 7 passes (pos=2)
+2026-07-30 11:36:56,877 [INFO]   Test passes: ['20140606_1', '20150507_1', '20151008_1', '20160105_1', '20160105_3', '20160408_1', '20160414_3']
+2026-07-30 11:37:09,190 [INFO]   LogisticRegression: PR-AUC=0.1845, F1=0.3707, loc_median=0.0
+2026-07-30 11:37:09,826 [INFO]   SVM: PR-AUC=0.1310, F1=0.2900, loc_median=0.0
+2026-07-30 11:37:09,856 [INFO]   kNN: PR-AUC=0.2291, F1=0.3385, loc_median=55.0
+2026-07-30 11:37:10,718 [INFO]   RandomForest: PR-AUC=0.2089, F1=0.2932, loc_median=0.0
+2026-07-30 11:39:04,968 [INFO]   XGBoost: PR-AUC=0.1215, F1=0.2796, loc_median=0.0
+2026-07-30 11:39:04,968 [INFO] 
+============================================================
+2026-07-30 11:39:04,968 [INFO] REPEAT 9/10 (seed=50)
+2026-07-30 11:39:04,968 [INFO] ============================================================
+2026-07-30 11:39:04,969 [INFO]   Train+Val: 31 passes (pos=9)
+2026-07-30 11:39:04,970 [INFO]   Test: 7 passes (pos=0)
+2026-07-30 11:39:04,970 [INFO]   Test passes: ['20151029_1', '20151029_2', '20160324_1', '20160324_5', '20160408_1', '20160505_1', '20160519_1']
+2026-07-30 11:39:29,692 [ERROR]   LogisticRegression retrain failed: Only one class present in y_true. ROC AUC score is not defined in that case.
+2026-07-30 11:39:31,157 [ERROR]   SVM retrain failed: Only one class present in y_true. ROC AUC score is not defined in that case.
+2026-07-30 11:39:31,216 [ERROR]   kNN retrain failed: Only one class present in y_true. ROC AUC score is not defined in that case.
+2026-07-30 11:39:32,558 [ERROR]   RandomForest retrain failed: Only one class present in y_true. ROC AUC score is not defined in that case.
+2026-07-30 11:39:33,843 [ERROR]   XGBoost retrain failed: Only one class present in y_true. ROC AUC score is not defined in that case.
+2026-07-30 11:39:33,843 [INFO] 
+============================================================
+2026-07-30 11:39:33,843 [INFO] REPEAT 10/10 (seed=51)
+2026-07-30 11:39:33,843 [INFO] ============================================================
+2026-07-30 11:39:33,845 [INFO]   Train+Val: 31 passes (pos=3)
+2026-07-30 11:39:33,845 [INFO]   Test: 7 passes (pos=6)
+2026-07-30 11:39:33,846 [INFO]   Test passes: ['20140530_1', '20150507_1', '20150522_1', '20151001_1', '20151008_1', '20151015_1', '20160519_1']
+2026-07-30 11:39:52,030 [INFO]   LogisticRegression: PR-AUC=0.4278, F1=0.6303, loc_median=0.0
+2026-07-30 11:39:52,576 [INFO]   SVM: PR-AUC=0.4513, F1=0.6359, loc_median=0.0
+2026-07-30 11:39:52,654 [INFO]   kNN: PR-AUC=0.4517, F1=0.6223, loc_median=0.0
+2026-07-30 11:39:54,193 [INFO]   RandomForest: PR-AUC=0.4679, F1=0.6223, loc_median=0.0
+2026-07-30 11:42:10,905 [INFO]   XGBoost: PR-AUC=0.4495, F1=0.6223, loc_median=0.0
+2026-07-30 11:42:10,905 [INFO] 
+======================================================================
+2026-07-30 11:42:10,905 [INFO] COMPLETED: 10/10 repeats successful
+2026-07-30 11:42:10,906 [INFO] Total time: 907.4s (15.1 min)
+2026-07-30 11:42:22,563 [INFO] 
+Permutation test (200 shuffles)...
+2026-07-30 11:43:03,149 [INFO]   p=0.0000, null_95th=0.1784
+2026-07-30 11:43:04,091 [INFO]   Time classifier — year=0.5406, month=0.2054
+2026-07-30 11:43:05,529 [INFO] Plots saved.
+2026-07-30 11:43:05,529 [INFO] 
+======================================================================
+2026-07-30 11:43:05,529 [INFO] DONE — 10 repeats, 907s
+2026-07-30 11:43:05,529 [INFO]   LogisticRegression: PR-AUC=0.4232 ± 0.1436 [0.1845–0.6260]
+2026-07-30 11:43:05,530 [INFO]   SVM: PR-AUC=0.3722 ± 0.1348 [0.1310–0.5762]
+2026-07-30 11:43:05,530 [INFO]   kNN: PR-AUC=0.3810 ± 0.1084 [0.2003–0.5115]
+2026-07-30 11:43:05,530 [INFO]   RandomForest: PR-AUC=0.4453 ± 0.1479 [0.2089–0.6249]
+2026-07-30 11:43:05,530 [INFO]   XGBoost: PR-AUC=0.4235 ± 0.1422 [0.1215–0.5893]
+2026-07-30 11:43:05,530 [INFO]   Permutation p=0.0
+2026-07-30 11:43:05,530 [INFO]   Time leakage: False

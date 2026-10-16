@@ -1,0 +1,17 @@
+2026-07-30 10:03:43,958 [INFO] ============================================================
+2026-07-30 10:03:43,959 [INFO] FEATURE EXTRACTION 40-PASS START ¡ª 2026-07-30T10:03:43.959096
+2026-07-30 10:03:43,959 [INFO] ============================================================
+2026-07-30 10:03:45,680 [ERROR] FAILED 20131227_1: ValueError: GPS too far from track: 0 pts
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\feature_extraction_40.py", line 267, in <module>
+    if good.sum() < 10: raise ValueError(f"GPS too far from track: {good.sum()} pts")
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: GPS too far from track: 0 pts
+
+2026-07-30 10:05:15,000 [ERROR] FAILED 20160519_2: ValueError: Too few GPS points: 2
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region2\src\feature_extraction_40.py", line 251, in <module>
+    raise ValueError(f"Too few GPS points: {len(lat)}")
+ValueError: Too few GPS points: 2
+
+2026-07-30 10:05:16,867 [INFO] COMPLETE: 38 processed, 2 failed, 4589 windows, 90.6s

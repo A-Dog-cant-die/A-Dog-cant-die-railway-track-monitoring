@@ -1,0 +1,114 @@
+{
+  "status": "completed",
+  "started_utc": "2026-09-11T16:15:56.045217+00:00",
+  "protocol": "Region 5 fixed 25-fold LOPO, full negatives, Raw vs fold-isolated normalization",
+  "target_fold_count": 25,
+  "single_fold_manifest": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_single_fold\\run_20260911_185232\\run_manifest.json",
+  "single_fold_manifest_sha256": "fa3e5860f0f2f0f077bf677c90761652f0bfbdb85596e95e73c68a94fcd68852",
+  "fixed_candidate_passes": [
+    "20140418_3_1_2",
+    "20140418_9_1_2",
+    "20140425_0_1_2",
+    "20140516_0_1_2",
+    "20140516_4_1_1",
+    "20140516_4_2_1",
+    "20140516_7_1_1",
+    "20140516_7_1_2",
+    "20140516_7_2_1",
+    "20140516_7_2_2",
+    "20140523_2_1_1",
+    "20140523_2_2_1",
+    "20140606_6_1_1",
+    "20140620_4_1_2",
+    "20140711_4_1_2",
+    "20140711_4_2_2",
+    "20140711_4_3_2",
+    "20140711_4_4_2",
+    "20140418_2_1_1",
+    "20140418_2_1_2",
+    "20140418_3_1_1",
+    "20140418_9_1_1",
+    "20140418_9_2_1",
+    "20140502_2_1_1",
+    "20140502_2_1_2"
+  ],
+  "input_files": {
+    "features": "D:\\RAILWAY\\workspace\\region5\\data_processed\\features_region5_cochlear_v3.parquet",
+    "labels": "D:\\RAILWAY\\workspace\\region5\\data_processed\\labels_strict60_region5.csv"
+  },
+  "input_sha256": {
+    "features_region5_cochlear_v3.parquet": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels_strict60_region5.csv": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631"
+  },
+  "code_sha256": {
+    "eval_noise_region5_lopo.py": "5982b8a52b3d9c52918cd86ca05e56db647b66770b9922e39b1a11c52905a0eb",
+    "eval_noise_single_fold.py": "1f2a83e976d98f1099dac5331e04e73a75d365cdbf6bfb13d866bb92b6f6cbe0",
+    "eval_noise_module.py": "1cf598cddc0b396190602ea67d4a9bfa1018932659c0203643c143da82f137a1",
+    "noise_module.py": "21cf4fe83abf39fa552e26756977db83550fb7307dd31c0c18a3605cdd5819db"
+  },
+  "software_versions": {
+    "python": "3.9.21",
+    "numpy": "1.26.0",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "xgboost": "2.0.3"
+  },
+  "git": {
+    "head": "fd918427d0998242f6e69cccfac4c6d025ed8f07",
+    "status_short": "M region5/src/noise_module.py\n?? region5/src/eval_noise_region5_lopo.py\n?? region5/src/eval_noise_single_fold.py\n?? region5/src/test_noise_normalizer_isolation.py"
+  },
+  "output_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_lopo\\run_20260912_",
+  "log_file": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_lopo\\run_20260912_\\run.log",
+  "data": {
+    "feature_shape": [
+      112888,
+      904
+    ],
+    "feature_count": 846,
+    "label_stats": {
+      "positive_windows": 30449,
+      "negative_windows": 82439,
+      "full_negative_windows": 82439,
+      "negative_sampling_triggered": false,
+      "tamping_label_keys_in_features": 30449
+    },
+    "candidate_count": 25,
+    "candidate_passes": [
+      "20140418_3_1_2",
+      "20140418_9_1_2",
+      "20140425_0_1_2",
+      "20140516_0_1_2",
+      "20140516_4_1_1",
+      "20140516_4_2_1",
+      "20140516_7_1_1",
+      "20140516_7_1_2",
+      "20140516_7_2_1",
+      "20140516_7_2_2",
+      "20140523_2_1_1",
+      "20140523_2_2_1",
+      "20140606_6_1_1",
+      "20140620_4_1_2",
+      "20140711_4_1_2",
+      "20140711_4_2_2",
+      "20140711_4_3_2",
+      "20140711_4_4_2",
+      "20140418_2_1_1",
+      "20140418_2_1_2",
+      "20140418_3_1_1",
+      "20140418_9_1_1",
+      "20140418_9_2_1",
+      "20140502_2_1_1",
+      "20140502_2_1_2"
+    ]
+  },
+  "completed_fold_count": 25,
+  "last_completed_fold": 25,
+  "finished_utc": "2026-09-11T17:18:20.534607+00:00",
+  "elapsed_seconds": 3567.194990634918,
+  "outputs": {
+    "per_fold_metrics": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_lopo\\run_20260912_\\per_fold_metrics.csv",
+    "summary": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_lopo\\run_20260912_\\summary.json",
+    "fold_metrics_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_lopo\\run_20260912_\\fold_metrics",
+    "predictions_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_lopo\\run_20260912_\\predictions"
+  }
+}

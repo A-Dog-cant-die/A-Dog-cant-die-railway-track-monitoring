@@ -1,0 +1,184 @@
+{
+  "total_passes_selected": 20,
+  "positive_passes": 9,
+  "negative_passes": 11,
+  "per_year": {
+    "2014": {
+      "total": 6,
+      "positive": 3,
+      "negative": 3
+    },
+    "2015": {
+      "total": 12,
+      "positive": 6,
+      "negative": 6
+    },
+    "2016": {
+      "total": 2,
+      "positive": 0,
+      "negative": 2
+    }
+  },
+  "per_month": {
+    "2014-02": {
+      "total": 1,
+      "positive": 0,
+      "negative": 1
+    },
+    "2014-04": {
+      "total": 1,
+      "positive": 1,
+      "negative": 0
+    },
+    "2014-05": {
+      "total": 2,
+      "positive": 2,
+      "negative": 0
+    },
+    "2014-06": {
+      "total": 2,
+      "positive": 0,
+      "negative": 2
+    },
+    "2015-04": {
+      "total": 2,
+      "positive": 0,
+      "negative": 2
+    },
+    "2015-05": {
+      "total": 2,
+      "positive": 2,
+      "negative": 0
+    },
+    "2015-06": {
+      "total": 1,
+      "positive": 1,
+      "negative": 0
+    },
+    "2015-07": {
+      "total": 1,
+      "positive": 0,
+      "negative": 1
+    },
+    "2015-10": {
+      "total": 5,
+      "positive": 3,
+      "negative": 2
+    },
+    "2015-12": {
+      "total": 1,
+      "positive": 0,
+      "negative": 1
+    },
+    "2016-01": {
+      "total": 2,
+      "positive": 0,
+      "negative": 2
+    }
+  },
+  "event_coverage": {
+    "E001": {
+      "total_positive_passes_available": 6,
+      "selected_positive_passes": 1,
+      "covered": true
+    },
+    "E013": {
+      "total_positive_passes_available": 13,
+      "selected_positive_passes": 1,
+      "covered": true
+    },
+    "E024": {
+      "total_positive_passes_available": 15,
+      "selected_positive_passes": 1,
+      "covered": true
+    },
+    "E101": {
+      "total_positive_passes_available": 12,
+      "selected_positive_passes": 1,
+      "covered": true
+    },
+    "E103": {
+      "total_positive_passes_available": 6,
+      "selected_positive_passes": 1,
+      "covered": true
+    },
+    "E107": {
+      "total_positive_passes_available": 5,
+      "selected_positive_passes": 1,
+      "covered": true
+    },
+    "E151": {
+      "total_positive_passes_available": 5,
+      "selected_positive_passes": 1,
+      "covered": true
+    },
+    "E154": {
+      "total_positive_passes_available": 2,
+      "selected_positive_passes": 1,
+      "covered": true
+    },
+    "E158": {
+      "total_positive_passes_available": 5,
+      "selected_positive_passes": 1,
+      "covered": true
+    }
+  },
+  "unmatched_positives": [],
+  "suggested_split": {
+    "train": {
+      "n": 13,
+      "positive": 6,
+      "negative": 7,
+      "years": {
+        "2014": 4,
+        "2015": 8,
+        "2016": 1
+      }
+    },
+    "val": {
+      "n": 6,
+      "positive": 2,
+      "negative": 4,
+      "years": {
+        "2014": 2,
+        "2015": 3,
+        "2016": 1
+      }
+    },
+    "test": {
+      "n": 1,
+      "positive": 1,
+      "negative": 0,
+      "years": {
+        "2015": 1
+      }
+    },
+    "train_pass_ids": [
+      "20140221_1",
+      "20140411_1",
+      "20140530_1",
+      "20140613_1",
+      "20150409_1",
+      "20150522_1",
+      "20150611_1",
+      "20150730_1",
+      "20151029_1",
+      "20151001_1",
+      "20151015_1",
+      "20151203_1",
+      "20160105_2"
+    ],
+    "val_pass_ids": [
+      "20140502_1",
+      "20140606_1",
+      "20150409_2",
+      "20150507_1",
+      "20151029_2",
+      "20160105_1"
+    ],
+    "test_pass_ids": [
+      "20151008_1"
+    ]
+  },
+  "year_balance_check": "PASS"
+}

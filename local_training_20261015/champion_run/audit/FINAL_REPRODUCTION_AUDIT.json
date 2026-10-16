@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "utc": "2026-10-15T06:15:24.784834+00:00",
+  "plan_sha256": "af6cdee59875ea495bc6d5c677463c0d4f59e1025826ff953edbe82bf9b9a500",
+  "new_representative_reproductions": [
+    {
+      "trial_id": "REPRO_A_P05_PARALLEL_b100_r1",
+      "comparison_trial": "A_P05_PARALLEL_b100_r1",
+      "prediction_sha256": "265c2f54700bd279ab2e3867f5aede959ed9a5122f68f1d7fd360b6ebb12bf05",
+      "source_prediction_sha256": "7e3bf38e8fdc687a8b9afd835ba676c49900c88baa96fa8521056c89bd6d0bf1",
+      "record_keys_and_labels_equal": true,
+      "bitwise_score_equal": true,
+      "max_score_difference": 0.0,
+      "fit_calls": 2,
+      "metrics": {
+        "pooled_AP": 0.9540723468338819,
+        "ROC_AUC": 0.9157967032967034,
+        "date_equal_weight_AP": 0.9550130514668613,
+        "date_decision_AP": 0.9644792250407735,
+        "top26_negative_weight": 0.0,
+        "n": 251,
+        "positive": 160,
+        "dates": 56,
+        "positive_dates": 36,
+        "prevalence": 0.6374501992031872
+      }
+    },
+    {
+      "trial_id": "REPRO_A_P07_PARALLEL_b100_r1",
+      "comparison_trial": "A_P07_PARALLEL_b100_r1",
+      "prediction_sha256": "68e30fa3463ca45ab8a3d25e67140f70797aca96b4e1a95d739fbce7bd85a492",
+      "source_prediction_sha256": "c6ecb24b4f38d5abc71a7e2e837ab646183537195c8bcaab04cc4dd9d439819b",
+      "record_keys_and_labels_equal": true,
+      "bitwise_score_equal": true,
+      "max_score_difference": 0.0,
+      "fit_calls": 2,
+      "metrics": {
+        "pooled_AP": 0.8855278806904425,
+        "ROC_AUC": 0.803434065934066,
+        "date_equal_weight_AP": 0.8918844766120552,
+        "date_decision_AP": 0.8917396802258941,
+        "top26_negative_weight": 0.0,
+        "n": 251,
+        "positive": 160,
+        "dates": 56,
+        "positive_dates": 36,
+        "prevalence": 0.6374501992031872
+      }
+    }
+  ],
+  "fresh_v11_pilot_bitwise_equal": true,
+  "pilot_metrics": {
+    "pooled_AP": 0.9588539637327398,
+    "ROC_AUC": 0.9211538461538462,
+    "date_equal_weight_AP": 0.9588426747959293,
+    "date_decision_AP": 0.9734780620851178,
+    "top26_negative_weight": 0.0,
+    "n": 251,
+    "positive": 160,
+    "dates": 56,
+    "positive_dates": 36,
+    "prevalence": 0.6374501992031872
+  },
+  "scope_fit_calls": 4,
+  "cohort_unchanged": [
+    251,
+    160,
+    56,
+    36
+  ],
+  "kkt_audit": "FINAL_REPRODUCTION_TRIALS_INDEPENDENT_AUDIT.json",
+  "no_independent_confirmation_claim": true,
+  "script_sha256": "c49662f3accd3e0545dc00f3f6088f48a22a8df65c4872fd71f2a6ce9c671df9"
+}

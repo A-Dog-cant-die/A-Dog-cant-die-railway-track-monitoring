@@ -1,0 +1,48 @@
+{
+  "status": "completed",
+  "run_id": "run_20260912_114337",
+  "started_utc": "2026-09-12T03:43:37.146440+00:00",
+  "protocol": "Region 5 2014->2015 pass-only ablation; full negatives; 846 features; seed 42; Raw and full-normalized predictions reused from verified source run",
+  "source_run_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_cross_year\\run_20260912_110320",
+  "output_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_pass_only\\run_20260912_114337",
+  "software_versions": {
+    "python": "3.9.21",
+    "numpy": "1.26.0",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "xgboost": "2.0.3"
+  },
+  "git": {
+    "head": "fd918427d0998242f6e69cccfac4c6d025ed8f07",
+    "status_short": "M region5/src/noise_module.py\n?? region5/src/audit_cross_year_ap_aggregation.py\n?? region5/src/eval_noise_region5_cross_year.py\n?? region5/src/eval_noise_region5_lopo.py\n?? region5/src/eval_noise_region5_pass_only.py\n?? region5/src/eval_noise_single_fold.py\n?? region5/src/test_noise_normalizer_isolation.py"
+  },
+  "input_sha256_before": {
+    "source_predictions": "56b1f21d7ec2a0bc0222e1f233e54024ad3ddc7aa9a1b9a2dc24fb1dada072e5",
+    "source_summary": "bee8c129e011e9bb8d758e8371e90d6cfcae5bc43d81672795a0083f6948a591",
+    "source_manifest": "71949d83abe5f99346043a7e9e6210ef64b107fb0bcf43d04404d37a2fe5efdb",
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631"
+  },
+  "code_sha256": {
+    "eval_noise_region5_pass_only.py": "3195d26cf97caa6d4ae1d59aadaf52507daccf7b1704e20446d1028a364a661e",
+    "eval_noise_single_fold.py": "1f2a83e976d98f1099dac5331e04e73a75d365cdbf6bfb13d866bb92b6f6cbe0",
+    "eval_noise_module.py": "1cf598cddc0b396190602ea67d4a9bfa1018932659c0203643c143da82f137a1",
+    "noise_module.py": "21cf4fe83abf39fa552e26756977db83550fb7307dd31c0c18a3605cdd5819db"
+  },
+  "finished_utc": "2026-09-12T03:44:31.570666+00:00",
+  "elapsed_seconds": 54.42774510383606,
+  "input_sha256_after": {
+    "source_predictions": "56b1f21d7ec2a0bc0222e1f233e54024ad3ddc7aa9a1b9a2dc24fb1dada072e5",
+    "source_summary": "bee8c129e011e9bb8d758e8371e90d6cfcae5bc43d81672795a0083f6948a591",
+    "source_manifest": "71949d83abe5f99346043a7e9e6210ef64b107fb0bcf43d04404d37a2fe5efdb",
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631"
+  },
+  "outputs": {
+    "prediction_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_pass_only\\run_20260912_114337\\test_window_predictions_pass_only.csv",
+    "summary_json": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_pass_only\\run_20260912_114337\\summary.json",
+    "ranking_diagnostics_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_pass_only\\run_20260912_114337\\ranking_diagnostics.csv",
+    "report_markdown": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_pass_only\\run_20260912_114337\\PASS_ONLY_REPORT_CN.md",
+    "run_log": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_pass_only\\run_20260912_114337\\run.log"
+  }
+}

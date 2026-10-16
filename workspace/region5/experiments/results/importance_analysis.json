@@ -1,0 +1,567 @@
+{
+  "experiment": "channel_importance_shap_permutation",
+  "status": "complete",
+  "n_samples": 112888,
+  "n_features_total": 846,
+  "n_groups": 54,
+  "permutation_results": {
+    "('coch_low', 'band_energy', 'x')": {
+      "config": "coch_low",
+      "extractor": "band_energy",
+      "axis": "x",
+      "n_features": 12,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.80521,
+      "delta_pr": 0.010607
+    },
+    "('coch_low', 'band_energy', 'y')": {
+      "config": "coch_low",
+      "extractor": "band_energy",
+      "axis": "y",
+      "n_features": 12,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81272,
+      "delta_pr": 0.003096
+    },
+    "('coch_low', 'band_energy', 'z')": {
+      "config": "coch_low",
+      "extractor": "band_energy",
+      "axis": "z",
+      "n_features": 12,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.7617,
+      "delta_pr": 0.05412
+    },
+    "('coch_low', 'ch_energy', 'x')": {
+      "config": "coch_low",
+      "extractor": "ch_energy",
+      "axis": "x",
+      "n_features": 8,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81534,
+      "delta_pr": 0.000471
+    },
+    "('coch_low', 'ch_energy', 'y')": {
+      "config": "coch_low",
+      "extractor": "ch_energy",
+      "axis": "y",
+      "n_features": 8,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81573,
+      "delta_pr": 8.3e-05
+    },
+    "('coch_low', 'ch_energy', 'z')": {
+      "config": "coch_low",
+      "extractor": "ch_energy",
+      "axis": "z",
+      "n_features": 8,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.8154,
+      "delta_pr": 0.000413
+    },
+    "('coch_low', 'ch_envelope', 'x')": {
+      "config": "coch_low",
+      "extractor": "ch_envelope",
+      "axis": "x",
+      "n_features": 24,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.80421,
+      "delta_pr": 0.01161
+    },
+    "('coch_low', 'ch_envelope', 'y')": {
+      "config": "coch_low",
+      "extractor": "ch_envelope",
+      "axis": "y",
+      "n_features": 24,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.80978,
+      "delta_pr": 0.006039
+    },
+    "('coch_low', 'ch_envelope', 'z')": {
+      "config": "coch_low",
+      "extractor": "ch_envelope",
+      "axis": "z",
+      "n_features": 24,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81047,
+      "delta_pr": 0.005345
+    },
+    "('coch_low', 'inter_ch_corr', 'x')": {
+      "config": "coch_low",
+      "extractor": "inter_ch_corr",
+      "axis": "x",
+      "n_features": 4,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81351,
+      "delta_pr": 0.002309
+    },
+    "('coch_low', 'inter_ch_corr', 'y')": {
+      "config": "coch_low",
+      "extractor": "inter_ch_corr",
+      "axis": "y",
+      "n_features": 4,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81521,
+      "delta_pr": 0.00061
+    },
+    "('coch_low', 'inter_ch_corr', 'z')": {
+      "config": "coch_low",
+      "extractor": "inter_ch_corr",
+      "axis": "z",
+      "n_features": 4,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81123,
+      "delta_pr": 0.004583
+    },
+    "('coch_low', 'modulation', 'x')": {
+      "config": "coch_low",
+      "extractor": "modulation",
+      "axis": "x",
+      "n_features": 3,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81316,
+      "delta_pr": 0.002654
+    },
+    "('coch_low', 'modulation', 'y')": {
+      "config": "coch_low",
+      "extractor": "modulation",
+      "axis": "y",
+      "n_features": 3,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81528,
+      "delta_pr": 0.000539
+    },
+    "('coch_low', 'modulation', 'z')": {
+      "config": "coch_low",
+      "extractor": "modulation",
+      "axis": "z",
+      "n_features": 3,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81518,
+      "delta_pr": 0.000635
+    },
+    "('coch_low', 'spectral_shape', 'x')": {
+      "config": "coch_low",
+      "extractor": "spectral_shape",
+      "axis": "x",
+      "n_features": 7,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.8111,
+      "delta_pr": 0.004715
+    },
+    "('coch_low', 'spectral_shape', 'y')": {
+      "config": "coch_low",
+      "extractor": "spectral_shape",
+      "axis": "y",
+      "n_features": 7,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81419,
+      "delta_pr": 0.001629
+    },
+    "('coch_low', 'spectral_shape', 'z')": {
+      "config": "coch_low",
+      "extractor": "spectral_shape",
+      "axis": "z",
+      "n_features": 7,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81205,
+      "delta_pr": 0.003768
+    },
+    "('coch_mid', 'band_energy', 'x')": {
+      "config": "coch_mid",
+      "extractor": "band_energy",
+      "axis": "x",
+      "n_features": 12,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.80364,
+      "delta_pr": 0.012176
+    },
+    "('coch_mid', 'band_energy', 'y')": {
+      "config": "coch_mid",
+      "extractor": "band_energy",
+      "axis": "y",
+      "n_features": 12,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81476,
+      "delta_pr": 0.001057
+    },
+    "('coch_mid', 'band_energy', 'z')": {
+      "config": "coch_mid",
+      "extractor": "band_energy",
+      "axis": "z",
+      "n_features": 12,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.79725,
+      "delta_pr": 0.018569
+    },
+    "('coch_mid', 'ch_energy', 'x')": {
+      "config": "coch_mid",
+      "extractor": "ch_energy",
+      "axis": "x",
+      "n_features": 16,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81542,
+      "delta_pr": 0.000399
+    },
+    "('coch_mid', 'ch_energy', 'y')": {
+      "config": "coch_mid",
+      "extractor": "ch_energy",
+      "axis": "y",
+      "n_features": 16,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.8153,
+      "delta_pr": 0.000514
+    },
+    "('coch_mid', 'ch_energy', 'z')": {
+      "config": "coch_mid",
+      "extractor": "ch_energy",
+      "axis": "z",
+      "n_features": 16,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.81367,
+      "delta_pr": 0.002148
+    },
+    "('coch_mid', 'ch_envelope', 'x')": {
+      "config": "coch_mid",
+      "extractor": "ch_envelope",
+      "axis": "x",
+      "n_features": 48,
+      "baseline_pr": 0.81582,
+      "permuted_pr": 0.80493,
+      "delta_pr": 0.010888
+    },
+    "('coch_mid', 'ch_envelope', 'y')": {
+      "config": "coch_mid",
+      "extractor": "ch_envelope",
+      "axis": "y",
+      "n_features": 48,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81113,
+      "delta_pr": 0.004425
+    },
+    "('coch_mid', 'ch_envelope', 'z')": {
+      "config": "coch_mid",
+      "extractor": "ch_envelope",
+      "axis": "z",
+      "n_features": 48,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.80456,
+      "delta_pr": 0.010995
+    },
+    "('coch_mid', 'inter_ch_corr', 'x')": {
+      "config": "coch_mid",
+      "extractor": "inter_ch_corr",
+      "axis": "x",
+      "n_features": 8,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.8048,
+      "delta_pr": 0.010758
+    },
+    "('coch_mid', 'inter_ch_corr', 'y')": {
+      "config": "coch_mid",
+      "extractor": "inter_ch_corr",
+      "axis": "y",
+      "n_features": 8,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81456,
+      "delta_pr": 0.000996
+    },
+    "('coch_mid', 'inter_ch_corr', 'z')": {
+      "config": "coch_mid",
+      "extractor": "inter_ch_corr",
+      "axis": "z",
+      "n_features": 8,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.80952,
+      "delta_pr": 0.00604
+    },
+    "('coch_mid', 'modulation', 'x')": {
+      "config": "coch_mid",
+      "extractor": "modulation",
+      "axis": "x",
+      "n_features": 3,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81531,
+      "delta_pr": 0.000245
+    },
+    "('coch_mid', 'modulation', 'y')": {
+      "config": "coch_mid",
+      "extractor": "modulation",
+      "axis": "y",
+      "n_features": 3,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81543,
+      "delta_pr": 0.000129
+    },
+    "('coch_mid', 'modulation', 'z')": {
+      "config": "coch_mid",
+      "extractor": "modulation",
+      "axis": "z",
+      "n_features": 3,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81478,
+      "delta_pr": 0.000774
+    },
+    "('coch_mid', 'spectral_shape', 'x')": {
+      "config": "coch_mid",
+      "extractor": "spectral_shape",
+      "axis": "x",
+      "n_features": 7,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.80055,
+      "delta_pr": 0.015003
+    },
+    "('coch_mid', 'spectral_shape', 'y')": {
+      "config": "coch_mid",
+      "extractor": "spectral_shape",
+      "axis": "y",
+      "n_features": 7,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.8153,
+      "delta_pr": 0.000256
+    },
+    "('coch_mid', 'spectral_shape', 'z')": {
+      "config": "coch_mid",
+      "extractor": "spectral_shape",
+      "axis": "z",
+      "n_features": 7,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81061,
+      "delta_pr": 0.00495
+    },
+    "('coch_wide', 'band_energy', 'x')": {
+      "config": "coch_wide",
+      "extractor": "band_energy",
+      "axis": "x",
+      "n_features": 12,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.80513,
+      "delta_pr": 0.010431
+    },
+    "('coch_wide', 'band_energy', 'y')": {
+      "config": "coch_wide",
+      "extractor": "band_energy",
+      "axis": "y",
+      "n_features": 12,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.78718,
+      "delta_pr": 0.02838
+    },
+    "('coch_wide', 'band_energy', 'z')": {
+      "config": "coch_wide",
+      "extractor": "band_energy",
+      "axis": "z",
+      "n_features": 12,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.78347,
+      "delta_pr": 0.032084
+    },
+    "('coch_wide', 'ch_energy', 'x')": {
+      "config": "coch_wide",
+      "extractor": "ch_energy",
+      "axis": "x",
+      "n_features": 24,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81434,
+      "delta_pr": 0.001217
+    },
+    "('coch_wide', 'ch_energy', 'y')": {
+      "config": "coch_wide",
+      "extractor": "ch_energy",
+      "axis": "y",
+      "n_features": 24,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81383,
+      "delta_pr": 0.001725
+    },
+    "('coch_wide', 'ch_energy', 'z')": {
+      "config": "coch_wide",
+      "extractor": "ch_energy",
+      "axis": "z",
+      "n_features": 24,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81276,
+      "delta_pr": 0.002799
+    },
+    "('coch_wide', 'ch_envelope', 'x')": {
+      "config": "coch_wide",
+      "extractor": "ch_envelope",
+      "axis": "x",
+      "n_features": 72,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.78421,
+      "delta_pr": 0.03135
+    },
+    "('coch_wide', 'ch_envelope', 'y')": {
+      "config": "coch_wide",
+      "extractor": "ch_envelope",
+      "axis": "y",
+      "n_features": 72,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.7824,
+      "delta_pr": 0.03316
+    },
+    "('coch_wide', 'ch_envelope', 'z')": {
+      "config": "coch_wide",
+      "extractor": "ch_envelope",
+      "axis": "z",
+      "n_features": 72,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.78954,
+      "delta_pr": 0.02602
+    },
+    "('coch_wide', 'inter_ch_corr', 'x')": {
+      "config": "coch_wide",
+      "extractor": "inter_ch_corr",
+      "axis": "x",
+      "n_features": 12,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.79977,
+      "delta_pr": 0.015791
+    },
+    "('coch_wide', 'inter_ch_corr', 'y')": {
+      "config": "coch_wide",
+      "extractor": "inter_ch_corr",
+      "axis": "y",
+      "n_features": 12,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81396,
+      "delta_pr": 0.001598
+    },
+    "('coch_wide', 'inter_ch_corr', 'z')": {
+      "config": "coch_wide",
+      "extractor": "inter_ch_corr",
+      "axis": "z",
+      "n_features": 12,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.80924,
+      "delta_pr": 0.006319
+    },
+    "('coch_wide', 'modulation', 'x')": {
+      "config": "coch_wide",
+      "extractor": "modulation",
+      "axis": "x",
+      "n_features": 3,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81231,
+      "delta_pr": 0.00325
+    },
+    "('coch_wide', 'modulation', 'y')": {
+      "config": "coch_wide",
+      "extractor": "modulation",
+      "axis": "y",
+      "n_features": 3,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81519,
+      "delta_pr": 0.000365
+    },
+    "('coch_wide', 'modulation', 'z')": {
+      "config": "coch_wide",
+      "extractor": "modulation",
+      "axis": "z",
+      "n_features": 3,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81393,
+      "delta_pr": 0.001624
+    },
+    "('coch_wide', 'spectral_shape', 'x')": {
+      "config": "coch_wide",
+      "extractor": "spectral_shape",
+      "axis": "x",
+      "n_features": 7,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.81335,
+      "delta_pr": 0.002203
+    },
+    "('coch_wide', 'spectral_shape', 'y')": {
+      "config": "coch_wide",
+      "extractor": "spectral_shape",
+      "axis": "y",
+      "n_features": 7,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.80328,
+      "delta_pr": 0.012279
+    },
+    "('coch_wide', 'spectral_shape', 'z')": {
+      "config": "coch_wide",
+      "extractor": "spectral_shape",
+      "axis": "z",
+      "n_features": 7,
+      "baseline_pr": 0.81556,
+      "permuted_pr": 0.79364,
+      "delta_pr": 0.021918
+    }
+  },
+  "extractor_importance": {
+    "ch_energy": {
+      "n_features": 144,
+      "shap_mean": 0.001465,
+      "shap_total": 0.210962,
+      "perm_max_delta": 0.002799,
+      "perm_mean_delta": 0.001085
+    },
+    "ch_envelope": {
+      "n_features": 432,
+      "shap_mean": 0.005127,
+      "shap_total": 2.214881,
+      "perm_max_delta": 0.03316,
+      "perm_mean_delta": 0.015537
+    },
+    "spectral_shape": {
+      "n_features": 63,
+      "shap_mean": 0.012299,
+      "shap_total": 0.774866,
+      "perm_max_delta": 0.021918,
+      "perm_mean_delta": 0.007413
+    },
+    "band_energy": {
+      "n_features": 108,
+      "shap_mean": 0.015637,
+      "shap_total": 1.688813,
+      "perm_max_delta": 0.05412,
+      "perm_mean_delta": 0.018947
+    },
+    "modulation": {
+      "n_features": 27,
+      "shap_mean": 0.005911,
+      "shap_total": 0.159597,
+      "perm_max_delta": 0.00325,
+      "perm_mean_delta": 0.001135
+    },
+    "inter_ch_corr": {
+      "n_features": 72,
+      "shap_mean": 0.010432,
+      "shap_total": 0.751106,
+      "perm_max_delta": 0.015791,
+      "perm_mean_delta": 0.005445
+    }
+  },
+  "config_importance": {
+    "coch_low": {
+      "n_features": 174,
+      "shap_total": 1.460343
+    },
+    "coch_mid": {
+      "n_features": 282,
+      "shap_total": 1.522461
+    },
+    "coch_wide": {
+      "n_features": 390,
+      "shap_total": 2.817421
+    }
+  },
+  "axis_importance": {
+    "x": {
+      "n_features": 282,
+      "shap_total": 2.116247
+    },
+    "y": {
+      "n_features": 282,
+      "shap_total": 1.20436
+    },
+    "z": {
+      "n_features": 282,
+      "shap_total": 2.479618
+    }
+  }
+}

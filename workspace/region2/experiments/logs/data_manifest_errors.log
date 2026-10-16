@@ -1,0 +1,25 @@
+# data_manifest_errors.log — issues found during manifest generation
+
+## Small GPS files (<500 bytes): 22
+  10456_20140911_5_3_2_1gps.mat: 315 bytes, 25 samples, 5 GPS pts
+  11696_20141001_0_3_2_2gps.mat: 363 bytes, 35 samples, 7 GPS pts
+  12041_20141016_5_3_2_2gps.mat: 276 bytes, 15 samples, 3 GPS pts
+  13841_20141218_5_2_2_1gps.mat: 311 bytes, 25 samples, 5 GPS pts
+  14926_20150122_1_2_2_2gps.mat: 369 bytes, 35 samples, 7 GPS pts
+  16716_20150430_1_2_2_2gps.mat: 469 bytes, 55 samples, 11 GPS pts
+  16951_20150430_3_5_2_2gps.mat: 247 bytes, 10 samples, 2 GPS pts
+  16986_20150430_3_6_2_2gps.mat: 247 bytes, 10 samples, 2 GPS pts
+  17291_20150430_5_4_2_1gps.mat: 450 bytes, 50 samples, 10 GPS pts
+  17356_20150430_5_6_2_2gps.mat: 312 bytes, 25 samples, 5 GPS pts
+  17721_20150430_1_1_2_1gps.mat: 250 bytes, 10 samples, 2 GPS pts
+  17726_20150430_1_1_2_2gps.mat: 350 bytes, 30 samples, 6 GPS pts
+  19696_20150611_2_1_2_2gps.mat: 259 bytes, 15 samples, 3 GPS pts
+  2116_20140314_6_1_2_1gps.mat: 357 bytes, 35 samples, 7 GPS pts
+  25516_20160105_8_2_2_2gps.mat: 266 bytes, 15 samples, 3 GPS pts
+  26141_20160105_3_2_2_1gps.mat: 439 bytes, 55 samples, 11 GPS pts
+  26146_20160105_3_2_2_2gps.mat: 270 bytes, 15 samples, 3 GPS pts
+  29941_20160519_1_2_2_1gps.mat: 243 bytes, 10 samples, 2 GPS pts
+  321_20131227_6_1_2_1gps.mat: 268 bytes, 15 samples, 3 GPS pts
+  4736_20140425_2_3_2_2gps.mat: 306 bytes, 20 samples, 4 GPS pts
+  8776_20140620_3_2_2_1gps.mat: 297 bytes, 20 samples, 4 GPS pts
+  9291_20140711_6_2_2_1gps.mat: 297 bytes, 20 samples, 4 GPS pts

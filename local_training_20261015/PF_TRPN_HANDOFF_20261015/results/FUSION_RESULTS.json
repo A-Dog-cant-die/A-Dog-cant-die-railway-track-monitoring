@@ -1,0 +1,104 @@
+{
+  "protocol": {
+    "records": 363,
+    "training_records": 112,
+    "evaluation_records": 251,
+    "base_dimensions": 271,
+    "added_dimensions": 51,
+    "input": "v11 PARALLEL + GPS-aligned raw/robust TF SIA token"
+  },
+  "results": [
+    {
+      "variant": "v11_parallel_reference",
+      "dimensions": 271,
+      "pooled_AP": 0.9588539637327398,
+      "mAP_record_single_positive": 0.9588539637327398,
+      "date_equal_weight_AP": 0.9588426747959293,
+      "ROC_AUC": 0.9211538461538462,
+      "precision_at_26": 1.0,
+      "recall_at_26": 0.1625,
+      "F1_at_26": 0.27956989247311825,
+      "top26_negative_weight": 0.0,
+      "active_coefficients": 96
+    },
+    {
+      "variant": "rawTF_fusion_mean",
+      "dimensions": 322,
+      "pooled_AP": 0.9597079381243783,
+      "mAP_record_single_positive": 0.9597079381243783,
+      "date_equal_weight_AP": 0.9593705417781283,
+      "ROC_AUC": 0.9234203296703296,
+      "precision_at_26": 1.0,
+      "recall_at_26": 0.1625,
+      "F1_at_26": 0.27956989247311825,
+      "top26_negative_weight": 0.0,
+      "active_coefficients": 106
+    },
+    {
+      "variant": "rawTF_fusion_SIA_top1",
+      "dimensions": 322,
+      "pooled_AP": 0.9577767484447852,
+      "mAP_record_single_positive": 0.9577767484447852,
+      "date_equal_weight_AP": 0.9568216931407557,
+      "ROC_AUC": 0.9228708791208792,
+      "precision_at_26": 1.0,
+      "recall_at_26": 0.1625,
+      "F1_at_26": 0.27956989247311825,
+      "top26_negative_weight": 0.0,
+      "active_coefficients": 106
+    },
+    {
+      "variant": "robustTF_fusion_mean",
+      "dimensions": 322,
+      "pooled_AP": 0.9596261531236617,
+      "mAP_record_single_positive": 0.9596261531236617,
+      "date_equal_weight_AP": 0.9604151806846948,
+      "ROC_AUC": 0.923076923076923,
+      "precision_at_26": 1.0,
+      "recall_at_26": 0.1625,
+      "F1_at_26": 0.27956989247311825,
+      "top26_negative_weight": 0.0,
+      "active_coefficients": 106
+    },
+    {
+      "variant": "robustTF_fusion_SIA_top1",
+      "dimensions": 322,
+      "pooled_AP": 0.9013806490668235,
+      "mAP_record_single_positive": 0.9013806490668235,
+      "date_equal_weight_AP": 0.9137743982358987,
+      "ROC_AUC": 0.8326236263736264,
+      "precision_at_26": 1.0,
+      "recall_at_26": 0.1625,
+      "F1_at_26": 0.27956989247311825,
+      "top26_negative_weight": 0.0,
+      "active_coefficients": 111
+    },
+    {
+      "variant": "raw_plus_robust_TF_fusion_mean",
+      "dimensions": 373,
+      "pooled_AP": 0.9599615633983636,
+      "mAP_record_single_positive": 0.9599615633983636,
+      "date_equal_weight_AP": 0.959457293598236,
+      "ROC_AUC": 0.9240384615384616,
+      "precision_at_26": 1.0,
+      "recall_at_26": 0.1625,
+      "F1_at_26": 0.27956989247311825,
+      "top26_negative_weight": 0.0,
+      "active_coefficients": 118
+    }
+  ],
+  "bootstrap_stratified_by_date": {
+    "replicates": 2000,
+    "comparison": "raw_plus_robust_TF_fusion_mean - v11_parallel_reference pooled AP",
+    "point_difference": 0.001107599665623793,
+    "ci95_percentile": [
+      -0.00191410992394363,
+      0.004421970489311222
+    ]
+  },
+  "limitations": [
+    "PF additions still use weak record labels for query learning",
+    "no interval centerness or independent region labels"
+  ],
+  "elapsed_seconds": 4.624405599999591
+}

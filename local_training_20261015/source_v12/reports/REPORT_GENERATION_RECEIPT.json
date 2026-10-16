@@ -1,0 +1,113 @@
+{
+  "formal_trials": 324,
+  "round1": 252,
+  "round2": 72,
+  "readbacks": 324,
+  "old_best_AP": 0.9588539637327398,
+  "new_best_full_exceeds_old": false,
+  "selected_new_representatives": [
+    "P05_clip8",
+    "P07_asinh"
+  ],
+  "selected_reproduction": [
+    {
+      "trial_id": "REPRO_A_P05_PARALLEL_b100_r1",
+      "status": "success",
+      "max_abs_score_difference": 0.0,
+      "bitwise_equal_scores": true,
+      "AP": 0.9540723468338819
+    },
+    {
+      "trial_id": "REPRO_A_P07_PARALLEL_b100_r1",
+      "status": "success",
+      "max_abs_score_difference": 0.0,
+      "bitwise_equal_scores": true,
+      "AP": 0.8855278806904425
+    }
+  ],
+  "trial_receipts": 329,
+  "statuses": {
+    "reused": 26,
+    "success": 303
+  },
+  "actual_fit_calls": 1704,
+  "fit_kinds": {
+    "TrainingNumericalPreprocessor": 843,
+    "PairLogisticSplitLBFGSB": 788,
+    "GroupPairLogistic": 37,
+    "ShrinkageLDA": 18,
+    "TrainingPCA": 18
+  },
+  "same_task_confirmation_status": "confirmation_inputs_missing",
+  "confirmation_predictions": 0,
+  "table_sources_sha256": {
+    "tables/round1/READBACK_RECEIPT.json": "db7ca57ea78b350321c8e66dba1588c1f567ac67e31bc3c92d270d2666a628fd",
+    "tables/round1/per_draw_metrics.csv": "831f1cb71ccd2024901a96f42c26b2de8af15927f7c53e00412af74e84df34c8",
+    "tables/round1/stability_summary.csv": "8a963915b05c7dbaef0dcb360d0bb8b234f06bb3a54f4842bf87cb5b7adf5ae3",
+    "tables/round1/paired_comparisons.csv": "af5bb73299a48a45351c6353a13bda57b39f8c0b92025cf0098fc275a873c8e4",
+    "tables/round1/full_date_direction_changes.csv": "6a59032ebff547557a0cfea8680a1777e3c23959484ef488986e054137430114",
+    "tables/round2/READBACK_RECEIPT.json": "9751cbc988d0830df6eda94d7303749af794d2428fbfa974666ccb6d820a6489",
+    "tables/round2/per_draw_metrics.csv": "86712a87abcc51f1b5991a248f1783b50ed79d1bc93d44e336d8a50c8b712af5",
+    "tables/round2/stability_summary.csv": "07cbf976860cb52cdeff33cdbb70d22175f227dbe8cdc810b609eed78deb76e1",
+    "tables/round2/paired_comparisons.csv": "0c83d3150824092d1c78f352ebc8e1a72c0fd6f8e8601c5f85096a877d4b28c6",
+    "tables/round2/full_date_direction_changes.csv": "e28657019f2e6c235ce9c53dab9e3cdcc8e8e46dc6c160f3e1aeb391c5c8ebda",
+    "trials/REPRO_A_P05_PARALLEL_b100_r1.json": "e542e0ff771b34e0e0637daf37af7232cec5b6451557cc2dc2d911e34f9dc5e0",
+    "trials/A_P05_PARALLEL_b100_r1.json": "675242135c7f5abc01453202b9157b735fb20d0bc931efe35dc3dd40b47b2aec",
+    "predictions/REPRO_A_P05_PARALLEL_b100_r1.csv": "265c2f54700bd279ab2e3867f5aede959ed9a5122f68f1d7fd360b6ebb12bf05",
+    "predictions/A_P05_PARALLEL_b100_r1.csv": "7e3bf38e8fdc687a8b9afd835ba676c49900c88baa96fa8521056c89bd6d0bf1",
+    "trials/REPRO_A_P07_PARALLEL_b100_r1.json": "ebd355a5e85570314f33d86559289e64f0c062b71156f05ccdc7d14419ea249a",
+    "trials/A_P07_PARALLEL_b100_r1.json": "5d16f8c8382b3fa540ae2269327a16ab2466e99d1b68cfe921371b9b2e3a29bf",
+    "predictions/REPRO_A_P07_PARALLEL_b100_r1.csv": "68e30fa3463ca45ab8a3d25e67140f70797aca96b4e1a95d739fbce7bd85a492",
+    "predictions/A_P07_PARALLEL_b100_r1.csv": "c6ecb24b4f38d5abc71a7e2e837ab646183537195c8bcaab04cc4dd9d439819b",
+    "generalization/GENERALIZATION_RECEIPT.json": "88e1fa38a485d5420e2ce564cece91abf5833a9565572bf104aceca57f0c7b45",
+    "fit_ledger.jsonl": "ce5c012b15afe9a5982583a0310b27bc52dcab7fd6d7e136c4036883f1d9b459",
+    "generalization/final_candidates/RECEIPT.json": "f0072c5e0eaa968e4e9b6a7e72073822bd65fd06968ccfee265bae3737d36303",
+    "generalization/final_candidates/FINDINGS_CN.md": "d6fe51f73b2bf606be05897a904b043b45eb79f5e1a6bcd05c9d619bd4afc7b2",
+    "audit/FINAL_FIT_ACCOUNTING_v2.json": "5fa3d09cf3ed6f4aa95b8953c18452c1a287b2cb31aa092253f2fc1f961428a1",
+    "audit/FINAL_TABLES_INDEPENDENT_AUDIT.json": "d493a5e3012521c83728d872f05e3168e8aaf206f4f86d1a1038a3f3d24aeb61",
+    "audit/FINAL_REPRODUCTION_AUDIT.json": "70ad224a6fe0cb2455b342b2b7f5cb77f5febc9d32a9ab9f2abe2b7ca7f7ac58",
+    "audit/FINAL_INPUT_IMMUTABILITY.json": "42c78d75f40de33d1bc8db502a65c30975c7801e7021634bdb405c15a64cd56f",
+    "audit/portable_reproduction/PORTABLE_REPRODUCTION_INDEPENDENT.json": "ed5ee7117d57a8a656b9419806cdd87717a3d8a131a15b84ea340b5011e59262"
+  },
+  "generator_sha256": "ffa335e19655b816dafa4b2a72b80b54e5c195407682b05695751daa3c25be3a",
+  "figures": [
+    "figures\\01_PARALLEL_all_methods_AP.png",
+    "figures\\01_PARALLEL_all_methods_AP.pdf",
+    "figures\\01_RAW_all_methods_AP.png",
+    "figures\\01_RAW_all_methods_AP.pdf",
+    "figures\\02_low_budget_three_metric_deltas.png",
+    "figures\\02_low_budget_three_metric_deltas.pdf",
+    "figures\\03_full_vs_low_budget_tradeoffs.png",
+    "figures\\03_full_vs_low_budget_tradeoffs.pdf",
+    "figures\\04_all_dates_damage.png",
+    "figures\\04_all_dates_damage.pdf"
+  ],
+  "source_read_only": true,
+  "output_sha256": {
+    "reports/data/ALL_324_FORMAL_RESULTS.csv": "059c1d9a32658a7ce2a7454324557226f9bc0e848275629a24b11692e0b1975c",
+    "reports/data/ALL_324_PAIRED_RESULTS.csv": "fff5b216aa17518e05a6ea2ac51eedadc85143ed32f4e528a34690c1e7bd5de3",
+    "reports/data/ALL_FULL_DATE_DIRECTION_CHANGES.csv": "9011af3ebeb8a6d8442d6b79b2746bc4d7ae74cbbded48af7a278d658e5e58ef",
+    "reports/data/ALL_METHOD_STABILITY_SUMMARY.csv": "a73f3c49afabf6907c91dca22783cfe8acc79005320d580947c89f7401239eb7",
+    "reports/data/FIG1_PARALLEL_AP_MATRIX.csv": "60337afe0fd7c4d7bd8c4b22d15006a1efe65728660c57de4283a8d0d863f370",
+    "reports/data/FIG1_RAW_AP_MATRIX.csv": "1b860414d30f0b0077bf67d4f0b97d5ad832c237485bf2034ab0e3adcd3533a8",
+    "reports/data/FIG2_date_decision_AP_LOW_BUDGET_DELTA.csv": "0753b2265fd157211214124b82dcf6c88aba69744bec172333063ec5908aab0a",
+    "reports/data/FIG2_date_equal_weight_AP_LOW_BUDGET_DELTA.csv": "04d15d799581fea499dae858b1fb8da85fc1cf6497250f478eb514f127922da5",
+    "reports/data/FIG2_pooled_AP_LOW_BUDGET_DELTA.csv": "5c7fb58840c3206bee214879c1c9d34559e21d583183ece5c6175c45b636ba7d",
+    "reports/data/FIG4_ALL_56_DATE_AP_CONTRIBUTIONS.csv": "57596c3da742a2f885150836254756781d135e4a6526dd927e9f01499fc7c0dc",
+    "reports/data/FIT_COST_BY_KIND.csv": "f22149289e6176ea6f4bac34bac3380e0095d59e916024f8630343b6715031ed",
+    "reports/data/FULL_DATE_DAMAGE_SUMMARY.csv": "887cc8dd0cec11e5abc52fafbdf19d8bf2da8068368d7f5ac224764629eef85b",
+    "reports/data/SELECTED_ALL_MEMBERS.csv": "e1c779c9ab2d2ca66cf21c54822cb203be7a86830676259c0f2fbf7ceaa1a0e6",
+    "reports/data/SELECTED_REPRODUCTION.csv": "8789f561880891bb095b4d831ef412d710b2b53878285f3c9cc40008ccf25dc5",
+    "reports/FINAL_REPORT_CN.md": "023cd35158bce55e131b3cf85f08280f16a86406922c438ad7f10182adeb9409",
+    "figures/01_PARALLEL_all_methods_AP.png": "9e9ef51f75c123a00f16657c669c7c3124592c639eb0ca2d5639605e41765bf7",
+    "figures/01_PARALLEL_all_methods_AP.pdf": "51a5bf9c46a6afbf0b59281d3c7790c4c2fe954a94c69f4eed34e8ccdecfb8eb",
+    "figures/01_RAW_all_methods_AP.png": "d5ef2c088c50dfd05c939cc17afa95279195b653d2dd981ddd72d6a66020882c",
+    "figures/01_RAW_all_methods_AP.pdf": "72287ab855011e97557f985202666415e0c40b4860aca5207c133da5965b7b79",
+    "figures/02_low_budget_three_metric_deltas.png": "9a513ef086c470b5d944013778549deaf4624748537585ee1b0be9ebde2e9b4c",
+    "figures/02_low_budget_three_metric_deltas.pdf": "e07b4d4a7bd097b6309b74199f1ac355f59ff786427173b711fb36de9d2755ea",
+    "figures/03_full_vs_low_budget_tradeoffs.png": "38e58baafe31b26d324aec3d5883cc07a41f9323cca0f7818d2759db6dbdbd7e",
+    "figures/03_full_vs_low_budget_tradeoffs.pdf": "90be25a0cfbfa0456ef541e60e4645a82cfc1a8f0d45d0c172423e9fb14bc6ae",
+    "figures/04_all_dates_damage.png": "ee942030e03f0ce884c1589c78278f3ca266e20fcffd3d9a05d1119626f536df",
+    "figures/04_all_dates_damage.pdf": "f3e6a9832bc63392313e88f5b9fd02408a36e8b1764f67111c91008b07e277c8"
+  }
+}

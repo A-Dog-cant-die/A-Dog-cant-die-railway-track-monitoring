@@ -1,0 +1,40 @@
+{
+  "pass_id": "20160505_3",
+  "status": "evaluated",
+  "n_train": 47,
+  "n_test": 1,
+  "n_pos_train": 12,
+  "n_pos_test": 0,
+  "n_neg_test": 1,
+  "models": {
+    "RandomForest": {
+      "pr_auc": null,
+      "f1": null,
+      "n_pos_correct": 0,
+      "n_pos_missed": 0,
+      "window_predictions": [
+        {
+          "window_id": "20160505_3_feat_0250_0012",
+          "true_label": 0,
+          "pred_prob": 0.07071676157510434,
+          "pred_label": 0
+        }
+      ]
+    },
+    "XGBoost": {
+      "pr_auc": null,
+      "f1": null,
+      "n_pos_correct": 0,
+      "n_pos_missed": 0,
+      "window_predictions": [
+        {
+          "window_id": "20160505_3_feat_0250_0012",
+          "true_label": 0,
+          "pred_prob": 0.011566154658794403,
+          "pred_label": 0
+        }
+      ]
+    }
+  },
+  "_sort_key": 0
+}

@@ -1,0 +1,72 @@
+{
+  "experiment": "ExpB1_CovariateResidualization_LOPO",
+  "generated": "2026-07-30T17:37:17.888522",
+  "parameters": {
+    "random_seed": 42,
+    "faults": [
+      "frog_replacement",
+      "point_replacement"
+    ],
+    "covariates": [
+      "date_ordinal",
+      "avg_gps_points",
+      "n_windows",
+      "position_range",
+      "center_pos"
+    ],
+    "alpha_grid": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "cv_inner_folds": 3,
+    "rf_n_estimators_cv": 200,
+    "rf_n_estimators_final": 500,
+    "rf_max_depth_grid": [
+      12,
+      null
+    ],
+    "rf_min_samples_leaf_grid": [
+      2,
+      4
+    ],
+    "bootstrap_paired_n": 1000
+  },
+  "input_files": {
+    "features_summary_npz": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\windows\\250\\feature_vectors_summary.npz",
+    "features_parquet": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\windows\\250\\features_windows_250.parquet",
+    "manifest": "d:\\RAILWAY\\workspace\\region2\\data_processed\\manifest_windows_new40.csv",
+    "labels": "d:\\RAILWAY\\workspace\\region2\\experiments\\data\\labels_strict90.csv",
+    "per_pass_stats": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\stats\\per_pass_feature_stats.json",
+    "selected_faults": "d:\\RAILWAY\\workspace\\region2\\experiments\\data\\selected_faults\\selected_faults.json"
+  },
+  "covariates_note": "pass_mean_speed unavailable \u2014 no GPS timestamps in processed data. Using avg_gps_points as proxy.",
+  "verdict": {
+    "frog_replacement": {
+      "effective": false,
+      "mean_diff": -0.17517361111111107,
+      "p_value": 0.0,
+      "criterion": "mean_diff >= 0.08 AND p < 0.05"
+    },
+    "point_replacement": {
+      "effective": false,
+      "mean_diff": -0.06944444444444446,
+      "p_value": 0.626,
+      "criterion": "mean_diff >= 0.08 AND p < 0.05"
+    }
+  },
+  "runtime_seconds": 1011.9691751003265,
+  "output_files": {
+    "frog_replacement_residualized": "d:\\RAILWAY\\workspace\\region2\\experiments\\results\\residualization\\LOPO_frog_replacement_residualized.json",
+    "point_replacement_residualized": "d:\\RAILWAY\\workspace\\region2\\experiments\\results\\residualization\\LOPO_point_replacement_residualized.json",
+    "frog_replacement_baseline": "d:\\RAILWAY\\workspace\\region2\\experiments\\results\\residualization\\LOPO_frog_replacement_baseline.json",
+    "point_replacement_baseline": "d:\\RAILWAY\\workspace\\region2\\experiments\\results\\residualization\\LOPO_point_replacement_baseline.json",
+    "residualization_params": "d:\\RAILWAY\\workspace\\region2\\experiments\\results\\residualization\\residualization_params.json",
+    "feature_pass_r2_pre_post": "d:\\RAILWAY\\workspace\\region2\\experiments\\results\\residualization\\feature_pass_r2_pre_post.csv",
+    "pr_dist_boxplot": "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\pr_dist_boxplot_residualized.png",
+    "pass_vs_label_scatter_postresid": "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\pass_vs_label_scatter_postresid.png",
+    "manifest": "d:\\RAILWAY\\workspace\\region2\\experiments\\reports\\residualization_manifest.json",
+    "log": "d:\\RAILWAY\\workspace\\region2\\experiments\\logs\\residualization_run.log"
+  }
+}

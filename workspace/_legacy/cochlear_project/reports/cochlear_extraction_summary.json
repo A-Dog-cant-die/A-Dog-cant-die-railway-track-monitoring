@@ -1,0 +1,81 @@
+{
+  "timestamp": "2026-07-31T11:10:07.608201",
+  "parameters": {
+    "fs_hz": 6400,
+    "block_size_m": 25,
+    "scales": [
+      250,
+      125,
+      50
+    ],
+    "cochlear": {
+      "filterbank": "GammaTone-4th-order",
+      "n_channels": 36,
+      "f_min_hz": 20,
+      "f_max_hz": 3000,
+      "features_per_axis": [
+        "coch_band0_energy",
+        "coch_band0_peak",
+        "coch_band0_centroid",
+        "coch_band1_energy",
+        "coch_band1_peak",
+        "coch_band1_centroid",
+        "coch_band2_energy",
+        "coch_band2_peak",
+        "coch_band2_centroid",
+        "coch_band3_energy",
+        "coch_band3_peak",
+        "coch_band3_centroid",
+        "coch_band4_energy",
+        "coch_band4_peak",
+        "coch_band4_centroid",
+        "coch_band5_energy",
+        "coch_band5_peak",
+        "coch_band5_centroid",
+        "coch_band6_energy",
+        "coch_band6_peak",
+        "coch_band6_centroid",
+        "coch_band7_energy",
+        "coch_band7_peak",
+        "coch_band7_centroid",
+        "coch_centroid",
+        "coch_spread",
+        "coch_skewness",
+        "coch_kurtosis",
+        "coch_mod_depth",
+        "coch_mod_rate",
+        "coch_burstiness",
+        "coch_coupling"
+      ],
+      "n_features_per_axis": 32
+    }
+  },
+  "dimensionality": {
+    "250m_seq": 960,
+    "250m_summary": 384,
+    "125m_seq": 480,
+    "125m_summary": 384,
+    "50m_seq": 192,
+    "50m_summary": 384
+  },
+  "results": {
+    "passes_processed": 38,
+    "passes_failed": 2,
+    "total_time_s": 391.8,
+    "avg_time_per_pass_s": 10.3,
+    "windows_per_scale": {
+      "250": 1365,
+      "125": 1555,
+      "50": 1669
+    },
+    "total_windows": 4589
+  },
+  "output_paths": {
+    "per_block": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_cochlear\\per_block",
+    "windows_250": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_cochlear\\windows\\250",
+    "windows_125": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_cochlear\\windows\\125",
+    "windows_50": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_cochlear\\windows\\50",
+    "stats": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_cochlear\\stats\\per_pass_cochlear_stats.json",
+    "summary": "d:\\RAILWAY\\workspace\\region2\\experiments\\reports\\cochlear_extraction_summary.json"
+  }
+}

@@ -1,0 +1,40 @@
+================================================================================
+PHASE 2c+4a: ABLATION & ROBUSTNESS — Using Existing Data
+================================================================================
+
+[1] Loading data...
+  Features: (112888, 904)
+  ICEEMDAN: (112888, 443) (112888 windows)
+
+  Tamping positives: 30449
+  Surfacing positives: 5583
+  Turnout positives: 0
+  Negatives: 82439
+  True baseline PR (tamping): 0.2697
+  Tamping folds: 25
+
+================================================================================
+EXPERIMENT F: Cochlear + ICEEMDAN Fusion
+================================================================================
+  Merged: 112888 windows, IMF: 441d
+
+  ICEEMDAN-solo (441d)...
+    XGBoost PR=0.5844
+
+  Cochlear-solo (846d)...
+    XGBoost PR=0.8841
+
+  Cochlear+ICEEMDAN (1287d)...
+    XGBoost PR=0.8263
+
+  ch_envelope+ICEEMDAN (873d)...
+    XGBoost PR=0.7729
+
+================================================================================
+SAVING RESULTS
+================================================================================
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region5\src\ablation_f_only.py", line 472, in <module>
+    'A_feature_ablation': expA,
+                          ^^^^
+NameError: name 'expA' is not defined. Did you mean: 'expD'?

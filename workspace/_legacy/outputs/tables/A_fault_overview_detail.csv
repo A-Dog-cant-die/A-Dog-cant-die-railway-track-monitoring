@@ -1,0 +1,191 @@
+﻿region,work_family,monitoring_grade,event_id,date,location_clean,direction,spatial_quality
+8,rail_replacement,G1_high_direct_track_component,E000,2014-03-27,Kings School Crossover - Sarah Crossover,outbound,corridor_same_region_candidate
+2,turnout_switch_geometry,G1_high_direct_track_component,E001,2014-04-12,Station Sq. - 1st Ave. Station,inbound,corridor_same_region_candidate
+8,rail_replacement,G1_high_direct_track_component,E002,2014-04-14,Kings School Crossover - Sarah Crossover,outbound,corridor_same_region_candidate
+8,substructure_drainage_support,G3_medium_indirect_support,E004,2014-04-21,Library Crossover - Sandy Creek Crossover,inbound,corridor_same_region_candidate
+8,vegetation_cleanup,G5_low_not_track_fault,E006,2014-04-24,Beagle - Sandy Creek,inbound,corridor_same_region_candidate
+8,rail_replacement,G1_high_direct_track_component,E008,2014-04-28,Mesta Crossover - Hillcrest Crossover,inbound,corridor_same_region_candidate
+8,rail_replacement,G1_high_direct_track_component,E009,2014-04-30,Mesta Crossover - Hillcrest Crossover,outbound,corridor_same_region_candidate
+8,rail_replacement,G1_high_direct_track_component,E012,2014-05-07,Kings School Crossover - Sarah Crossover,inbound,corridor_same_region_candidate
+2,turnout_switch_geometry,G1_high_direct_track_component,E013,2014-05-10,Panhandle Bridge Switch 3,inbound,single_point_region_candidate
+8,rail_replacement,G1_high_direct_track_component,E014,2014-05-12,Mesta Crossover - Hillcrest Crossover,outbound,corridor_same_region_candidate
+8,tamping_geometry_support,G2_medium_high_geometry_support,E015,2014-05-14,Sarah Crossover - Mesta Crossover,inbound,corridor_same_region_candidate
+8,tamping_geometry_support,G2_medium_high_geometry_support,E016,2014-05-15,Kings School Crossover - Sarah Crossover,outbound,corridor_same_region_candidate
+6,turnout_switch_geometry,G1_high_direct_track_component,E017,2014-05-17,Dormont Station. - Potomac Station,both,corridor_far_from_available_gt_review
+5,turnout_switch_geometry,G1_high_direct_track_component,E017,2014-05-17,Dormont Station. - Potomac Station,both,corridor_far_from_available_gt_review
+8,rail_replacement,G1_high_direct_track_component,E018,2014-05-19,Hillcrest Crossover - Washington Junction,outbound,corridor_cross_region_or_geocode_uncertain
+6,rail_replacement,G1_high_direct_track_component,E018,2014-05-19,Hillcrest Crossover - Washington Junction,outbound,corridor_cross_region_or_geocode_uncertain
+7,turnout_switch_geometry,G1_high_direct_track_component,E019,2014-05-20,Bethel Village Crossover - South Hills Village Crossover,inbound,corridor_same_region_candidate
+8,rail_replacement,G1_high_direct_track_component,E020,2014-05-21,Simmons Crossover - Sandy Creek Crossover,outbound,corridor_same_region_candidate
+3,tamping_geometry_support,G2_medium_high_geometry_support,E021,2014-05-22,Boggs Crossover - Denise Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+5,tamping_geometry_support,G2_medium_high_geometry_support,E021,2014-05-22,Boggs Crossover - Denise Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+3,tamping_geometry_support,G2_medium_high_geometry_support,E022,2014-05-27,Boggs Crossover - Denise Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+5,tamping_geometry_support,G2_medium_high_geometry_support,E022,2014-05-27,Boggs Crossover - Denise Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+3,rail_replacement,G1_high_direct_track_component,E023,2014-05-28,Haberman Ramp (by salt house),outbound,single_point_region_candidate
+3,rail_replacement,G1_high_direct_track_component,E024,2014-05-31,SHJ - Station Sq,both,corridor_cross_region_or_geocode_uncertain
+2,rail_replacement,G1_high_direct_track_component,E024,2014-05-31,SHJ - Station Sq,both,corridor_cross_region_or_geocode_uncertain
+3,tamping_geometry_support,G2_medium_high_geometry_support,E025,2014-06-02,Boggs Crossover - Denise Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+5,tamping_geometry_support,G2_medium_high_geometry_support,E025,2014-06-02,Boggs Crossover - Denise Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+3,tamping_geometry_support,G2_medium_high_geometry_support,E026,2014-05-27,Boggs Crossover - Denise Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+5,tamping_geometry_support,G2_medium_high_geometry_support,E026,2014-05-27,Boggs Crossover - Denise Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+3,tamping_geometry_support,G2_medium_high_geometry_support,E028,2014-06-02,Boggs Crossover - Denise Crossover,inbound,corridor_cross_region_or_geocode_uncertain
+5,tamping_geometry_support,G2_medium_high_geometry_support,E028,2014-06-02,Boggs Crossover - Denise Crossover,inbound,corridor_cross_region_or_geocode_uncertain
+3,rail_replacement,G1_high_direct_track_component,E029,2014-06-02,Haberman Ramp (by salt house),outbound,single_point_region_candidate
+3,tamping_geometry_support,G2_medium_high_geometry_support,E030,2014-06-09,Boggs Crossover - Denise Crossover,inbound,corridor_cross_region_or_geocode_uncertain
+5,tamping_geometry_support,G2_medium_high_geometry_support,E030,2014-06-09,Boggs Crossover - Denise Crossover,inbound,corridor_cross_region_or_geocode_uncertain
+5,tamping_geometry_support,G2_medium_high_geometry_support,E031,2014-06-12,Glenbury Crossover - Denise Crossover,outbound,corridor_same_region_candidate
+3,rail_replacement,G1_high_direct_track_component,E032,2014-06-09,Haberman - Beltzhoover,outbound,corridor_same_region_candidate
+3,rail_replacement,G1_high_direct_track_component,E033,2014-06-09,Haberman Ramp (by salt house),outbound,single_point_region_candidate
+3,rail_replacement,G1_high_direct_track_component,E034,2014-06-09,Haberman - Beltzhoover,outbound,corridor_same_region_candidate
+3,tamping_geometry_support,G2_medium_high_geometry_support,E035,2014-06-12,Boggs Crossover - Denise Crossover,inbound,corridor_cross_region_or_geocode_uncertain
+5,tamping_geometry_support,G2_medium_high_geometry_support,E035,2014-06-12,Boggs Crossover - Denise Crossover,inbound,corridor_cross_region_or_geocode_uncertain
+3,tamping_geometry_support,G2_medium_high_geometry_support,E036,2014-06-16,Boggs Crossover - Denise Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+5,tamping_geometry_support,G2_medium_high_geometry_support,E036,2014-06-16,Boggs Crossover - Denise Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+5,tamping_geometry_support,G2_medium_high_geometry_support,E037,2014-06-17,Denise Crossover - Glenbury Crossover,outbound,corridor_same_region_candidate
+8,rail_replacement,G1_high_direct_track_component,E039,2014-06-23,Simmons Crossover - Sandy Creek Crossover,inbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E041,2014-06-24,Glenbury Crossover - Denise Crossover,outbound,corridor_same_region_candidate
+3,rail_replacement,G1_high_direct_track_component,E042,2014-06-23,Between Haberman Ave. and Beltzhoover Ave,outbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E043,2014-06-24,Glenbury Crossover - Denise Crossover,outbound,corridor_same_region_candidate
+8,rail_replacement,G1_high_direct_track_component,E044,2014-07-07,Simmons Crossover - Sandy Creek Crossover,inbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E045,2014-07-08,Denise Crossover - Glenbury Crossover,inbound,corridor_same_region_candidate
+5,turnout_switch_geometry,G1_high_direct_track_component,E046,2014-07-12,Between Potomac and Dawn Statins,both,corridor_far_from_available_gt_review
+3,turnout_switch_geometry,G1_high_direct_track_component,E046,2014-07-12,Between Potomac and Dawn Statins,both,corridor_far_from_available_gt_review
+3,rail_replacement,G1_high_direct_track_component,E047,2014-06-23,Between Haberman Ave. and Beltzhoover Ave,outbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E048,2014-07-08,Denise Crossover - Glenbury Crossover,inbound,corridor_same_region_candidate
+3,rail_replacement,G1_high_direct_track_component,E049,2014-07-07,Between Haberman Ave. and Beltzhoover Ave,outbound,corridor_same_region_candidate
+3,rail_replacement,G1_high_direct_track_component,E050,2014-07-10,Between Haberman Ave. and Beltzhoover Ave,inbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E051,2014-07-21,Denise Crossover - Glenbury Crossover,outbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E052,2014-07-22,Denise Crossover - Glenbury Crossover,outbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E053,2014-07-28,Denise Crossover-Glenbury Crossover,outbound,corridor_same_region_candidate
+6,other_unclear,G4_low_unclear,E054,2014-07-28,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E054,2014-07-28,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+5,tamping_geometry_support,G2_medium_high_geometry_support,E055,2014-07-30,Denise Crossover-Glenbury Crossover,inbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E057,2014-08-04,Denise Crossover-Glenbury Crossover,inbound,corridor_same_region_candidate
+5,other_unclear,G4_low_unclear,E058,2014-09-19,Potomac Station-Dawn Station,both,corridor_far_from_available_gt_review
+3,other_unclear,G4_low_unclear,E058,2014-09-19,Potomac Station-Dawn Station,both,corridor_far_from_available_gt_review
+6,other_unclear,G4_low_unclear,E059,2014-07-28,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E059,2014-07-28,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+8,turnout_switch_geometry,G1_high_direct_track_component,E060,2014-07-30,Simmons Crossover-End of Line Bumper Post,inbound,corridor_same_region_candidate
+6,other_unclear,G4_low_unclear,E061,2014-08-04,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E061,2014-08-04,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+6,other_unclear,G4_low_unclear,E062,2014-08-11,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E062,2014-08-11,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+5,tamping_geometry_support,G2_medium_high_geometry_support,E063,2014-08-12,Denise Crossover-Glenbury Crossover,outbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E064,2014-08-14,Denise Crossover-Glenbury Crossover,inbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E066,2014-08-18,Denise Crossover-Glenbury Crossover,inbound,corridor_same_region_candidate
+6,other_unclear,G4_low_unclear,E067,2014-08-23,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E067,2014-08-23,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+6,other_unclear,G4_low_unclear,E068,2014-08-24,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E068,2014-08-24,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+6,other_unclear,G4_low_unclear,E069,2014-08-11,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E069,2014-08-11,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+6,other_unclear,G4_low_unclear,E070,2014-08-18,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E070,2014-08-18,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+6,other_unclear,G4_low_unclear,E071,2014-08-21,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E071,2014-08-21,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E072,2014-09-19,Potomac Station-Dawn Station,both,corridor_far_from_available_gt_review
+3,other_unclear,G4_low_unclear,E072,2014-09-19,Potomac Station-Dawn Station,both,corridor_far_from_available_gt_review
+6,other_unclear,G4_low_unclear,E073,2014-08-18,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E073,2014-08-18,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+6,other_unclear,G4_low_unclear,E074,2014-08-21,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E074,2014-08-21,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+6,other_unclear,G4_low_unclear,E075,2014-08-24,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E075,2014-08-24,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+6,other_unclear,G4_low_unclear,E076,2014-08-25,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E076,2014-08-25,McFarland Crossover-Neeld Crossover,outbound,corridor_far_from_available_gt_review
+6,other_unclear,G4_low_unclear,E077,2014-08-26,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E077,2014-08-26,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E078,2014-09-19,Potomac Station-Dawn Station,both,corridor_far_from_available_gt_review
+3,other_unclear,G4_low_unclear,E078,2014-09-19,Potomac Station-Dawn Station,both,corridor_far_from_available_gt_review
+5,tamping_geometry_support,G2_medium_high_geometry_support,E079,2014-09-02,Denise Crossover-Glenbury Crossover,inbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E080,2014-09-08,Denise Crossover - Glenbury Crossover,inbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E081,2014-09-15,Denise Crossover - Glenbury Crossover,inbound,corridor_same_region_candidate
+3,turnout_switch_geometry,G1_high_direct_track_component,E082,2014-09-15,SHJ Turnback Area,outbound,single_point_region_candidate
+3,turnout_switch_geometry,G1_high_direct_track_component,E083,2014-10-04,SHJ,inbound,single_point_region_candidate
+3,turnout_switch_geometry,G1_high_direct_track_component,E084,2014-10-11,SHJ,outbound,single_point_region_candidate
+3,turnout_switch_geometry,G1_high_direct_track_component,E085,2014-10-04,SHJ,inbound,single_point_region_candidate
+8,tie_sleeper_work,G2_medium_high_geometry_support,E086,2014-10-06,Hillcrest-Washington Junction,outbound,corridor_cross_region_or_geocode_uncertain
+6,tie_sleeper_work,G2_medium_high_geometry_support,E086,2014-10-06,Hillcrest-Washington Junction,outbound,corridor_cross_region_or_geocode_uncertain
+8,tie_sleeper_work,G2_medium_high_geometry_support,E087,2014-10-13,Hillcrest-Washington Junction,outbound,corridor_cross_region_or_geocode_uncertain
+6,tie_sleeper_work,G2_medium_high_geometry_support,E087,2014-10-13,Hillcrest-Washington Junction,outbound,corridor_cross_region_or_geocode_uncertain
+3,turnout_switch_geometry,G1_high_direct_track_component,E088,2014-10-11,SHJ,outbound,single_point_region_candidate
+8,turnout_switch_geometry,G1_high_direct_track_component,E089,2014-10-18,Simmons Crossover-Library End of Line,both,corridor_same_region_candidate
+8,tie_sleeper_work,G2_medium_high_geometry_support,E090,2014-10-07,Hillcrest-Washington Junction,outbound,corridor_cross_region_or_geocode_uncertain
+6,tie_sleeper_work,G2_medium_high_geometry_support,E090,2014-10-07,Hillcrest-Washington Junction,outbound,corridor_cross_region_or_geocode_uncertain
+2,turnout_switch_geometry,G1_high_direct_track_component,E091,2014-10-11,Panhandle Br. Switch 5B,outbound,single_point_region_candidate
+2,turnout_switch_geometry,G1_high_direct_track_component,E092,2014-10-25,Panhandle Br. Switch 7A,outbound,single_point_region_candidate
+8,tie_sleeper_work,G2_medium_high_geometry_support,E093,2014-10-27,Simmons - West Library,outbound,corridor_same_region_candidate
+8,tie_sleeper_work,G2_medium_high_geometry_support,E094,2014-11-03,Hillcrest-Washington Junction,outbound,corridor_cross_region_or_geocode_uncertain
+6,tie_sleeper_work,G2_medium_high_geometry_support,E094,2014-11-03,Hillcrest-Washington Junction,outbound,corridor_cross_region_or_geocode_uncertain
+8,vegetation_cleanup,G5_low_not_track_fault,E095,2014-11-17,Hillcrest - Washington Junction,inbound,corridor_cross_region_or_geocode_uncertain
+6,vegetation_cleanup,G5_low_not_track_fault,E095,2014-11-17,Hillcrest - Washington Junction,inbound,corridor_cross_region_or_geocode_uncertain
+6,substructure_drainage_support,G3_medium_indirect_support,E096,2014-11-15,Mt. Lebanon Tunnel,inbound,single_point_far_from_available_gt_review
+6,substructure_drainage_support,G3_medium_indirect_support,E097,2014-11-22,Mt. Lebanon Tunnel,outbound,single_point_far_from_available_gt_review
+8,rail_replacement,G1_high_direct_track_component,E098,2015-03-16,Sarah Crossover-Mesta Crossover,inbound,corridor_same_region_candidate
+7,tie_sleeper_work,G2_medium_high_geometry_support,E099,2015-03-18,SHV Crossover-Bethel Village Crossover,outbound,corridor_same_region_candidate
+3,turnout_switch_geometry,G1_high_direct_track_component,E100,2015-05-09,Haberman Ramp - SHJ,outbound,corridor_same_region_candidate
+2,turnout_switch_geometry,G1_high_direct_track_component,E101,2015-05-16,Panhandle Bridge Switch 3,inbound,single_point_region_candidate
+2,turnout_switch_geometry,G1_high_direct_track_component,E103,2015-06-07,Panhandle Bridge Switch 5A,inbound,single_point_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E104,2015-06-08,Denise Crossover-Glenbury Crossover,inbound,corridor_same_region_candidate
+2,turnout_switch_geometry,G1_high_direct_track_component,E107,2015-06-20,Panhandle Switch 7,inbound,single_point_region_candidate
+3,turnout_switch_geometry,G1_high_direct_track_component,E110,2015-06-27,SHJ Switch 1B,inbound,single_point_region_candidate
+8,substructure_drainage_support,G3_medium_indirect_support,E111,2015-06-29,Sandy Creek Crossover-Kings School Crossover,outbound,corridor_same_region_candidate
+3,turnout_switch_geometry,G1_high_direct_track_component,E112,2015-07-11,SHJ Switch 1B,inbound,single_point_region_candidate
+2,rail_replacement,G1_high_direct_track_component,E113,2015-07-18,Mt. Washington Tunnel,both,single_point_region_candidate
+2,rail_replacement,G1_high_direct_track_component,E115,2015-07-18,Mt. Washington Tunnel,both,single_point_region_candidate
+8,substructure_drainage_support,G3_medium_indirect_support,E117,2015-06-29,Sandy Creek Crossover-Kings School Crossover,outbound,corridor_same_region_candidate
+2,turnout_switch_geometry,G1_high_direct_track_component,E118,2015-07-13,Wood St. Crossover - Panhandle Crossover,outbound,corridor_same_region_candidate
+2,turnout_switch_geometry,G1_high_direct_track_component,E119,2015-07-15,Wood St. Crossover - Panhandle Crossover,inbound,corridor_same_region_candidate
+2,turnout_switch_geometry,G1_high_direct_track_component,E120,2015-07-20,Wood St. Crossover - Panhandle Crossover,outbound,corridor_same_region_candidate
+3,turnout_switch_geometry,G1_high_direct_track_component,E121,2015-08-01,SHJ Switch 1B,inbound,single_point_region_candidate
+8,substructure_drainage_support,G3_medium_indirect_support,E122,2015-07-06,Sandy Creek Crossover-Kings School Crossover,outbound,corridor_same_region_candidate
+8,substructure_drainage_support,G3_medium_indirect_support,E123,2015-07-17,Simmons Crossover - Sandy Creek Crossover,both,corridor_same_region_candidate
+2,rail_replacement,G1_high_direct_track_component,E124,2015-07-18,Mt. Washington Tunnel,both,single_point_region_candidate
+8,substructure_drainage_support,G3_medium_indirect_support,E125,2015-07-22,Mesta Crossover - Hillcrest Crossover,outbound,corridor_same_region_candidate
+8,substructure_drainage_support,G3_medium_indirect_support,E126,2015-08-03,Hillcrest Crossover - Washington Junction. Crossover,inbound,corridor_cross_region_or_geocode_uncertain
+6,substructure_drainage_support,G3_medium_indirect_support,E126,2015-08-03,Hillcrest Crossover - Washington Junction. Crossover,inbound,corridor_cross_region_or_geocode_uncertain
+8,turnout_switch_geometry,G1_high_direct_track_component,E127,2015-08-08,Simmons Crossover - Kings School Crossover,inbound,corridor_same_region_candidate
+8,turnout_switch_geometry,G1_high_direct_track_component,E128,2015-08-09,Simmons Crossover - Kings School Crossover,outbound,corridor_same_region_candidate
+6,other_unclear,G4_low_unclear,E129,2015-07-21,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+5,other_unclear,G4_low_unclear,E129,2015-07-21,McFarland Crossover-Neeld Crossover,inbound,corridor_far_from_available_gt_review
+7,rail_replacement,G1_high_direct_track_component,E130,2015-08-10,SHV Yard Lead - Bethel Village Crossover,inbound,corridor_same_region_candidate
+2,rail_replacement,G1_high_direct_track_component,E132,2015-08-15,Mt. Washington Tunnel,outbound,single_point_region_candidate
+8,substructure_drainage_support,G3_medium_indirect_support,E133,2015-07-27,Mesta Crossover - Hillcrest Crossover,outbound,corridor_same_region_candidate
+8,turnout_switch_geometry,G1_high_direct_track_component,E134,2015-08-22,Simmons Crossover - Kings School Crossover,inbound,corridor_same_region_candidate
+8,turnout_switch_geometry,G1_high_direct_track_component,E135,2015-08-23,Simmons Crossover - Kings School Crossover,outbound,corridor_same_region_candidate
+2,rail_replacement,G1_high_direct_track_component,E136,2015-09-26,Mt. Washington Tunnel,both,single_point_region_candidate
+8,substructure_drainage_support,G3_medium_indirect_support,E137,2015-08-24,Mesta Crossover - Hillcrest Crossover,outbound,corridor_same_region_candidate
+6,substructure_drainage_support,G3_medium_indirect_support,E138,2015-08-27,Washington Junction. - Hillcrest Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+8,substructure_drainage_support,G3_medium_indirect_support,E138,2015-08-27,Washington Junction. - Hillcrest Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+7,substructure_drainage_support,G3_medium_indirect_support,E139,2015-08-29,SHV Yard Lead - Bethel Village Crossover,inbound,corridor_same_region_candidate
+6,substructure_drainage_support,G3_medium_indirect_support,E140,2015-08-31,Washington Junction - Hillcrest Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+8,substructure_drainage_support,G3_medium_indirect_support,E140,2015-08-31,Washington Junction - Hillcrest Crossover,outbound,corridor_cross_region_or_geocode_uncertain
+2,rail_replacement,G1_high_direct_track_component,E141,2015-09-26,Mt. Washington Tunnel,both,single_point_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E143,2015-09-08,Denise to Glenbury,inbound,corridor_same_region_candidate
+8,turnout_switch_geometry,G1_high_direct_track_component,E144,2015-09-12,Simmons Crossover - Kings School Crossover,outbound,corridor_same_region_candidate
+8,turnout_switch_geometry,G1_high_direct_track_component,E145,2015-09-14,Sandy Creek Crossover - Kings School Crossover,inbound,corridor_same_region_candidate
+8,rail_replacement,G1_high_direct_track_component,E147,2015-09-21,Sarah Crossover - Mesta Crossover,inbound,corridor_same_region_candidate
+8,rail_replacement,G1_high_direct_track_component,E148,2015-09-21,Sarah Crossover - Mesta Crossover,inbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E149,2015-09-28,Glenbury Crossover - Denise Crossover,both,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E150,2015-09-30,Glenbury Crossover - Denise Crossover,inbound,corridor_same_region_candidate
+2,rail_replacement,G1_high_direct_track_component,E151,2015-10-03,Station Sq. - Panhandle Crossovers,inbound,corridor_same_region_candidate
+5,tamping_geometry_support,G2_medium_high_geometry_support,E152,2015-10-05,Glenbury Crossover - Denise Crossover,inbound,corridor_same_region_candidate
+2,rail_replacement,G1_high_direct_track_component,E154,2015-10-10,Station Sq. - Panhandle Crossovers,inbound,corridor_same_region_candidate
+8,tamping_geometry_support,G2_medium_high_geometry_support,E155,2015-10-12,Mesta Crossover - Sarah Crossover,inbound,corridor_same_region_candidate
+8,tamping_geometry_support,G2_medium_high_geometry_support,E156,2015-10-17,Kings School Crossover - Mesta Crossover,inbound,corridor_same_region_candidate
+5,other_unclear,G4_low_unclear,E157,2015-10-19,Glenbury to Denise,inbound,corridor_same_region_candidate
+2,rail_replacement,G1_high_direct_track_component,E158,2015-10-24,Station Square to Panhandle Crossover,inbound,corridor_same_region_candidate
+8,other_unclear,G4_low_unclear,E159,2015-10-26,Mesta Crossover - Sarah Crossover,inbound,corridor_same_region_candidate
+5,other_unclear,G4_low_unclear,E160,2015-11-02,Glenbury Crossover - Denise Crossover,inbound,corridor_same_region_candidate
+8,other_unclear,G4_low_unclear,E161,2015-11-09,Mesta Crossover - Sarah Crossover,inbound,corridor_same_region_candidate
+5,other_unclear,G4_low_unclear,E163,2015-11-16,Glenbury Crossover - Denise Crossover,inbound,corridor_same_region_candidate
+2,rail_replacement,G1_high_direct_track_component,E164,2015-11-21,Mt. Washington Tunnel,inbound,single_point_region_candidate
+5,other_unclear,G4_low_unclear,E165,2015-11-23,Glenbury Crossover - Denise Crossover,outbound,corridor_same_region_candidate
+2,structure_or_tunnel,G3_medium_indirect_support,E166,2015-11-30,First Avenue - Panhandle Bridge,outbound,corridor_same_region_candidate
+5,other_unclear,G4_low_unclear,E168,2015-12-02,Glenbury Crossover - Denise Crossover,outbound,corridor_same_region_candidate
+8,other_unclear,G4_low_unclear,E169,2015-12-07,Sarah Crossover - Mesta Crossover,inbound,corridor_same_region_candidate
+8,other_unclear,G4_low_unclear,E171,2015-12-15,Sarah Crossover - Mesta Crossover,inbound,corridor_same_region_candidate
+8,substructure_drainage_support,G3_medium_indirect_support,E172,2016-03-14,Hillcrest to Washington Junction,outbound,corridor_cross_region_or_geocode_uncertain
+6,substructure_drainage_support,G3_medium_indirect_support,E172,2016-03-14,Hillcrest to Washington Junction,outbound,corridor_cross_region_or_geocode_uncertain
+6,turnout_switch_geometry,G1_high_direct_track_component,E175,2016-03-21,Washington Junction Switch 3,outbound,single_point_region_candidate
+6,turnout_switch_geometry,G1_high_direct_track_component,E176,2016-03-28,Washington Junction Switch 3,outbound,single_point_region_candidate

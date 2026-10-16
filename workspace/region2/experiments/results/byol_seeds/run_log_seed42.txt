@@ -1,0 +1,104 @@
+2026-07-31 11:31:03,574 [INFO] Device: cuda (NVIDIA GeForce RTX 3080 Ti)
+2026-07-31 11:31:03,576 [INFO] ======================================================================
+2026-07-31 11:31:03,576 [INFO] BYOL EMBEDDING FUSION + LOPO
+2026-07-31 11:31:03,576 [INFO] Faults: ['point_replacement'] | Epochs: 100 | Batch: 64 | Fusion: True | Quick: False | Method: BYOL | Seed: 42
+2026-07-31 11:31:03,576 [INFO] Device: cuda
+2026-07-31 11:31:03,576 [INFO] Fusion features: 30 energy features (z-axis RMS+env_rms+psd_200-1k per block)
+2026-07-31 11:31:03,576 [INFO] Started: 2026-07-31T11:31:03.576618
+2026-07-31 11:31:03,576 [INFO] 
+2026-07-31 11:31:03,576 [INFO] ############################################################
+2026-07-31 11:31:03,576 [INFO] FAULT: point_replacement
+2026-07-31 11:31:04,242 [INFO] ============================================================
+2026-07-31 11:31:04,242 [INFO] BYOL FUSION LOPO: point_replacement | BYOL+Fusion | epochs=100 | device=cuda
+2026-07-31 11:31:04,308 [INFO]   Pretrain pool: 5704 windows from 195 passes
+2026-07-31 11:31:04,361 [INFO]   Pos=17 Neg=51 | Pos passes=['20150313_1', '20150507_1', '20150522_1', '20150611_1']
+2026-07-31 11:31:04,361 [INFO]   [20131227_2] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:31:04,361 [INFO]   [20140411_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:31:04,361 [INFO]   [20140502_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:31:04,361 [INFO]   [20140530_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:31:04,361 [INFO]   [20140613_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:31:04,361 [INFO]   [20140613_3] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:31:04,361 [INFO]   [20150313_1] INCONCLUSIVE (pos_test=5)
+2026-07-31 11:31:04,450 [INFO]   [20150507_1] Pretrain pool: 5680 windows from 194 passes (EXPANDED: all except test)
+2026-07-31 11:32:21,524 [INFO]   [20150507_1] BYOL pretrain done in 77.1s
+2026-07-31 11:32:50,137 [INFO]   [20150507_1] PR-AUC=1.0000 | pos_test=4 | dim=158 | pt=77.1s
+2026-07-31 11:32:50,379 [INFO]   [20150522_1] Pretrain pool: 5677 windows from 194 passes (EXPANDED: all except test)
+2026-07-31 11:34:04,819 [INFO]   [20150522_1] BYOL pretrain done in 74.4s
+2026-07-31 11:34:32,460 [INFO]   [20150522_1] PR-AUC=0.8042 | pos_test=4 | dim=158 | pt=74.4s
+2026-07-31 11:34:32,701 [INFO]   [20150611_1] Pretrain pool: 5680 windows from 194 passes (EXPANDED: all except test)
+2026-07-31 11:35:48,023 [INFO]   [20150611_1] BYOL pretrain done in 75.3s
+2026-07-31 11:36:17,434 [INFO]   [20150611_1] PR-AUC=0.8542 | pos_test=4 | dim=158 | pt=75.3s
+2026-07-31 11:36:17,584 [INFO]   [20150730_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,585 [INFO]   [20150730_2] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,585 [INFO]   [20151001_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,585 [INFO]   [20151015_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,585 [INFO]   [20151029_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,585 [INFO]   [20151029_2] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,585 [INFO]   [20151203_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,585 [INFO]   [20160105_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,585 [INFO]   [20160105_2] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,585 [INFO]   [20160105_4] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,585 [INFO]   [20160105_5] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,585 [INFO]   [20160105_6] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,586 [INFO]   [20160324_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,586 [INFO]   [20160324_5] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,586 [INFO]   [20160408_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,586 [INFO]   [20160414_2] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,586 [INFO]   [20160414_3] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,586 [INFO]   [20160414_8] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,586 [INFO]   [20160414_9] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,586 [INFO]   [20160505_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,586 [INFO]   [20160505_2] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,586 [INFO]   [20160505_3] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,586 [INFO]   [20160519_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,621 [INFO] ============================================================
+2026-07-31 11:36:17,622 [INFO] BYOL FUSION LOPO: point_replacement | BYOL | epochs=100 | device=cuda
+2026-07-31 11:36:17,668 [INFO]   Pretrain pool: 5704 windows from 195 passes
+2026-07-31 11:36:17,711 [INFO]   Pos=17 Neg=51 | Pos passes=['20150313_1', '20150507_1', '20150522_1', '20150611_1']
+2026-07-31 11:36:17,711 [INFO]   [20131227_2] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,712 [INFO]   [20140411_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,712 [INFO]   [20140502_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,712 [INFO]   [20140530_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,712 [INFO]   [20140613_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,712 [INFO]   [20140613_3] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:36:17,712 [INFO]   [20150313_1] INCONCLUSIVE (pos_test=5)
+2026-07-31 11:36:17,803 [INFO]   [20150507_1] Pretrain pool: 5680 windows from 194 passes (EXPANDED: all except test)
+2026-07-31 11:37:32,875 [INFO]   [20150507_1] BYOL pretrain done in 75.1s
+2026-07-31 11:38:04,044 [INFO]   [20150507_1] PR-AUC=1.0000 | pos_test=4 | dim=128 | pt=75.1s
+2026-07-31 11:38:04,307 [INFO]   [20150522_1] Pretrain pool: 5677 windows from 194 passes (EXPANDED: all except test)
+2026-07-31 11:39:20,646 [INFO]   [20150522_1] BYOL pretrain done in 76.3s
+2026-07-31 11:39:50,552 [INFO]   [20150522_1] PR-AUC=0.8042 | pos_test=4 | dim=128 | pt=76.3s
+2026-07-31 11:39:50,798 [INFO]   [20150611_1] Pretrain pool: 5680 windows from 194 passes (EXPANDED: all except test)
+2026-07-31 11:41:06,650 [INFO]   [20150611_1] BYOL pretrain done in 75.9s
+2026-07-31 11:41:35,087 [INFO]   [20150611_1] PR-AUC=1.0000 | pos_test=4 | dim=128 | pt=75.9s
+2026-07-31 11:41:35,244 [INFO]   [20150730_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,244 [INFO]   [20150730_2] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,244 [INFO]   [20151001_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,244 [INFO]   [20151015_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,244 [INFO]   [20151029_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20151029_2] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20151203_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160105_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160105_2] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160105_4] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160105_5] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160105_6] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160324_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160324_5] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160408_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160414_2] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160414_3] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160414_8] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160414_9] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160505_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,245 [INFO]   [20160505_2] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,246 [INFO]   [20160505_3] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,246 [INFO]   [20160519_1] INCONCLUSIVE (pos_test=0)
+2026-07-31 11:41:35,305 [INFO]   Fusion vs Embedding-only: Δ=-0.0486, p=0.6260, eff=False
+2026-07-31 11:41:35,306 [INFO] 
+2026-07-31 11:41:35,306 [INFO] ======================================================================
+2026-07-31 11:41:35,306 [INFO] BYOL FUSION RESULTS SUMMARY (10.5 min)
+2026-07-31 11:41:35,306 [INFO]   point_replacement/BYOL                  : mean=0.9347 ± 0.0923 | worst=0.8042 | n=3
+2026-07-31 11:41:35,306 [INFO]   point_replacement/BYOL+Fusion           : mean=0.8861 ± 0.0831 | worst=0.8042 | n=3
+2026-07-31 11:41:35,306 [INFO] Manifest: /root/autodl-tmp/point_study/outputs/reports/seed42/byol_fusion_manifest.json
+2026-07-31 11:41:35,306 [INFO] Output: /root/autodl-tmp/point_study/outputs/results/byol_fusion/seed42

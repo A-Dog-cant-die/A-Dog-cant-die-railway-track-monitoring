@@ -1,0 +1,208 @@
+{
+  "experiment": "fast_tuning_xgb_lgb_threshold",
+  "baseline": {
+    "accuracy": 0.9551,
+    "name": "XGBoost n=300 d=6 lr=0.1"
+  },
+  "search_results": [
+    {
+      "name": "XGB-500t-d8-lr05",
+      "type": "xgb",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 8,
+        "learning_rate": 0.05
+      },
+      "acc_mean": 0.9766937223593676,
+      "acc_std": 0.0008061115485964126,
+      "pr_mean": 0.9911501500452072,
+      "roc_mean": 0.9966563465622326,
+      "best_threshold": 0.6600000000000004,
+      "time_s": 225.76131200790405
+    },
+    {
+      "name": "XGB-1000t-d6-lr05",
+      "type": "xgb",
+      "params": {
+        "n_estimators": 1000,
+        "max_depth": 6,
+        "learning_rate": 0.05
+      },
+      "acc_mean": 0.9754092527545737,
+      "acc_std": 0.00024024258487568697,
+      "pr_mean": 0.9907036449895106,
+      "roc_mean": 0.9965079280774679,
+      "best_threshold": 0.6600000000000004,
+      "time_s": 255.46512389183044
+    },
+    {
+      "name": "LGB-1000t-d8-lr05",
+      "type": "lgb",
+      "params": {
+        "n_estimators": 1000,
+        "max_depth": 8,
+        "learning_rate": 0.05
+      },
+      "acc_mean": 0.9718482098022992,
+      "acc_std": 0.000609326645677077,
+      "pr_mean": 0.9876743091562116,
+      "roc_mean": 0.9953475335645848,
+      "best_threshold": 0.6600000000000004,
+      "time_s": 70.66975569725037
+    },
+    {
+      "name": "XGB-500t-d6-lr07",
+      "type": "xgb",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 6,
+        "learning_rate": 0.07
+      },
+      "acc_mean": 0.9661434252494389,
+      "acc_std": 0.0007158066596572467,
+      "pr_mean": 0.9835236437459159,
+      "roc_mean": 0.9938331561443761,
+      "best_threshold": 0.6600000000000004,
+      "time_s": 132.62682223320007
+    },
+    {
+      "name": "XGB-300t-d8-lr05",
+      "type": "xgb",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 8,
+        "learning_rate": 0.05
+      },
+      "acc_mean": 0.9654259065059146,
+      "acc_std": 0.000287327035150581,
+      "pr_mean": 0.981575459822579,
+      "roc_mean": 0.9930845812076757,
+      "best_threshold": 0.6600000000000004,
+      "time_s": 143.134104013443
+    },
+    {
+      "name": "XGB-1000t-d6-lr03",
+      "type": "xgb",
+      "params": {
+        "n_estimators": 1000,
+        "max_depth": 6,
+        "learning_rate": 0.03
+      },
+      "acc_mean": 0.9626798284036084,
+      "acc_std": 0.0007208593989792061,
+      "pr_mean": 0.9791337199918851,
+      "roc_mean": 0.9921795749570848,
+      "best_threshold": 0.6400000000000003,
+      "time_s": 246.97612190246582
+    },
+    {
+      "name": "XGB-baseline",
+      "type": "xgb",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 6,
+        "learning_rate": 0.1
+      },
+      "acc_mean": 0.9601286265064224,
+      "acc_std": 0.00033737196841858913,
+      "pr_mean": 0.97799374082616,
+      "roc_mean": 0.9917392574369135,
+      "best_threshold": 0.6600000000000004,
+      "time_s": 85.33283519744873
+    },
+    {
+      "name": "XGB-500t-d6-lr05-ss08",
+      "type": "xgb",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      },
+      "acc_mean": 0.9574445441328154,
+      "acc_std": 0.00022320339718690085,
+      "pr_mean": 0.973637273049145,
+      "roc_mean": 0.9901519841738473,
+      "best_threshold": 0.6400000000000003,
+      "time_s": 133.43239283561707
+    },
+    {
+      "name": "LGB-baseline",
+      "type": "lgb",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 6,
+        "learning_rate": 0.1
+      },
+      "acc_mean": 0.9513145890429126,
+      "acc_std": 0.0011303075278107466,
+      "pr_mean": 0.9667058697013627,
+      "roc_mean": 0.9876259412352132,
+      "best_threshold": 0.6400000000000003,
+      "time_s": 31.607967615127563
+    },
+    {
+      "name": "LGB-500t-d10-lr05",
+      "type": "lgb",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 10,
+        "learning_rate": 0.05
+      },
+      "acc_mean": 0.9505350479695465,
+      "acc_std": 0.000682524102260198,
+      "pr_mean": 0.9662027418459077,
+      "roc_mean": 0.987358347178827,
+      "best_threshold": 0.6400000000000003,
+      "time_s": 44.38126730918884
+    }
+  ],
+  "final_results": [
+    {
+      "name": "XGB-500t-d8-lr05",
+      "type": "xgb",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 8,
+        "learning_rate": 0.05
+      },
+      "acc_mean": 0.9807596918753094,
+      "acc_std": 0.0007810216462138776,
+      "pr_mean": 0.9934313576944208,
+      "roc_mean": 0.9974717632359779,
+      "f1_mean": 0.9640186901165534,
+      "time_s": 2216.2724101543427
+    },
+    {
+      "name": "XGB-1000t-d6-lr05",
+      "type": "xgb",
+      "params": {
+        "n_estimators": 1000,
+        "max_depth": 6,
+        "learning_rate": 0.05
+      },
+      "acc_mean": 0.9792236624197425,
+      "acc_std": 0.0009332876372054684,
+      "pr_mean": 0.9924093106271856,
+      "roc_mean": 0.9971190240470489,
+      "f1_mean": 0.9611871856633489,
+      "time_s": 2485.5578253269196
+    }
+  ],
+  "best": {
+    "name": "XGB-500t-d8-lr05",
+    "type": "xgb",
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 8,
+      "learning_rate": 0.05
+    },
+    "acc_mean": 0.9807596918753094,
+    "acc_std": 0.0007810216462138776,
+    "pr_mean": 0.9934313576944208,
+    "roc_mean": 0.9974717632359779,
+    "f1_mean": 0.9640186901165534,
+    "time_s": 2216.2724101543427
+  }
+}

@@ -1,0 +1,95 @@
+================================================================================
+PHASE 2c+4a: ABLATION & ROBUSTNESS — Using Existing Data
+================================================================================
+
+[1] Loading data...
+  Features: (112888, 904)
+  ICEEMDAN: (112888, 443) (112888 windows)
+
+  Tamping positives: 30449
+  Surfacing positives: 5583
+  Turnout positives: 0
+  Negatives: 82439
+  True baseline PR (tamping): 0.2697
+  Tamping folds: 25
+
+================================================================================
+EXPERIMENT D: Other Fault Types (Surfacing, Turnout)
+================================================================================
+
+  [SURFACING] 5583 positives, 25 folds
+    Cochlear-846d (846d)... XGB=0.3726
+    ch_envelope-432d (432d)... XGB=0.3684
+    Energy-30d (30d)... XGB=0.3140
+    Statistical-24d (24d)... XGB=0.3448
+    Coch+Stat-870d (870d)... XGB=0.3699
+
+  turnout_switch: only 0 positives — SKIP
+
+  [TAMPING] 30449 positives, 25 folds
+    Cochlear-846d (846d)... XGB=0.8893
+    ch_envelope-432d (432d)... XGB=0.8951
+    Energy-30d (30d)... XGB=0.6873
+    Statistical-24d (24d)... XGB=0.7261
+    Coch+Stat-870d (870d)... XGB=0.8920
+
+================================================================================
+EXPERIMENT E: Dimension vs Performance (Random Subset Sweep)
+================================================================================
+
+  cochlear-10d...
+    XGBoost PR=0.7491
+
+  cochlear-25d...
+    XGBoost PR=0.8673
+
+  cochlear-50d...
+    XGBoost PR=0.8635
+
+  cochlear-100d...
+    XGBoost PR=0.8724
+
+  cochlear-200d...
+    XGBoost PR=0.8680
+
+  cochlear-400d...
+    XGBoost PR=0.8912
+
+  cochlear-846d...
+    XGBoost PR=0.8893
+
+================================================================================
+EXPERIMENT F: Cochlear + ICEEMDAN Fusion
+================================================================================
+  Merged: 112888 windows, IMF: 441d
+
+  ICEEMDAN-solo (441d)...
+Traceback (most recent call last):
+  File "D:\RAILWAY\workspace\region5\src\ablation_continue.py", line 440, in <module>
+    expF[fname] = eval_merged(fcols, fname)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\RAILWAY\workspace\region5\src\ablation_continue.py", line 415, in eval_merged
+    X_pca = pca.fit_transform(X_s)
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\utils\_set_output.py", line 313, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\base.py", line 1473, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\decomposition\_pca.py", line 474, in fit_transform
+    U, S, _, X, x_is_centered, xp = self._fit(X)
+                                    ^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\decomposition\_pca.py", line 511, in _fit
+    X = self._validate_data(
+        ^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\base.py", line 633, in _validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\sklearn\utils\validation.py", line 1064, in check_array
+    _assert_all_finite(
+  File "D:\anaconda\Lib\site-packages\sklearn\utils\validation.py", line 123, in _assert_all_finite
+    _assert_all_finite_element_wise(
+  File "D:\anaconda\Lib\site-packages\sklearn\utils\validation.py", line 172, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input X contains infinity or a value too large for dtype('float32').

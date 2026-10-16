@@ -1,0 +1,16 @@
+{
+  "status": "completed_bounded_discovery",
+  "created_utc": "2026-10-15T05:58:50.753946+00:00",
+  "code_sha256": "a8397bc62430cc9a6c236456f6c200898f19834992764b5a97f94689b3400d2c",
+  "input_anchors": 31,
+  "changed_anchors": 0,
+  "known_sources": 53,
+  "changed_known_sources": 0,
+  "discovered_small_sources": 7,
+  "new_or_unclassified": 3,
+  "raw_library_waveform_scan": false,
+  "limits": "Bounded current workspace original-source folders only; generated rail_/region5_ roots, binary waveforms/GPS and >50MB files excluded; not whole-computer absence proof",
+  "model_fits": 0,
+  "confirmation_predictions": 0,
+  "paper_parser": "pypdf 6.1.3 in separate .pdfdeps directory; global/shared environment untouched"
+}

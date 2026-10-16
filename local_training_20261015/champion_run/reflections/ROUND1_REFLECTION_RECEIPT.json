@@ -1,0 +1,14 @@
+{
+  "new_fit_calls": 0,
+  "new_round_scores_read": false,
+  "sources_and_report_sha256": {
+    "protocol/ROUND1_STABILITY_FREEZE.json": "2ea559d020f183ffc4f85a9ac8213943155e52e6bc8c2b8d23426f6cf72de07b",
+    "src/stability_core_r1.py": "97eacb6c71c19a67b04144e5235b42712f3f4ee1ad9210799fc752e787789fc0",
+    "tables/round1/READBACK_RECEIPT.json": "db7ca57ea78b350321c8e66dba1588c1f567ac67e31bc3c92d270d2666a628fd",
+    "tables/round1/per_draw_metrics.csv": "831f1cb71ccd2024901a96f42c26b2de8af15927f7c53e00412af74e84df34c8",
+    "tables/round1/paired_comparisons.csv": "af5bb73299a48a45351c6353a13bda57b39f8c0b92025cf0098fc275a873c8e4",
+    "tables/round1/stability_summary.csv": "8a963915b05c7dbaef0dcb360d0bb8b234f06bb3a54f4842bf87cb5b7adf5ae3",
+    "tables/round1/full_date_direction_changes.csv": "6a59032ebff547557a0cfea8680a1777e3c23959484ef488986e054137430114",
+    "reflections/ROUND1_REFLECTION_CN.md": "d16eb93e5710e92aa4cee820af2c13c5479b6323200c9ff82ae6ef1ddd578797"
+  }
+}

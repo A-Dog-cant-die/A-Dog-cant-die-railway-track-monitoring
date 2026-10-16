@@ -1,0 +1,56 @@
+[1/7] loading fixed inputs and seed-42 reference
+[2/7] fixed split: train=43074 test=47613 test_passes=221
+[3/7] constructing frozen Raw and pass-relative matrices
+[4/7] reusing and validating seed=42 predictions
+[4/7] fitting seed=123 Raw model
+[4/7] fitting seed=123 Raw + Pass-relative model
+[4/7] fitting seed=456 Raw model
+[4/7] fitting seed=456 Raw + Pass-relative model
+[5/7] recomputing per-pass and per-date distributions
+[6/7] checking input hashes and writing summary
+[7/7] seed stability completed; stopping at review node
+{
+  "run_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_132311",
+  "ap_delta_by_seed": {
+    "42": 0.018941122307403857,
+    "123": 0.018941122307403857,
+    "456": 0.018941122307403857
+  },
+  "roc_delta_by_seed": {
+    "42": -0.005105536351812101,
+    "123": -0.005105536351812101,
+    "456": -0.005105536351812101
+  },
+  "per_pass_distribution_summary": {
+    "42": {
+      "both_class_pass_count": 154,
+      "mean_ap_delta": 0.062346585854786175,
+      "median_ap_delta": 0.060145649420689895,
+      "min_ap_delta": -0.22561273474312482,
+      "max_ap_delta": 0.3242987534182886,
+      "improved_passes": 115,
+      "tied_passes": 0,
+      "declined_passes": 39
+    },
+    "123": {
+      "both_class_pass_count": 154,
+      "mean_ap_delta": 0.062346585854786175,
+      "median_ap_delta": 0.060145649420689895,
+      "min_ap_delta": -0.22561273474312482,
+      "max_ap_delta": 0.3242987534182886,
+      "improved_passes": 115,
+      "tied_passes": 0,
+      "declined_passes": 39
+    },
+    "456": {
+      "both_class_pass_count": 154,
+      "mean_ap_delta": 0.062346585854786175,
+      "median_ap_delta": 0.060145649420689895,
+      "min_ap_delta": -0.22561273474312482,
+      "max_ap_delta": 0.3242987534182886,
+      "improved_passes": 115,
+      "tied_passes": 0,
+      "declined_passes": 39
+    }
+  }
+}

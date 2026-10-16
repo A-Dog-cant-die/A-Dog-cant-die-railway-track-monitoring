@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "utc": "2026-10-15T06:10:34.613895+00:00",
+  "protocol_sha256": "db9dc250c8ad3679e94de59581649cef8a95ac7486fd7d2b19445828b3c8075f",
+  "frozen_ensemble_cells_checked": 36,
+  "shared_date_weight_seed_reproduction": true,
+  "synthetic_cases": [
+    {
+      "method": "Q01_support_asinh",
+      "members_retained": 1,
+      "hooks_without_optimizer": 2,
+      "pickle_roundtrip": true,
+      "constant_member_retained_with_scale1": false
+    },
+    {
+      "method": "Q02_softclip8",
+      "members_retained": 1,
+      "hooks_without_optimizer": 2,
+      "pickle_roundtrip": true,
+      "constant_member_retained_with_scale1": false
+    },
+    {
+      "method": "Q03_date_weight_bag16",
+      "members_retained": 16,
+      "hooks_without_optimizer": 32,
+      "pickle_roundtrip": true,
+      "constant_member_retained_with_scale1": true
+    },
+    {
+      "method": "Q04_clip8_bag16",
+      "members_retained": 16,
+      "hooks_without_optimizer": 32,
+      "pickle_roundtrip": true,
+      "constant_member_retained_with_scale1": true
+    }
+  ],
+  "full_32_date_support_asinh_exact_identity": true,
+  "evaluation_information_used_in_fitting": false,
+  "actual_optimizer_calls": 0,
+  "actual_classifier_fits": 0,
+  "source_hashes": {
+    "src/stability_core_r2.py": "d545db25a9ea334c78d35f9b2c13af490e6667dced418b69608442c2eb806e4b",
+    "src/run_stability_r2.py": "fca7131af6057d4d17dd90810d16791b635b5e7a363ba5bc4f3edda58f0836e3",
+    "src/prepare_round2.py": "b81b65bdaacc43e2fe5eea9bb53fd2d08f9baa9da89198ccdb75370d4584d091"
+  },
+  "script_sha256": "ae65dcd346603d4c4a77061a71c03685e3ecc4675eccad8248a7a92097e96d2e",
+  "notes": [
+    "All ensemble constituents retained; no AP-based weighting/exclusion.",
+    "Score SD is training-only; SD<1e-12 is fixed to1 including constant members.",
+    "Frozen runner checks budget before each trial at +4, but ensemble can require32 calls; current exact1220 ceiling fits remaining1320, so no registered overrun. Any extension needs a prospective budget check.",
+    "Predictions remain decision scores, not calibrated probabilities; date-weight draws are model perturbations, not independent validation."
+  ]
+}

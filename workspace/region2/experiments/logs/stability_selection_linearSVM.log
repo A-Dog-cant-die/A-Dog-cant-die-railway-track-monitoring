@@ -1,0 +1,386 @@
+2026-07-30 11:59:16,302 [INFO] ======================================================================
+2026-07-30 11:59:16,304 [INFO] STABILITY SELECTION + LineaSVM — 40-PASS BENCHMARK
+2026-07-30 11:59:16,304 [INFO] ======================================================================
+2026-07-30 11:59:16,304 [INFO] Loading data...
+2026-07-30 11:59:16,386 [INFO]   Features: (1365, 240), parquet: 1365 windows
+2026-07-30 11:59:16,394 [WARNING]   2 rows unmerged, retrying exact center_pos
+2026-07-30 11:59:16,405 [INFO]   38 passes: 9 pos, 29 neg
+2026-07-30 11:59:16,405 [INFO]   Windows: 1365, pos_ratio=0.1260
+2026-07-30 11:59:17,354 [INFO] 
+============================================================
+2026-07-30 11:59:17,354 [INFO] REPEAT 1/10 (seed=200)
+2026-07-30 11:59:17,354 [INFO] ============================================================
+2026-07-30 11:59:17,355 [INFO]   Train+Val: 31 passes (pos=7)
+2026-07-30 11:59:17,355 [INFO]   Test: 7 passes (pos=2)
+2026-07-30 11:59:17,355 [INFO]   Test passes: ['20140606_1', '20150507_1', '20151015_1', '20160105_2', '20160105_6', '20160414_2', '20160414_3']
+2026-07-30 11:59:17,361 [INFO]   TV shape: (1106, 240), Test shape: (259, 240)
+2026-07-30 11:59:17,361 [INFO]   Pre-filter: removed 0/240 features with variance < 1e-10
+2026-07-30 11:59:17,526 [INFO]   Pre-filter: removed 136 features by correlation > 0.95
+2026-07-30 11:59:17,526 [INFO]   Pre-filter complete: 125/240 features kept
+2026-07-30 11:59:17,526 [INFO]   After pre-filter: 125 features
+2026-07-30 11:59:17,526 [INFO]   Starting stability selection (100 bootstraps)...
+2026-07-30 11:59:21,722 [INFO]     Bootstrap 20/100 complete
+2026-07-30 11:59:25,925 [INFO]     Bootstrap 40/100 complete
+2026-07-30 11:59:29,763 [INFO]     Bootstrap 60/100 complete
+2026-07-30 11:59:33,756 [INFO]     Bootstrap 80/100 complete
+2026-07-30 11:59:37,679 [INFO]     Bootstrap 100/100 complete
+2026-07-30 11:59:37,680 [INFO]     Best C (by OOB PR-AUC): 1.0 (avg OOB PR-AUC=0.4037)
+2026-07-30 11:59:37,680 [INFO]       C=0.01: avg OOB PR-AUC=0.2143, n_features_selected@0.6=5
+2026-07-30 11:59:37,680 [INFO]       C=0.1: avg OOB PR-AUC=0.3226, n_features_selected@0.6=14
+2026-07-30 11:59:37,680 [INFO]       C=1.0: avg OOB PR-AUC=0.4037, n_features_selected@0.6=47
+2026-07-30 11:59:37,680 [INFO]     Selected 47 features at threshold 0.6
+2026-07-30 11:59:37,680 [INFO]   Stability selection took 20.2s
+2026-07-30 11:59:37,680 [INFO]   Selected 47 features (in original 240 space)
+2026-07-30 11:59:37,680 [INFO]   Inner CV for LinearSVM on 47 features...
+2026-07-30 11:59:37,734 [INFO]     C=0.001: mean PR-AUC=0.1513 ± 0.0338 (3 folds)
+2026-07-30 11:59:37,790 [INFO]     C=0.01: mean PR-AUC=0.1560 ± 0.0574 (3 folds)
+2026-07-30 11:59:37,856 [INFO]     C=0.1: mean PR-AUC=0.1637 ± 0.0254 (3 folds)
+2026-07-30 11:59:37,947 [INFO]     C=1: mean PR-AUC=0.2007 ± 0.0200 (3 folds)
+2026-07-30 11:59:38,099 [INFO]     C=10: mean PR-AUC=0.1847 ± 0.0142 (3 folds)
+2026-07-30 11:59:38,099 [INFO]   Inner CV took 0.4s, best C=1
+2026-07-30 11:59:38,099 [INFO]   Training final LinearSVM on train+val, evaluating on test...
+2026-07-30 11:59:38,146 [INFO]   Test PR-AUC=0.1792, F1=0.3371, ROC-AUC=0.5878
+2026-07-30 11:59:38,146 [INFO]   Loc: median=3.0, p90=81.50000000000003, hit_50=0.59
+2026-07-30 11:59:38,149 [INFO] 
+============================================================
+2026-07-30 11:59:38,149 [INFO] REPEAT 2/10 (seed=201)
+2026-07-30 11:59:38,149 [INFO] ============================================================
+2026-07-30 11:59:38,150 [INFO]   Train+Val: 31 passes (pos=9)
+2026-07-30 11:59:38,150 [INFO]   Test: 7 passes (pos=0)
+2026-07-30 11:59:38,150 [INFO]   Test passes: ['20150730_1', '20150730_2', '20160105_2', '20160105_4', '20160408_2', '20160414_3', '20160505_1']
+2026-07-30 11:59:38,155 [INFO]   TV shape: (1104, 240), Test shape: (261, 240)
+2026-07-30 11:59:38,156 [INFO]   Pre-filter: removed 0/240 features with variance < 1e-10
+2026-07-30 11:59:38,306 [INFO]   Pre-filter: removed 136 features by correlation > 0.95
+2026-07-30 11:59:38,306 [INFO]   Pre-filter complete: 129/240 features kept
+2026-07-30 11:59:38,307 [INFO]   After pre-filter: 129 features
+2026-07-30 11:59:38,307 [INFO]   Starting stability selection (100 bootstraps)...
+2026-07-30 11:59:41,763 [INFO]     Bootstrap 20/100 complete
+2026-07-30 11:59:45,038 [INFO]     Bootstrap 40/100 complete
+2026-07-30 11:59:48,017 [INFO]     Bootstrap 60/100 complete
+2026-07-30 11:59:51,087 [INFO]     Bootstrap 80/100 complete
+2026-07-30 11:59:54,062 [INFO]     Bootstrap 100/100 complete
+2026-07-30 11:59:54,063 [INFO]     Best C (by OOB PR-AUC): 1.0 (avg OOB PR-AUC=0.4004)
+2026-07-30 11:59:54,063 [INFO]       C=0.01: avg OOB PR-AUC=0.2355, n_features_selected@0.6=3
+2026-07-30 11:59:54,063 [INFO]       C=0.1: avg OOB PR-AUC=0.2983, n_features_selected@0.6=16
+2026-07-30 11:59:54,063 [INFO]       C=1.0: avg OOB PR-AUC=0.4004, n_features_selected@0.6=50
+2026-07-30 11:59:54,063 [INFO]     Selected 50 features at threshold 0.6
+2026-07-30 11:59:54,063 [INFO]   Stability selection took 15.8s
+2026-07-30 11:59:54,063 [INFO]   Selected 50 features (in original 240 space)
+2026-07-30 11:59:54,063 [INFO]   Inner CV for LinearSVM on 50 features...
+2026-07-30 11:59:54,134 [INFO]     C=0.001: mean PR-AUC=0.2055 ± 0.0814 (3 folds)
+2026-07-30 11:59:54,191 [INFO]     C=0.01: mean PR-AUC=0.1887 ± 0.0746 (3 folds)
+2026-07-30 11:59:54,267 [INFO]     C=0.1: mean PR-AUC=0.2041 ± 0.0824 (3 folds)
+2026-07-30 11:59:54,362 [INFO]     C=1: mean PR-AUC=0.2084 ± 0.0708 (3 folds)
+2026-07-30 11:59:54,496 [INFO]     C=10: mean PR-AUC=0.2601 ± 0.0882 (3 folds)
+2026-07-30 11:59:54,496 [INFO]   Inner CV took 0.4s, best C=10
+2026-07-30 11:59:54,496 [INFO]   Training final LinearSVM on train+val, evaluating on test...
+2026-07-30 11:59:54,570 [ERROR]   Final training/evaluation failed: Only one class present in y_true. ROC AUC score is not defined in that case.
+2026-07-30 11:59:54,571 [INFO] 
+============================================================
+2026-07-30 11:59:54,571 [INFO] REPEAT 3/10 (seed=202)
+2026-07-30 11:59:54,571 [INFO] ============================================================
+2026-07-30 11:59:54,571 [INFO]   Train+Val: 31 passes (pos=6)
+2026-07-30 11:59:54,571 [INFO]   Test: 7 passes (pos=3)
+2026-07-30 11:59:54,571 [INFO]   Test passes: ['20140530_1', '20150507_1', '20150611_1', '20151203_1', '20160324_5', '20160414_9', '20160505_1']
+2026-07-30 11:59:54,576 [INFO]   TV shape: (1103, 240), Test shape: (262, 240)
+2026-07-30 11:59:54,577 [INFO]   Pre-filter: removed 0/240 features with variance < 1e-10
+2026-07-30 11:59:54,719 [INFO]   Pre-filter: removed 135 features by correlation > 0.95
+2026-07-30 11:59:54,719 [INFO]   Pre-filter complete: 127/240 features kept
+2026-07-30 11:59:54,719 [INFO]   After pre-filter: 127 features
+2026-07-30 11:59:54,720 [INFO]   Starting stability selection (100 bootstraps)...
+2026-07-30 11:59:58,480 [INFO]     Bootstrap 20/100 complete
+2026-07-30 12:00:02,134 [INFO]     Bootstrap 40/100 complete
+2026-07-30 12:00:05,866 [INFO]     Bootstrap 60/100 complete
+2026-07-30 12:00:09,769 [INFO]     Bootstrap 80/100 complete
+2026-07-30 12:00:14,238 [INFO]     Bootstrap 100/100 complete
+2026-07-30 12:00:14,239 [INFO]     Best C (by OOB PR-AUC): 1.0 (avg OOB PR-AUC=0.3425)
+2026-07-30 12:00:14,239 [INFO]       C=0.01: avg OOB PR-AUC=0.1584, n_features_selected@0.6=3
+2026-07-30 12:00:14,239 [INFO]       C=0.1: avg OOB PR-AUC=0.2510, n_features_selected@0.6=17
+2026-07-30 12:00:14,239 [INFO]       C=1.0: avg OOB PR-AUC=0.3425, n_features_selected@0.6=45
+2026-07-30 12:00:14,239 [INFO]     Selected 45 features at threshold 0.6
+2026-07-30 12:00:14,240 [INFO]   Stability selection took 19.5s
+2026-07-30 12:00:14,240 [INFO]   Selected 45 features (in original 240 space)
+2026-07-30 12:00:14,241 [INFO]   Inner CV for LinearSVM on 45 features...
+2026-07-30 12:00:14,303 [INFO]     C=0.001: mean PR-AUC=0.2513 ± 0.0633 (2 folds)
+2026-07-30 12:00:14,376 [INFO]     C=0.01: mean PR-AUC=0.2173 ± 0.0435 (2 folds)
+2026-07-30 12:00:14,461 [INFO]     C=0.1: mean PR-AUC=0.2294 ± 0.0692 (2 folds)
+2026-07-30 12:00:14,567 [INFO]     C=1: mean PR-AUC=0.2391 ± 0.0780 (2 folds)
+2026-07-30 12:00:14,685 [INFO]     C=10: mean PR-AUC=0.2493 ± 0.0842 (2 folds)
+2026-07-30 12:00:14,685 [INFO]   Inner CV took 0.4s, best C=0.001
+2026-07-30 12:00:14,685 [INFO]   Training final LinearSVM on train+val, evaluating on test...
+2026-07-30 12:00:14,717 [INFO]   Test PR-AUC=0.1524, F1=0.2533, ROC-AUC=0.4400
+2026-07-30 12:00:14,717 [INFO]   Loc: median=29.5, p90=98.40000000000003, hit_50=0.68
+2026-07-30 12:00:14,719 [INFO] 
+============================================================
+2026-07-30 12:00:14,719 [INFO] REPEAT 4/10 (seed=203)
+2026-07-30 12:00:14,719 [INFO] ============================================================
+2026-07-30 12:00:14,720 [INFO]   Train+Val: 31 passes (pos=5)
+2026-07-30 12:00:14,720 [INFO]   Test: 7 passes (pos=4)
+2026-07-30 12:00:14,720 [INFO]   Test passes: ['20140613_3', '20150507_1', '20151001_1', '20151008_1', '20151015_1', '20160105_1', '20160505_2']
+2026-07-30 12:00:14,726 [INFO]   TV shape: (1115, 240), Test shape: (250, 240)
+2026-07-30 12:00:14,727 [INFO]   Pre-filter: removed 0/240 features with variance < 1e-10
+2026-07-30 12:00:14,907 [INFO]   Pre-filter: removed 128 features by correlation > 0.95
+2026-07-30 12:00:14,908 [INFO]   Pre-filter complete: 130/240 features kept
+2026-07-30 12:00:14,909 [INFO]   After pre-filter: 130 features
+2026-07-30 12:00:14,909 [INFO]   Starting stability selection (100 bootstraps)...
+2026-07-30 12:00:20,816 [INFO]     Bootstrap 20/100 complete
+2026-07-30 12:00:25,748 [INFO]     Bootstrap 40/100 complete
+2026-07-30 12:00:30,021 [INFO]     Bootstrap 60/100 complete
+2026-07-30 12:00:34,985 [INFO]     Bootstrap 80/100 complete
+2026-07-30 12:00:40,358 [INFO]     Bootstrap 100/100 complete
+2026-07-30 12:00:40,358 [INFO]     Best C (by OOB PR-AUC): 1.0 (avg OOB PR-AUC=0.5979)
+2026-07-30 12:00:40,358 [INFO]       C=0.01: avg OOB PR-AUC=0.2589, n_features_selected@0.6=7
+2026-07-30 12:00:40,359 [INFO]       C=0.1: avg OOB PR-AUC=0.3856, n_features_selected@0.6=16
+2026-07-30 12:00:40,359 [INFO]       C=1.0: avg OOB PR-AUC=0.5979, n_features_selected@0.6=45
+2026-07-30 12:00:40,360 [INFO]     Selected 45 features at threshold 0.6
+2026-07-30 12:00:40,360 [INFO]   Stability selection took 25.5s
+2026-07-30 12:00:40,360 [INFO]   Selected 45 features (in original 240 space)
+2026-07-30 12:00:40,360 [INFO]   Inner CV for LinearSVM on 45 features...
+2026-07-30 12:00:40,395 [INFO]     C=0.001: mean PR-AUC=0.3811 ± 0.0739 (2 folds)
+2026-07-30 12:00:40,439 [INFO]     C=0.01: mean PR-AUC=0.3633 ± 0.0208 (2 folds)
+2026-07-30 12:00:40,482 [INFO]     C=0.1: mean PR-AUC=0.4267 ± 0.0601 (2 folds)
+2026-07-30 12:00:40,529 [INFO]     C=1: mean PR-AUC=0.2724 ± 0.0738 (2 folds)
+2026-07-30 12:00:40,661 [INFO]     C=10: mean PR-AUC=0.2764 ± 0.1009 (2 folds)
+2026-07-30 12:00:40,661 [INFO]   Inner CV took 0.3s, best C=0.1
+2026-07-30 12:00:40,662 [INFO]   Training final LinearSVM on train+val, evaluating on test...
+2026-07-30 12:00:40,696 [INFO]   Test PR-AUC=0.4023, F1=0.5666, ROC-AUC=0.5683
+2026-07-30 12:00:40,696 [INFO]   Loc: median=0.0, p90=44.599999999999994, hit_50=0.83
+2026-07-30 12:00:40,699 [INFO] 
+============================================================
+2026-07-30 12:00:40,699 [INFO] REPEAT 5/10 (seed=204)
+2026-07-30 12:00:40,699 [INFO] ============================================================
+2026-07-30 12:00:40,700 [INFO]   Train+Val: 31 passes (pos=8)
+2026-07-30 12:00:40,700 [INFO]   Test: 7 passes (pos=1)
+2026-07-30 12:00:40,700 [INFO]   Test passes: ['20140502_1', '20150313_1', '20151029_2', '20160105_6', '20160324_1', '20160324_5', '20160408_1']
+2026-07-30 12:00:40,704 [INFO]   TV shape: (1114, 240), Test shape: (251, 240)
+2026-07-30 12:00:40,705 [INFO]   Pre-filter: removed 0/240 features with variance < 1e-10
+2026-07-30 12:00:40,857 [INFO]   Pre-filter: removed 132 features by correlation > 0.95
+2026-07-30 12:00:40,857 [INFO]   Pre-filter complete: 128/240 features kept
+2026-07-30 12:00:40,858 [INFO]   After pre-filter: 128 features
+2026-07-30 12:00:40,858 [INFO]   Starting stability selection (100 bootstraps)...
+2026-07-30 12:00:43,834 [INFO]     Bootstrap 20/100 complete
+2026-07-30 12:00:47,014 [INFO]     Bootstrap 40/100 complete
+2026-07-30 12:00:50,136 [INFO]     Bootstrap 60/100 complete
+2026-07-30 12:00:53,319 [INFO]     Bootstrap 80/100 complete
+2026-07-30 12:00:56,460 [INFO]     Bootstrap 100/100 complete
+2026-07-30 12:00:56,461 [INFO]     Best C (by OOB PR-AUC): 1.0 (avg OOB PR-AUC=0.4080)
+2026-07-30 12:00:56,461 [INFO]       C=0.01: avg OOB PR-AUC=0.2211, n_features_selected@0.6=4
+2026-07-30 12:00:56,461 [INFO]       C=0.1: avg OOB PR-AUC=0.2644, n_features_selected@0.6=16
+2026-07-30 12:00:56,461 [INFO]       C=1.0: avg OOB PR-AUC=0.4080, n_features_selected@0.6=47
+2026-07-30 12:00:56,461 [INFO]     Selected 47 features at threshold 0.6
+2026-07-30 12:00:56,462 [INFO]   Stability selection took 15.6s
+2026-07-30 12:00:56,462 [INFO]   Selected 47 features (in original 240 space)
+2026-07-30 12:00:56,462 [INFO]   Inner CV for LinearSVM on 47 features...
+2026-07-30 12:00:56,510 [INFO]     C=0.001: mean PR-AUC=0.2001 ± 0.0130 (3 folds)
+2026-07-30 12:00:56,567 [INFO]     C=0.01: mean PR-AUC=0.1463 ± 0.0851 (3 folds)
+2026-07-30 12:00:56,640 [INFO]     C=0.1: mean PR-AUC=0.1434 ± 0.0830 (3 folds)
+2026-07-30 12:00:56,734 [INFO]     C=1: mean PR-AUC=0.1545 ± 0.0909 (3 folds)
+2026-07-30 12:00:56,886 [INFO]     C=10: mean PR-AUC=0.1653 ± 0.0965 (3 folds)
+2026-07-30 12:00:56,887 [INFO]   Inner CV took 0.4s, best C=0.001
+2026-07-30 12:00:56,887 [INFO]   Training final LinearSVM on train+val, evaluating on test...
+2026-07-30 12:00:56,912 [INFO]   Test PR-AUC=0.2475, F1=0.3077, ROC-AUC=0.6800
+2026-07-30 12:00:56,912 [INFO]   Loc: median=43.0, p90=103.5, hit_50=0.28
+2026-07-30 12:00:56,914 [INFO] 
+============================================================
+2026-07-30 12:00:56,914 [INFO] REPEAT 6/10 (seed=205)
+2026-07-30 12:00:56,914 [INFO] ============================================================
+2026-07-30 12:00:56,914 [INFO]   Train+Val: 31 passes (pos=7)
+2026-07-30 12:00:56,914 [INFO]   Test: 7 passes (pos=2)
+2026-07-30 12:00:56,914 [INFO]   Test passes: ['20131121_2', '20140502_1', '20140530_1', '20151029_2', '20160105_2', '20160324_1', '20160414_9']
+2026-07-30 12:00:56,919 [INFO]   TV shape: (1118, 240), Test shape: (247, 240)
+2026-07-30 12:00:56,920 [INFO]   Pre-filter: removed 0/240 features with variance < 1e-10
+2026-07-30 12:00:57,073 [INFO]   Pre-filter: removed 126 features by correlation > 0.95
+2026-07-30 12:00:57,073 [INFO]   Pre-filter complete: 130/240 features kept
+2026-07-30 12:00:57,074 [INFO]   After pre-filter: 130 features
+2026-07-30 12:00:57,074 [INFO]   Starting stability selection (100 bootstraps)...
+2026-07-30 12:01:00,439 [INFO]     Bootstrap 20/100 complete
+2026-07-30 12:01:03,531 [INFO]     Bootstrap 40/100 complete
+2026-07-30 12:01:07,240 [INFO]     Bootstrap 60/100 complete
+2026-07-30 12:01:10,867 [INFO]     Bootstrap 80/100 complete
+2026-07-30 12:01:14,548 [INFO]     Bootstrap 100/100 complete
+2026-07-30 12:01:14,548 [INFO]     Best C (by OOB PR-AUC): 1.0 (avg OOB PR-AUC=0.4034)
+2026-07-30 12:01:14,548 [INFO]       C=0.01: avg OOB PR-AUC=0.1696, n_features_selected@0.6=3
+2026-07-30 12:01:14,549 [INFO]       C=0.1: avg OOB PR-AUC=0.2383, n_features_selected@0.6=17
+2026-07-30 12:01:14,549 [INFO]       C=1.0: avg OOB PR-AUC=0.4034, n_features_selected@0.6=43
+2026-07-30 12:01:14,549 [INFO]     Selected 43 features at threshold 0.6
+2026-07-30 12:01:14,549 [INFO]   Stability selection took 17.5s
+2026-07-30 12:01:14,550 [INFO]   Selected 43 features (in original 240 space)
+2026-07-30 12:01:14,550 [INFO]   Inner CV for LinearSVM on 43 features...
+2026-07-30 12:01:14,644 [INFO]     C=0.001: mean PR-AUC=0.1161 ± 0.0536 (3 folds)
+2026-07-30 12:01:14,730 [INFO]     C=0.01: mean PR-AUC=0.1572 ± 0.0358 (3 folds)
+2026-07-30 12:01:14,823 [INFO]     C=0.1: mean PR-AUC=0.1380 ± 0.0262 (3 folds)
+2026-07-30 12:01:14,940 [INFO]     C=1: mean PR-AUC=0.1420 ± 0.0258 (3 folds)
+2026-07-30 12:01:15,107 [INFO]     C=10: mean PR-AUC=0.1443 ± 0.0458 (3 folds)
+2026-07-30 12:01:15,107 [INFO]   Inner CV took 0.6s, best C=0.01
+2026-07-30 12:01:15,107 [INFO]   Training final LinearSVM on train+val, evaluating on test...
+2026-07-30 12:01:15,144 [INFO]   Test PR-AUC=0.1287, F1=0.2500, ROC-AUC=0.4565
+2026-07-30 12:01:15,144 [INFO]   Loc: median=75.0, p90=109.1, hit_50=0.11
+2026-07-30 12:01:15,147 [INFO] 
+============================================================
+2026-07-30 12:01:15,147 [INFO] REPEAT 7/10 (seed=206)
+2026-07-30 12:01:15,147 [INFO] ============================================================
+2026-07-30 12:01:15,147 [INFO]   Train+Val: 31 passes (pos=4)
+2026-07-30 12:01:15,148 [INFO]   Test: 7 passes (pos=5)
+2026-07-30 12:01:15,148 [INFO]   Test passes: ['20140502_1', '20150313_1', '20150507_1', '20150611_1', '20151001_1', '20151008_1', '20160505_1']
+2026-07-30 12:01:15,153 [INFO]   TV shape: (1111, 240), Test shape: (254, 240)
+2026-07-30 12:01:15,154 [INFO]   Pre-filter: removed 0/240 features with variance < 1e-10
+2026-07-30 12:01:15,333 [INFO]   Pre-filter: removed 140 features by correlation > 0.95
+2026-07-30 12:01:15,333 [INFO]   Pre-filter complete: 122/240 features kept
+2026-07-30 12:01:15,334 [INFO]   After pre-filter: 122 features
+2026-07-30 12:01:15,334 [INFO]   Starting stability selection (100 bootstraps)...
+2026-07-30 12:01:20,225 [INFO]     Bootstrap 20/100 complete
+2026-07-30 12:01:24,426 [INFO]     Bootstrap 40/100 complete
+2026-07-30 12:01:28,746 [INFO]     Bootstrap 60/100 complete
+2026-07-30 12:01:32,360 [INFO]     Bootstrap 80/100 complete
+2026-07-30 12:01:36,125 [INFO]     Bootstrap 100/100 complete
+2026-07-30 12:01:36,125 [INFO]     Best C (by OOB PR-AUC): 1.0 (avg OOB PR-AUC=0.3686)
+2026-07-30 12:01:36,125 [INFO]       C=0.01: avg OOB PR-AUC=0.2276, n_features_selected@0.6=3
+2026-07-30 12:01:36,125 [INFO]       C=0.1: avg OOB PR-AUC=0.3101, n_features_selected@0.6=13
+2026-07-30 12:01:36,125 [INFO]       C=1.0: avg OOB PR-AUC=0.3686, n_features_selected@0.6=37
+2026-07-30 12:01:36,125 [INFO]     Selected 37 features at threshold 0.6
+2026-07-30 12:01:36,126 [INFO]   Stability selection took 20.8s
+2026-07-30 12:01:36,126 [INFO]   Selected 37 features (in original 240 space)
+2026-07-30 12:01:36,126 [INFO]   Inner CV for LinearSVM on 37 features...
+2026-07-30 12:01:36,154 [INFO]     C=0.001: mean PR-AUC=0.1738 ± 0.1367 (2 folds)
+2026-07-30 12:01:36,190 [INFO]     C=0.01: mean PR-AUC=0.1611 ± 0.1347 (2 folds)
+2026-07-30 12:01:36,242 [INFO]     C=0.1: mean PR-AUC=0.1714 ± 0.1345 (2 folds)
+2026-07-30 12:01:36,294 [INFO]     C=1: mean PR-AUC=0.1998 ± 0.1197 (2 folds)
+2026-07-30 12:01:36,359 [INFO]     C=10: mean PR-AUC=0.2363 ± 0.0888 (2 folds)
+2026-07-30 12:01:36,360 [INFO]   Inner CV took 0.2s, best C=10
+2026-07-30 12:01:36,360 [INFO]   Training final LinearSVM on train+val, evaluating on test...
+2026-07-30 12:01:36,426 [INFO]   Test PR-AUC=0.4454, F1=0.6134, ROC-AUC=0.6124
+2026-07-30 12:01:36,426 [INFO]   Loc: median=2.0, p90=79.5, hit_50=0.80
+2026-07-30 12:01:36,428 [INFO] 
+============================================================
+2026-07-30 12:01:36,428 [INFO] REPEAT 8/10 (seed=207)
+2026-07-30 12:01:36,428 [INFO] ============================================================
+2026-07-30 12:01:36,429 [INFO]   Train+Val: 31 passes (pos=3)
+2026-07-30 12:01:36,429 [INFO]   Test: 7 passes (pos=6)
+2026-07-30 12:01:36,429 [INFO]   Test passes: ['20131121_2', '20140502_1', '20150507_1', '20150522_1', '20151001_1', '20151008_1', '20151015_1']
+2026-07-30 12:01:36,439 [INFO]   TV shape: (1112, 240), Test shape: (253, 240)
+2026-07-30 12:01:36,440 [INFO]   Pre-filter: removed 0/240 features with variance < 1e-10
+2026-07-30 12:01:36,599 [INFO]   Pre-filter: removed 138 features by correlation > 0.95
+2026-07-30 12:01:36,601 [INFO]   Pre-filter complete: 124/240 features kept
+2026-07-30 12:01:36,601 [INFO]   After pre-filter: 124 features
+2026-07-30 12:01:36,601 [INFO]   Starting stability selection (100 bootstraps)...
+2026-07-30 12:01:43,404 [INFO]     Bootstrap 20/100 complete
+2026-07-30 12:01:50,675 [INFO]     Bootstrap 40/100 complete
+2026-07-30 12:01:58,103 [INFO]     Bootstrap 60/100 complete
+2026-07-30 12:02:05,589 [INFO]     Bootstrap 80/100 complete
+2026-07-30 12:02:12,832 [INFO]     Bootstrap 100/100 complete
+2026-07-30 12:02:12,832 [INFO]     Best C (by OOB PR-AUC): 1.0 (avg OOB PR-AUC=0.6018)
+2026-07-30 12:02:12,832 [INFO]       C=0.01: avg OOB PR-AUC=0.2387, n_features_selected@0.6=5
+2026-07-30 12:02:12,832 [INFO]       C=0.1: avg OOB PR-AUC=0.4201, n_features_selected@0.6=18
+2026-07-30 12:02:12,832 [INFO]       C=1.0: avg OOB PR-AUC=0.6018, n_features_selected@0.6=36
+2026-07-30 12:02:12,832 [INFO]     Selected 36 features at threshold 0.6
+2026-07-30 12:02:12,833 [INFO]   Stability selection took 36.2s
+2026-07-30 12:02:12,833 [INFO]   Selected 36 features (in original 240 space)
+2026-07-30 12:02:12,833 [INFO]   Inner CV for LinearSVM on 36 features...
+2026-07-30 12:02:12,863 [INFO]     C=0.001: mean PR-AUC=0.1536 ± 0.0849 (2 folds)
+2026-07-30 12:02:12,900 [INFO]     C=0.01: mean PR-AUC=0.1360 ± 0.0790 (2 folds)
+2026-07-30 12:02:12,937 [INFO]     C=0.1: mean PR-AUC=0.1188 ± 0.0580 (2 folds)
+2026-07-30 12:02:12,978 [INFO]     C=1: mean PR-AUC=0.1139 ± 0.0326 (2 folds)
+2026-07-30 12:02:13,038 [INFO]     C=10: mean PR-AUC=0.1376 ± 0.0050 (2 folds)
+2026-07-30 12:02:13,039 [INFO]   Inner CV took 0.2s, best C=0.001
+2026-07-30 12:02:13,039 [INFO]   Training final LinearSVM on train+val, evaluating on test...
+2026-07-30 12:02:13,063 [INFO]   Test PR-AUC=0.4873, F1=0.7225, ROC-AUC=0.5573
+2026-07-30 12:02:13,063 [INFO]   Loc: median=0.0, p90=70.60000000000001, hit_50=0.86
+2026-07-30 12:02:13,065 [INFO] 
+============================================================
+2026-07-30 12:02:13,065 [INFO] REPEAT 9/10 (seed=208)
+2026-07-30 12:02:13,065 [INFO] ============================================================
+2026-07-30 12:02:13,065 [INFO]   Train+Val: 31 passes (pos=3)
+2026-07-30 12:02:13,066 [INFO]   Test: 7 passes (pos=6)
+2026-07-30 12:02:13,066 [INFO]   Test passes: ['20140411_1', '20140502_1', '20140530_1', '20140613_3', '20150507_1', '20150611_1', '20151015_1']
+2026-07-30 12:02:13,071 [INFO]   TV shape: (1113, 240), Test shape: (252, 240)
+2026-07-30 12:02:13,072 [INFO]   Pre-filter: removed 0/240 features with variance < 1e-10
+2026-07-30 12:02:13,211 [INFO]   Pre-filter: removed 117 features by correlation > 0.95
+2026-07-30 12:02:13,211 [INFO]   Pre-filter complete: 138/240 features kept
+2026-07-30 12:02:13,211 [INFO]   After pre-filter: 138 features
+2026-07-30 12:02:13,211 [INFO]   Starting stability selection (100 bootstraps)...
+2026-07-30 12:02:16,371 [INFO]     Bootstrap 20/100 complete
+2026-07-30 12:02:19,572 [INFO]     Bootstrap 40/100 complete
+2026-07-30 12:02:23,012 [INFO]     Bootstrap 60/100 complete
+2026-07-30 12:02:26,542 [INFO]     Bootstrap 80/100 complete
+2026-07-30 12:02:30,577 [INFO]     Bootstrap 100/100 complete
+2026-07-30 12:02:30,577 [INFO]     Best C (by OOB PR-AUC): 1.0 (avg OOB PR-AUC=0.2125)
+2026-07-30 12:02:30,578 [INFO]       C=0.01: avg OOB PR-AUC=0.0738, n_features_selected@0.6=3
+2026-07-30 12:02:30,578 [INFO]       C=0.1: avg OOB PR-AUC=0.1338, n_features_selected@0.6=17
+2026-07-30 12:02:30,578 [INFO]       C=1.0: avg OOB PR-AUC=0.2125, n_features_selected@0.6=42
+2026-07-30 12:02:30,578 [INFO]     Selected 42 features at threshold 0.6
+2026-07-30 12:02:30,578 [INFO]   Stability selection took 17.4s
+2026-07-30 12:02:30,578 [INFO]   Selected 42 features (in original 240 space)
+2026-07-30 12:02:30,578 [INFO]   Inner CV for LinearSVM on 42 features...
+2026-07-30 12:02:30,607 [INFO]     C=0.001: mean PR-AUC=0.0853 ± 0.0132 (2 folds)
+2026-07-30 12:02:30,637 [INFO]     C=0.01: mean PR-AUC=0.1020 ± 0.0261 (2 folds)
+2026-07-30 12:02:30,680 [INFO]     C=0.1: mean PR-AUC=0.0912 ± 0.0282 (2 folds)
+2026-07-30 12:02:30,733 [INFO]     C=1: mean PR-AUC=0.0815 ± 0.0236 (2 folds)
+2026-07-30 12:02:30,801 [INFO]     C=10: mean PR-AUC=0.0828 ± 0.0295 (2 folds)
+2026-07-30 12:02:30,801 [INFO]   Inner CV took 0.2s, best C=0.01
+2026-07-30 12:02:30,802 [INFO]   Training final LinearSVM on train+val, evaluating on test...
+2026-07-30 12:02:30,827 [INFO]   Test PR-AUC=0.4702, F1=0.6068, ROC-AUC=0.5434
+2026-07-30 12:02:30,827 [INFO]   Loc: median=5.0, p90=84.49999999999996, hit_50=0.74
+2026-07-30 12:02:30,830 [INFO] 
+============================================================
+2026-07-30 12:02:30,830 [INFO] REPEAT 10/10 (seed=209)
+2026-07-30 12:02:30,830 [INFO] ============================================================
+2026-07-30 12:02:30,830 [INFO]   Train+Val: 31 passes (pos=3)
+2026-07-30 12:02:30,830 [INFO]   Test: 7 passes (pos=6)
+2026-07-30 12:02:30,831 [INFO]   Test passes: ['20150507_1', '20150522_1', '20150611_1', '20151001_1', '20151008_1', '20151015_1', '20160505_3']
+2026-07-30 12:02:30,836 [INFO]   TV shape: (1122, 240), Test shape: (243, 240)
+2026-07-30 12:02:30,837 [INFO]   Pre-filter: removed 0/240 features with variance < 1e-10
+2026-07-30 12:02:30,991 [INFO]   Pre-filter: removed 147 features by correlation > 0.95
+2026-07-30 12:02:30,991 [INFO]   Pre-filter complete: 123/240 features kept
+2026-07-30 12:02:30,992 [INFO]   After pre-filter: 123 features
+2026-07-30 12:02:30,992 [INFO]   Starting stability selection (100 bootstraps)...
+2026-07-30 12:02:36,616 [INFO]     Bootstrap 20/100 complete
+2026-07-30 12:02:41,893 [INFO]     Bootstrap 40/100 complete
+2026-07-30 12:02:47,081 [INFO]     Bootstrap 60/100 complete
+2026-07-30 12:02:52,523 [INFO]     Bootstrap 80/100 complete
+2026-07-30 12:02:58,722 [INFO]     Bootstrap 100/100 complete
+2026-07-30 12:02:58,722 [INFO]     Best C (by OOB PR-AUC): 1.0 (avg OOB PR-AUC=0.5345)
+2026-07-30 12:02:58,722 [INFO]       C=0.01: avg OOB PR-AUC=0.3598, n_features_selected@0.6=5
+2026-07-30 12:02:58,723 [INFO]       C=0.1: avg OOB PR-AUC=0.4038, n_features_selected@0.6=18
+2026-07-30 12:02:58,723 [INFO]       C=1.0: avg OOB PR-AUC=0.5345, n_features_selected@0.6=34
+2026-07-30 12:02:58,723 [INFO]     Selected 34 features at threshold 0.6
+2026-07-30 12:02:58,723 [INFO]   Stability selection took 27.7s
+2026-07-30 12:02:58,723 [INFO]   Selected 34 features (in original 240 space)
+2026-07-30 12:02:58,723 [INFO]   Inner CV for LinearSVM on 34 features...
+2026-07-30 12:02:58,724 [WARNING]     C=0.001: NO successful folds!
+2026-07-30 12:02:58,724 [WARNING]     C=0.01: NO successful folds!
+2026-07-30 12:02:58,725 [WARNING]     C=0.1: NO successful folds!
+2026-07-30 12:02:58,726 [WARNING]     C=1: NO successful folds!
+2026-07-30 12:02:58,726 [WARNING]     C=10: NO successful folds!
+2026-07-30 12:02:58,726 [WARNING]     No valid C found, using C=1.0
+2026-07-30 12:02:58,726 [INFO]   Inner CV took 0.0s, best C=1.0
+2026-07-30 12:02:58,726 [INFO]   Training final LinearSVM on train+val, evaluating on test...
+2026-07-30 12:02:58,759 [INFO]   Test PR-AUC=0.4775, F1=0.6731, ROC-AUC=0.5222
+2026-07-30 12:02:58,759 [INFO]   Loc: median=0.0, p90=79.7, hit_50=0.71
+2026-07-30 12:02:58,761 [INFO] 
+======================================================================
+2026-07-30 12:02:58,761 [INFO] COMPLETED: 9/10 repeats successful
+2026-07-30 12:02:58,761 [INFO] FAILED: 1 repeats
+2026-07-30 12:02:58,761 [INFO]   Repeat 2 (seed 201): final training failed: Only one class present in y_true. ROC AUC score is not defined in that case.
+2026-07-30 12:02:58,762 [INFO] Total time: 221.4s (3.7 min)
+2026-07-30 12:02:59,672 [INFO] 
+  Comparison vs baseline LR (240d):
+2026-07-30 12:02:59,672 [INFO]     Baseline LR: PR-AUC = 0.4232 ± 0.1436
+2026-07-30 12:02:59,672 [INFO]     Stability SS: PR-AUC = 0.3323 ± 0.1439
+2026-07-30 12:02:59,672 [INFO]     Δ = -0.0910
+2026-07-30 12:02:59,680 [INFO]   Report saved to D:\RAILWAY\workspace\region2\experiments\reports\stability_selection_linearSVM_report.json
+2026-07-30 12:02:59,697 [INFO]   CV data saved to D:\RAILWAY\workspace\region2\experiments\data\cv_random_repeats_feature_select.json
+2026-07-30 12:02:59,698 [INFO]   Feature list saved to D:\RAILWAY\workspace\region2\experiments\features\selected_feature_list.txt
+2026-07-30 12:02:59,698 [INFO]   Best repeat: 8 (seed=207), PR-AUC=0.4873
+2026-07-30 12:02:59,722 [INFO]   Best model saved to D:\RAILWAY\workspace\region2\experiments\models\linearSVM_selected_features.joblib
+2026-07-30 12:03:00,604 [INFO]   Plot saved: D:\RAILWAY\workspace\region2\experiments\plots\feature_selection_frequency.png
+2026-07-30 12:03:00,767 [INFO]   Plot saved: D:\RAILWAY\workspace\region2\experiments\plots\pr_curve_linearSVM_selected.png
+2026-07-30 12:03:01,085 [INFO] 
+======================================================================
+2026-07-30 12:03:01,085 [INFO] DONE — 9/10 repeats, 221s total
+2026-07-30 12:03:01,086 [INFO]   PR-AUC: 0.3323 ± 0.1439 [0.1287–0.4873]
+2026-07-30 12:03:01,086 [INFO]   Best F1: 0.4812 ± 0.1801
+2026-07-30 12:03:01,086 [INFO]   ROC-AUC: 0.5519909002919168
+2026-07-30 12:03:01,086 [INFO]   Loc median error: 17.5
+2026-07-30 12:03:01,086 [INFO]   Consistently selected features: 42
+2026-07-30 12:03:01,086 [INFO]   Top 10 features: ['x_envelope_rms_std', 'y_dwt_level1_energy_std', 'y_kurtosis_std', 'y_skewness_std', 'y_psd_50-200Hz_std', 'z_envelope_rms_std', 'y_rms_std', 'z_dwt_level2_energy_std', 'z_rms_mean', 'x_dwt_level1_energy_std']
+2026-07-30 12:03:01,086 [INFO]   Δ vs baseline LR (240d): -0.0910

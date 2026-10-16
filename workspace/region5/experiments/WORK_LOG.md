@@ -1,7 +1,7 @@
 # 工作记录（Chronological Log）
 
 > 记录本项目所有已完成的工作与关键决策，按时间倒序。每条含"做了什么 / 结论 / 影响"。
-> 详细实验数据见 `EXPERIMENT_LOG.md`，严格性评审见 `RIGOR_REVIEW.md`，顶层指令见 `../../CLAUDE.md`。
+> 详细实验数据见 `EXPERIMENT_LOG.md`，严格性评审见 `RIGOR_REVIEW.md`，踩坑复盘见 `PITFALLS.md`，顶层指令见 `../../CLAUDE.md`。
 
 ---
 

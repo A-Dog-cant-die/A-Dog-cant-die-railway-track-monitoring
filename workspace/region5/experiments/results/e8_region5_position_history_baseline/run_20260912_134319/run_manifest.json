@@ -1,0 +1,57 @@
+{
+  "status": "completed",
+  "run_id": "run_20260912_134319",
+  "started_utc": "2026-09-12T05:43:19.456591+00:00",
+  "protocol": "Region 5 2014->2015 position-history baseline; position key round(center_pos, 1); seen positions use 2014 positive proportion; unseen positions use global 2014 positive proportion",
+  "no_training": true,
+  "development_boundary": "2015 was used in prior method development and diagnostic selection; this split is not a pristine confirmation set",
+  "input_files": {
+    "features": "D:\\RAILWAY\\workspace\\region5\\data_processed\\features_region5_cochlear_v3.parquet",
+    "labels": "D:\\RAILWAY\\workspace\\region5\\data_processed\\labels_strict60_region5.csv",
+    "reference_predictions": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_132311\\predictions\\seed_42.csv",
+    "reference_manifest": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_132311\\run_manifest.json",
+    "reference_summary": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_132311\\summary.json"
+  },
+  "output_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_position_history_baseline\\run_20260912_134319",
+  "software_versions": {
+    "python": "3.9.21",
+    "numpy": "1.26.0",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "xgboost": "2.0.3"
+  },
+  "git": {
+    "head": "fd918427d0998242f6e69cccfac4c6d025ed8f07",
+    "status_short": "M region5/src/noise_module.py\n?? region5/src/audit_cross_year_ap_aggregation.py\n?? region5/src/audit_region5_label_consistency.py\n?? region5/src/audit_region5_position_history_baseline.py\n?? region5/src/audit_region5_strict60_task_definition.py\n?? region5/src/eval_noise_region5_cross_year.py\n?? region5/src/eval_noise_region5_lopo.py\n?? region5/src/eval_noise_region5_pass_only.py\n?? region5/src/eval_noise_region5_pretransform_only.py\n?? region5/src/eval_noise_region5_raw_plus_pass_relative.py\n?? region5/src/eval_noise_region5_raw_relative_seed_stability.py\n?? region5/src/eval_noise_single_fold.py\n?? region5/src/test_noise_normalizer_isolation.py"
+  },
+  "input_sha256_before": {
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "reference_predictions": "9b5fed99f190fc562a9ad5a0efd837c48e790c2ca309a583ac6be7b37fd1279d",
+    "reference_manifest": "320a5fc75b7ca3a6f34edba6617e20cc743c09408fd4ac4996314d1fb1aace05",
+    "reference_summary": "90816a94f7cc01b20dcede2d814a096e4cd359286117c8536398b990d53b9f13"
+  },
+  "code_sha256": {
+    "audit_region5_position_history_baseline.py": "509d110f0f1a530993eb9e407fa9a1d321e7b34ab446c6ccb397e9e1c52e651e",
+    "eval_noise_single_fold.py": "1f2a83e976d98f1099dac5331e04e73a75d365cdbf6bfb13d866bb92b6f6cbe0",
+    "eval_noise_module.py": "1cf598cddc0b396190602ea67d4a9bfa1018932659c0203643c143da82f137a1",
+    "noise_module.py": "21cf4fe83abf39fa552e26756977db83550fb7307dd31c0c18a3605cdd5819db"
+  },
+  "finished_utc": "2026-09-12T05:43:26.792456+00:00",
+  "elapsed_seconds": 7.336864471435547,
+  "input_sha256_after": {
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "reference_predictions": "9b5fed99f190fc562a9ad5a0efd837c48e790c2ca309a583ac6be7b37fd1279d",
+    "reference_manifest": "320a5fc75b7ca3a6f34edba6617e20cc743c09408fd4ac4996314d1fb1aace05",
+    "reference_summary": "90816a94f7cc01b20dcede2d814a096e4cd359286117c8536398b990d53b9f13"
+  },
+  "outputs": {
+    "prediction_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_position_history_baseline\\run_20260912_134319\\position_history_baseline_predictions.csv",
+    "summary_json": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_position_history_baseline\\run_20260912_134319\\summary.json",
+    "coverage_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_position_history_baseline\\run_20260912_134319\\position_coverage.csv",
+    "ranking_diagnostics_csv": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_position_history_baseline\\run_20260912_134319\\ranking_diagnostics.csv",
+    "report_markdown": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_position_history_baseline\\run_20260912_134319\\POSITION_HISTORY_BASELINE_REPORT_CN.md",
+    "run_log": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_position_history_baseline\\run_20260912_134319\\run.log"
+  }
+}

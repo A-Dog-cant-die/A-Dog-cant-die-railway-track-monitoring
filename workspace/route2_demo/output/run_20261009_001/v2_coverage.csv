@@ -1,0 +1,7 @@
+﻿version,unit_id,direction,record_count,start,end,lo_m,hi_m,target_windows_before_bin_matching,target_windows,target_passes,paired_passes,target_bins,pre_dates,post_dates,eligible,reason,uncertain_mapping_records,excluded_contaminated_target_windows,event_ids
+v2,C01,1,17,2014-06-12,2014-09-18,902.2057575757588,2828.53696969697,2539,2539,37,37,9,4,3,True,available,0,801,E031;E037;E041;E043;E045;E048;E051;E052;E053;E055;E057;E063;E064;E066;E079;E080;E081
+v2,C01,2,17,2014-06-12,2014-09-18,902.2057575757588,2828.53696969697,2992,2992,46,46,9,6,4,True,available,0,677,E031;E037;E041;E043;E045;E048;E051;E052;E053;E055;E057;E063;E064;E066;E079;E080;E081
+v2,C02,1,1,2015-06-08,2015-06-12,902.2057575757588,2828.53696969697,3288,0,0,0,0,0,0,False,no_common_target_bins,0,0,E104
+v2,C02,2,1,2015-06-08,2015-06-12,902.2057575757588,2828.53696969697,3067,0,0,0,0,0,0,False,no_common_target_bins,0,0,E104
+v2,C03,1,4,2015-09-08,2015-10-09,902.2057575757588,2828.53696969697,1466,0,0,0,0,0,0,False,no_common_target_bins,0,0,E143;E149;E150;E152
+v2,C03,2,4,2015-09-08,2015-10-09,902.2057575757588,2828.53696969697,1464,0,0,0,0,0,0,False,no_common_target_bins,0,0,E143;E149;E150;E152

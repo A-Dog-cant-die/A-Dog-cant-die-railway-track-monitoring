@@ -1,0 +1,10 @@
+{
+  "status": "repaired_before_report_acceptance",
+  "failure": "Initial report finalizer used the Windows locale default to decode a UTF-8 JSON source receipt. Chinese source-path text was misdecoded and its read-only SHA recheck stopped with FileNotFoundError.",
+  "evidence": "finalize_run.log",
+  "repair": "All JSON receipt reads in the report finalizer explicitly specify encoding=utf-8. The raw sources, frozen extraction protocol, feature matrices, saved scores and model remain unchanged.",
+  "retry_evidence": ["finalize_retry01.log", "finalize_retry02.log"],
+  "additional_model_fit_calls": 0,
+  "affected_model_predictions": 0,
+  "report_schema_followup": "Retained the old v7 waveform-copy status under an explicitly prior-prefixed column, and added the current v12 checked status. This avoids treating the old not-checked flag as current evidence."
+}

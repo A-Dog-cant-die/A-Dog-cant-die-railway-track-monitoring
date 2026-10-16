@@ -1,0 +1,105 @@
+{
+  "experiment": "cwt_vs_cochlear_vs_tf_complete",
+  "n_samples": 112888,
+  "n_folds": 25,
+  "classifier": "XGBoost (n=300, depth=6, lr=0.1)",
+  "validation": "LOPO 25-fold",
+  "results": {
+    "CWT-Morlet": {
+      "dim": 252,
+      "pr_mean": 0.88179,
+      "pr_std": 0.15081,
+      "roc_mean": 0.85971,
+      "n_folds": 25,
+      "time_s": 379.0
+    },
+    "STFT-mel": {
+      "dim": 192,
+      "pr_mean": 0.91152,
+      "pr_std": 0.10558,
+      "roc_mean": 0.90283,
+      "n_folds": 25,
+      "time_s": 285.7
+    },
+    "MFCC": {
+      "dim": 165,
+      "pr_mean": 0.88373,
+      "pr_std": 0.08522,
+      "roc_mean": 0.86644,
+      "n_folds": 25,
+      "time_s": 225.9
+    },
+    "DWT": {
+      "dim": 63,
+      "pr_mean": 0.8683,
+      "pr_std": 0.11388,
+      "roc_mean": 0.84892,
+      "n_folds": 25,
+      "time_s": 107.4
+    },
+    "STFT+MFCC+DWT": {
+      "dim": 420,
+      "pr_mean": 0.91297,
+      "pr_std": 0.10255,
+      "roc_mean": 0.90191,
+      "n_folds": 25,
+      "time_s": 676.7
+    },
+    "STFT+MFCC+DWT+CWT": {
+      "dim": 672,
+      "pr_mean": 0.92677,
+      "pr_std": 0.10228,
+      "roc_mean": 0.92178,
+      "n_folds": 25,
+      "time_s": 1163.8
+    },
+    "Cochlear-846d": {
+      "dim": 846,
+      "pr_mean": 0.92898,
+      "pr_std": 0.10325,
+      "roc_mean": 0.91952,
+      "n_folds": 25,
+      "time_s": 1362.5
+    },
+    "Cochlear+TF": {
+      "dim": 1266,
+      "pr_mean": 0.93636,
+      "pr_std": 0.09703,
+      "roc_mean": 0.92719,
+      "n_folds": 25,
+      "time_s": 2106.8
+    },
+    "Cochlear+TF+CWT": {
+      "dim": 1518,
+      "pr_mean": 0.93613,
+      "pr_std": 0.1103,
+      "roc_mean": 0.93559,
+      "n_folds": 25,
+      "time_s": 2702.3
+    },
+    "CWT-x-only": {
+      "dim": 84,
+      "pr_mean": 0.78002,
+      "pr_std": 0.1337,
+      "roc_mean": 0.75559,
+      "n_folds": 25,
+      "time_s": 135.9
+    },
+    "CWT-y-only": {
+      "dim": 84,
+      "pr_mean": 0.73844,
+      "pr_std": 0.13643,
+      "roc_mean": 0.70294,
+      "n_folds": 25,
+      "time_s": 121.0
+    },
+    "CWT-z-only": {
+      "dim": 84,
+      "pr_mean": 0.86519,
+      "pr_std": 0.15388,
+      "roc_mean": 0.84991,
+      "n_folds": 25,
+      "time_s": 130.9
+    }
+  }
+}

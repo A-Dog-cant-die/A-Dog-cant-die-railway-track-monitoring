@@ -1,0 +1,32 @@
+{
+  "covariates_used": [
+    "date_ordinal",
+    "avg_gps_points",
+    "n_windows",
+    "position_range",
+    "center_pos"
+  ],
+  "covariates_available": [
+    "date_ordinal",
+    "avg_gps_points",
+    "n_windows",
+    "position_range",
+    "center_pos",
+    "center_pos (window-level)"
+  ],
+  "covariates_unavailable": [
+    "pass_mean_speed (no GPS timestamp data)"
+  ],
+  "regression_model": "Ridge",
+  "alpha_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "alpha_selection_method": "GroupKFold on pass_id (inner CV)",
+  "mean_alpha_selected": 9.543386363636364,
+  "mean_r2_train": 0.19495958357428475,
+  "features_with_r2_gt_05": 0,
+  "total_features": 240
+}

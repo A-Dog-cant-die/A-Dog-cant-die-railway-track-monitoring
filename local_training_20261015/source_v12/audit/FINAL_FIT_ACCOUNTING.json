@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "utc": "2026-10-15T06:15:24.784834+00:00",
+  "total_receipts": 329,
+  "total_fit_calls": 1704,
+  "status_counts": {
+    "reused": 26,
+    "success": 303
+  },
+  "fit_kinds": {
+    "TrainingNumericalPreprocessor": 843,
+    "PairLogisticSplitLBFGSB": 788,
+    "GroupPairLogistic": 37,
+    "ShrinkageLDA": 18,
+    "TrainingPCA": 18
+  },
+  "scopes": [
+    {
+      "scope": "superseded_protocol_engineering_pilots",
+      "trials": 3,
+      "fit_calls": 6,
+      "status_counts": {
+        "success": 3
+      },
+      "fit_kinds": {
+        "TrainingNumericalPreprocessor": 3,
+        "PairLogisticSplitLBFGSB": 2,
+        "GroupPairLogistic": 1
+      }
+    },
+    {
+      "scope": "active_round1",
+      "trials": 252,
+      "fit_calls": 474,
+      "status_counts": {
+        "reused": 24,
+        "success": 228
+      },
+      "fit_kinds": {
+        "TrainingNumericalPreprocessor": 228,
+        "PairLogisticSplitLBFGSB": 174,
+        "ShrinkageLDA": 18,
+        "TrainingPCA": 18,
+        "GroupPairLogistic": 36
+      }
+    },
+    {
+      "scope": "active_round2",
+      "trials": 72,
+      "fit_calls": 1220,
+      "status_counts": {
+        "success": 70,
+        "reused": 2
+      },
+      "fit_kinds": {
+        "TrainingNumericalPreprocessor": 610,
+        "PairLogisticSplitLBFGSB": 610
+      }
+    },
+    {
+      "scope": "final_reproduction",
+      "trials": 2,
+      "fit_calls": 4,
+      "status_counts": {
+        "success": 2
+      },
+      "fit_kinds": {
+        "TrainingNumericalPreprocessor": 2,
+        "PairLogisticSplitLBFGSB": 2
+      }
+    }
+  ],
+  "registered_active_grids_complete": true,
+  "superseded_initial_protocol": {
+    "status": "superseded_before_formal_execution",
+    "planned_cells": 252,
+    "pilot_concept_cells_exercised": 3,
+    "remaining_concept_cells_superseded": 249,
+    "actual_pilot_receipt_ids": [
+      "P07_PARALLEL_b010_r3",
+      "P12_PARALLEL_b025_r1",
+      "PILOT_BASELINE_FRESH"
+    ],
+    "note": "Fresh-baseline pilot uses a new PILOT_BASELINE_FRESH identifier, not the original P00 cell identifier; superseded entries are not active incomplete experiments."
+  },
+  "independent_same_task_confirmation_fits": 0,
+  "synthetic_optimizer_fits": 0,
+  "audit_optimizer_fits": 0,
+  "resource_limit": 1800,
+  "budget_passed": true,
+  "ledger_sha256": "ce5c012b15afe9a5982583a0310b27bc52dcab7fd6d7e136c4036883f1d9b459",
+  "script_sha256": "c49662f3accd3e0545dc00f3f6088f48a22a8df65c4872fd71f2a6ce9c671df9"
+}

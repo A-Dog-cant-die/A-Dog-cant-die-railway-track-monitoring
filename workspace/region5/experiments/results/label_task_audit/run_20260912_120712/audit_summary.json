@@ -1,0 +1,297 @@
+{
+  "status": "completed",
+  "audit_time_utc": "2026-09-12T04:07:22.734182+00:00",
+  "input_sha256_before": {
+    "features_region5_cochlear_v3.parquet": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels_strict60_region5.csv": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "windows_region5.parquet": "f8a5f06802a0d6b8b3a507159319f49f3afe9d569ae8e777a12fd120363a5ec1",
+    "maintenance_event_spatial_candidates_all.csv": "dae8ea5e5a0b2fcf9d95df33c2accb73e52594263fea163ec6af0a5244b43c5d",
+    "repro_pipeline_region5.py": "f97374d98402543f8e74a56e31c974f0b67b3994e976f3798fddc9eee9b70047",
+    "eval_noise_module.py": "1cf598cddc0b396190602ea67d4a9bfa1018932659c0203643c143da82f137a1",
+    "build_labels_v2.py": "b953181af60a8ec26fa808e9abaad91fdc9380f821e0f61f112da7cfbdc02cbc"
+  },
+  "input_sha256_after": {
+    "features_region5_cochlear_v3.parquet": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels_strict60_region5.csv": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "windows_region5.parquet": "f8a5f06802a0d6b8b3a507159319f49f3afe9d569ae8e777a12fd120363a5ec1",
+    "maintenance_event_spatial_candidates_all.csv": "dae8ea5e5a0b2fcf9d95df33c2accb73e52594263fea163ec6af0a5244b43c5d",
+    "repro_pipeline_region5.py": "f97374d98402543f8e74a56e31c974f0b67b3994e976f3798fddc9eee9b70047",
+    "eval_noise_module.py": "1cf598cddc0b396190602ea67d4a9bfa1018932659c0203643c143da82f137a1",
+    "build_labels_v2.py": "b953181af60a8ec26fa808e9abaad91fdc9380f821e0f61f112da7cfbdc02cbc"
+  },
+  "source_protocol_checks": {
+    "time_window_days_60_constant": true,
+    "spatial_tolerance_75m_constant": true,
+    "absolute_date_difference_used": true,
+    "spatial_window_overlap_used": true,
+    "duplicate_key_drop_keeps_first": true,
+    "evaluation_matches_tamping_type": true,
+    "evaluation_uses_rounded_pass_position_key": true,
+    "evaluation_does_not_recompute_dates": true
+  },
+  "label_file_shape": [
+    36258,
+    6
+  ],
+  "tamping_label_row_count": 30449,
+  "tamping_event_id_count_in_frozen_labels": 10,
+  "feature_row_count": 112888,
+  "feature_unique_key_count": 112888,
+  "positive_window_count": 30449,
+  "positive_window_count_by_year": {
+    "2014": 16110,
+    "2015": 14339
+  },
+  "frozen_label_signed_days": {
+    "min": -59,
+    "max": 60,
+    "same_day_count": 0,
+    "maintenance_after_pass_count": 14919,
+    "maintenance_before_pass_count": 15530
+  },
+  "temporal_summary": [
+    {
+      "basis": "frozen_tamping_label",
+      "year": "all",
+      "temporal_category": "maintenance_after_pass",
+      "window_count": 14919,
+      "positive_window_count": 30449
+    },
+    {
+      "basis": "frozen_tamping_label",
+      "year": "all",
+      "temporal_category": "same_day",
+      "window_count": 0,
+      "positive_window_count": 30449
+    },
+    {
+      "basis": "frozen_tamping_label",
+      "year": "all",
+      "temporal_category": "maintenance_before_pass",
+      "window_count": 15530,
+      "positive_window_count": 30449
+    },
+    {
+      "basis": "frozen_tamping_label",
+      "year": "2014",
+      "temporal_category": "maintenance_after_pass",
+      "window_count": 5518,
+      "positive_window_count": 16110
+    },
+    {
+      "basis": "frozen_tamping_label",
+      "year": "2014",
+      "temporal_category": "same_day",
+      "window_count": 0,
+      "positive_window_count": 16110
+    },
+    {
+      "basis": "frozen_tamping_label",
+      "year": "2014",
+      "temporal_category": "maintenance_before_pass",
+      "window_count": 10592,
+      "positive_window_count": 16110
+    },
+    {
+      "basis": "frozen_tamping_label",
+      "year": "2015",
+      "temporal_category": "maintenance_after_pass",
+      "window_count": 9401,
+      "positive_window_count": 14339
+    },
+    {
+      "basis": "frozen_tamping_label",
+      "year": "2015",
+      "temporal_category": "same_day",
+      "window_count": 0,
+      "positive_window_count": 14339
+    },
+    {
+      "basis": "frozen_tamping_label",
+      "year": "2015",
+      "temporal_category": "maintenance_before_pass",
+      "window_count": 4938,
+      "positive_window_count": 14339
+    },
+    {
+      "basis": "all_reconstructed_tamping_matches",
+      "year": "all",
+      "temporal_category": "maintenance_after_pass",
+      "positive_window_count": 30449,
+      "window_count_with_category": 23340,
+      "multi_record_positive_window_count": 22262
+    },
+    {
+      "basis": "all_reconstructed_tamping_matches",
+      "year": "all",
+      "temporal_category": "same_day",
+      "positive_window_count": 30449,
+      "window_count_with_category": 0,
+      "multi_record_positive_window_count": 22262
+    },
+    {
+      "basis": "all_reconstructed_tamping_matches",
+      "year": "all",
+      "temporal_category": "maintenance_before_pass",
+      "positive_window_count": 30449,
+      "window_count_with_category": 15530,
+      "multi_record_positive_window_count": 22262
+    },
+    {
+      "basis": "all_reconstructed_tamping_matches",
+      "year": "all",
+      "temporal_category": "maintenance_after_pass+maintenance_before_pass",
+      "positive_window_count": 30449,
+      "window_count_with_category": 0,
+      "multi_record_positive_window_count": 22262
+    },
+    {
+      "basis": "all_reconstructed_tamping_matches",
+      "year": "2014",
+      "temporal_category": "maintenance_after_pass",
+      "positive_window_count": 16110,
+      "window_count_with_category": 11424,
+      "multi_record_positive_window_count": 15738
+    },
+    {
+      "basis": "all_reconstructed_tamping_matches",
+      "year": "2014",
+      "temporal_category": "same_day",
+      "positive_window_count": 16110,
+      "window_count_with_category": 0,
+      "multi_record_positive_window_count": 15738
+    },
+    {
+      "basis": "all_reconstructed_tamping_matches",
+      "year": "2014",
+      "temporal_category": "maintenance_before_pass",
+      "positive_window_count": 16110,
+      "window_count_with_category": 10592,
+      "multi_record_positive_window_count": 15738
+    },
+    {
+      "basis": "all_reconstructed_tamping_matches",
+      "year": "2014",
+      "temporal_category": "maintenance_after_pass+maintenance_before_pass",
+      "positive_window_count": 16110,
+      "window_count_with_category": 0,
+      "multi_record_positive_window_count": 15738
+    },
+    {
+      "basis": "all_reconstructed_tamping_matches",
+      "year": "2015",
+      "temporal_category": "maintenance_after_pass",
+      "positive_window_count": 14339,
+      "window_count_with_category": 11916,
+      "multi_record_positive_window_count": 6524
+    },
+    {
+      "basis": "all_reconstructed_tamping_matches",
+      "year": "2015",
+      "temporal_category": "same_day",
+      "positive_window_count": 14339,
+      "window_count_with_category": 0,
+      "multi_record_positive_window_count": 6524
+    },
+    {
+      "basis": "all_reconstructed_tamping_matches",
+      "year": "2015",
+      "temporal_category": "maintenance_before_pass",
+      "positive_window_count": 14339,
+      "window_count_with_category": 4938,
+      "multi_record_positive_window_count": 6524
+    },
+    {
+      "basis": "all_reconstructed_tamping_matches",
+      "year": "2015",
+      "temporal_category": "maintenance_after_pass+maintenance_before_pass",
+      "positive_window_count": 14339,
+      "window_count_with_category": 0,
+      "multi_record_positive_window_count": 6524
+    }
+  ],
+  "event_overlap": {
+    "all_reconstructed_match_rows": 224187,
+    "all_matched_window_count": 36258,
+    "all_windows_with_multiple_event_matches": 26957,
+    "positive_windows_with_multiple_event_matches": 22262,
+    "positive_windows_with_multiple_tamping_matches": 22262,
+    "max_event_matches_per_positive_window": 24,
+    "max_tamping_matches_per_positive_window": 24,
+    "frozen_positive_rows": 30449,
+    "frozen_positive_duplicate_keys": 0,
+    "frozen_generator_keeps_first_match": true,
+    "frozen_positive_event_ids": {
+      "2014_count": 8,
+      "2015_count": 2,
+      "intersection_count": 0,
+      "2014_ids": [
+        "E017",
+        "E021",
+        "E031",
+        "E051",
+        "E057",
+        "E066",
+        "E079",
+        "E081"
+      ],
+      "2015_ids": [
+        "E104",
+        "E143"
+      ]
+    }
+  },
+  "year_event_location_overlap": {
+    "frozen_positive_event_ids": {
+      "2014_count": 8,
+      "2015_count": 2,
+      "intersection_count": 0,
+      "2014_ids": [
+        "E017",
+        "E021",
+        "E031",
+        "E051",
+        "E057",
+        "E066",
+        "E079",
+        "E081"
+      ],
+      "2015_ids": [
+        "E104",
+        "E143"
+      ]
+    },
+    "all_feature_positions": {
+      "basis": "all_feature_positions",
+      "2014_count": 3158,
+      "2015_count": 3251,
+      "intersection_count": 2819,
+      "intersection_over_2015": 0.8671178099046447
+    },
+    "positive_positions": {
+      "basis": "positive_positions",
+      "2014_count": 1617,
+      "2015_count": 1303,
+      "intersection_count": 1210,
+      "intersection_over_2015": 0.9286262471220261
+    }
+  },
+  "reconstruction": {
+    "frozen_label_rows": 36258,
+    "reconstructed_matched_windows": 36258,
+    "all_fields_match": true,
+    "field_mismatch_counts": {
+      "work_family": 0,
+      "maintenance_type": 0,
+      "matched_event_id": 0,
+      "maintenance_date": 0
+    },
+    "drop_duplicates_first_match_reproduced": true
+  },
+  "interpretation_boundary": {
+    "current_task_name": "maintenance-related state identification",
+    "pre_maintenance_task_verified": false,
+    "reason": "frozen labels include both maintenance-after-pass and maintenance-before-pass windows; generation uses absolute date difference",
+    "2015_status": "used in prior method development and diagnostic selection; not a pristine confirmation set"
+  }
+}

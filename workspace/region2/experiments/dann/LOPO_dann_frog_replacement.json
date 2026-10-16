@@ -1,0 +1,259 @@
+{
+  "fault_type": "frog_replacement",
+  "baseline_pr_auc_mean": 0.9658978174603174,
+  "dann_pr_auc_mean": 0.9852430555555556,
+  "paired_bootstrap": {
+    "mean_diff": 0.019345238095238138,
+    "ci_lower": 0.0,
+    "ci_upper": 0.038690476190476275,
+    "p_value": 0.46,
+    "n_pairs": 2
+  },
+  "per_pass_baseline": [
+    {
+      "test_pass": "20131227_2",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20140411_1",
+      "pr_auc": 0.9317956349206349
+    },
+    {
+      "test_pass": "20140502_1",
+      "pr_auc": 1.0
+    },
+    {
+      "test_pass": "20140530_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20140613_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20140613_3",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20150507_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20150522_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20150611_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20150730_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20150730_2",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20151015_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20151029_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20151029_2",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20151203_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160105_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160105_4",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160105_5",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160324_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160324_5",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160408_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160414_2",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160414_3",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160414_8",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160505_1",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160505_2",
+      "pr_auc": null
+    },
+    {
+      "test_pass": "20160519_1",
+      "pr_auc": null
+    }
+  ],
+  "per_pass_dann": [
+    {
+      "test_pass": "20131227_2",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20140411_1",
+      "pr_auc": 0.9704861111111112,
+      "domain_acc": 0.038461538461538464
+    },
+    {
+      "test_pass": "20140502_1",
+      "pr_auc": 1.0,
+      "domain_acc": 0.038461538461538464
+    },
+    {
+      "test_pass": "20140530_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20140613_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20140613_3",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20150507_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20150522_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20150611_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20150730_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20150730_2",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20151015_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20151029_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20151029_2",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20151203_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20160105_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20160105_4",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20160105_5",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20160324_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20160324_5",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20160408_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20160414_2",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20160414_3",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20160414_8",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20160505_1",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20160505_2",
+      "pr_auc": null,
+      "domain_acc": null
+    },
+    {
+      "test_pass": "20160519_1",
+      "pr_auc": null,
+      "domain_acc": null
+    }
+  ]
+}

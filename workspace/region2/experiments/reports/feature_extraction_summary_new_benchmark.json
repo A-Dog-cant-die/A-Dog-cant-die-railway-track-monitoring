@@ -1,0 +1,84 @@
+{
+  "timestamp": "2026-07-30T08:41:34.360361",
+  "parameters": {
+    "fs_hz": 6400,
+    "block_size_m": 25,
+    "scales": [
+      250,
+      125,
+      50
+    ],
+    "psd": {
+      "nperseg": 1024,
+      "bands": [
+        [
+          0,
+          50
+        ],
+        [
+          50,
+          200
+        ],
+        [
+          200,
+          1000
+        ]
+      ]
+    },
+    "dwt": {
+      "wavelet": "db4",
+      "level": 3
+    },
+    "features_per_axis": [
+      "mean",
+      "std",
+      "rms",
+      "peak",
+      "peak_to_peak",
+      "energy",
+      "skewness",
+      "kurtosis",
+      "zero_crossing_rate",
+      "crest_factor",
+      "psd_0-50Hz",
+      "psd_50-200Hz",
+      "psd_200-1000Hz",
+      "psd_total",
+      "dwt_level1_energy",
+      "dwt_level2_energy",
+      "dwt_level3_energy",
+      "dwt_approx_energy",
+      "envelope_rms",
+      "envelope_peak"
+    ],
+    "n_features_per_axis": 20,
+    "total_features_seq": 600,
+    "total_features_summary": 240,
+    "min_samples_psd": 512
+  },
+  "results": {
+    "passes_processed": 20,
+    "passes_failed": 0,
+    "total_time_s": 23.9,
+    "avg_time_per_pass_s": 1.2,
+    "windows_per_scale": {
+      "250": 736,
+      "125": 836,
+      "50": 896
+    },
+    "windows_with_low_samples": {
+      "250": 0,
+      "125": 0,
+      "50": 0
+    },
+    "total_windows": 2468
+  },
+  "output_paths": {
+    "per_block": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark\\per_block",
+    "windows_250": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark\\windows\\250",
+    "windows_125": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark\\windows\\125",
+    "windows_50": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark\\windows\\50",
+    "stats": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark\\stats\\per_pass_feature_stats.json",
+    "summary": "d:\\RAILWAY\\workspace\\region2\\experiments\\reports\\feature_extraction_summary_new_benchmark.json"
+  }
+}

@@ -1,0 +1,1286 @@
+{
+  "fault_type": "frog_replacement",
+  "parameters": {
+    "n_passes_evaluated": 25,
+    "n_passes_skipped": 0
+  },
+  "aggregate": {},
+  "per_pass": [
+    {
+      "pass_id": "20131121_2",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20131121_2_feat_0250_0029",
+              "true_label": 0,
+              "pred_prob": 0.40115385911904206,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20131121_2_feat_0250_0029",
+              "true_label": 0,
+              "pred_prob": 0.1675463616847992,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20131227_2",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20131227_2_feat_0250_0032",
+              "true_label": 0,
+              "pred_prob": 0.12962690041513383,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20131227_2_feat_0250_0032",
+              "true_label": 0,
+              "pred_prob": 0.49242085218429565,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20140411_1",
+      "status": "evaluated",
+      "n_train": 40,
+      "n_test": 8,
+      "n_pos_train": 4,
+      "n_pos_test": 8,
+      "n_neg_test": 0,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 8,
+          "window_predictions": [
+            {
+              "window_id": "20140411_1_feat_0250_0015",
+              "true_label": 1,
+              "pred_prob": 0.2979553203849745,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0016",
+              "true_label": 1,
+              "pred_prob": 0.264130646520827,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0017",
+              "true_label": 1,
+              "pred_prob": 0.23272894208253722,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0018",
+              "true_label": 1,
+              "pred_prob": 0.24649516357139054,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0033",
+              "true_label": 1,
+              "pred_prob": 0.1535191620031753,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0034",
+              "true_label": 1,
+              "pred_prob": 0.1643670252094988,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0035",
+              "true_label": 1,
+              "pred_prob": 0.16447813632060992,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0036",
+              "true_label": 1,
+              "pred_prob": 0.18477015911263273,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 8,
+          "window_predictions": [
+            {
+              "window_id": "20140411_1_feat_0250_0015",
+              "true_label": 1,
+              "pred_prob": 0.16889403760433197,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0016",
+              "true_label": 1,
+              "pred_prob": 0.1241820827126503,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0017",
+              "true_label": 1,
+              "pred_prob": 0.1026008129119873,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0018",
+              "true_label": 1,
+              "pred_prob": 0.12145734578371048,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0033",
+              "true_label": 1,
+              "pred_prob": 0.027792925015091896,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0034",
+              "true_label": 1,
+              "pred_prob": 0.026355311274528503,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0035",
+              "true_label": 1,
+              "pred_prob": 0.026089686900377274,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140411_1_feat_0250_0036",
+              "true_label": 1,
+              "pred_prob": 0.04152951389551163,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20140502_1",
+      "status": "evaluated",
+      "n_train": 44,
+      "n_test": 4,
+      "n_pos_train": 8,
+      "n_pos_test": 4,
+      "n_neg_test": 0,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 4,
+          "window_predictions": [
+            {
+              "window_id": "20140502_1_feat_0250_0015",
+              "true_label": 1,
+              "pred_prob": 0.21292035707640228,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140502_1_feat_0250_0016",
+              "true_label": 1,
+              "pred_prob": 0.31023297150910495,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140502_1_feat_0250_0017",
+              "true_label": 1,
+              "pred_prob": 0.2961436084911705,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140502_1_feat_0250_0018",
+              "true_label": 1,
+              "pred_prob": 0.3104548329809664,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 4,
+          "window_predictions": [
+            {
+              "window_id": "20140502_1_feat_0250_0015",
+              "true_label": 1,
+              "pred_prob": 0.021378932520747185,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140502_1_feat_0250_0016",
+              "true_label": 1,
+              "pred_prob": 0.01416501309722662,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140502_1_feat_0250_0017",
+              "true_label": 1,
+              "pred_prob": 0.013897515833377838,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140502_1_feat_0250_0018",
+              "true_label": 1,
+              "pred_prob": 0.01483182329684496,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20140530_1",
+      "status": "evaluated",
+      "n_train": 45,
+      "n_test": 3,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 3,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20140530_1_feat_0250_0003",
+              "true_label": 0,
+              "pred_prob": 0.5021444925815223,
+              "pred_label": 1
+            },
+            {
+              "window_id": "20140530_1_feat_0250_0031",
+              "true_label": 0,
+              "pred_prob": 0.26755337751410146,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140530_1_feat_0250_0019",
+              "true_label": 0,
+              "pred_prob": 0.6743755976801652,
+              "pred_label": 1
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20140530_1_feat_0250_0003",
+              "true_label": 0,
+              "pred_prob": 0.4666951298713684,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140530_1_feat_0250_0031",
+              "true_label": 0,
+              "pred_prob": 0.01802954263985157,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140530_1_feat_0250_0019",
+              "true_label": 0,
+              "pred_prob": 0.6771119832992554,
+              "pred_label": 1
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20140606_1",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20140606_1_feat_0250_0034",
+              "true_label": 0,
+              "pred_prob": 0.4652704632573984,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20140606_1_feat_0250_0034",
+              "true_label": 0,
+              "pred_prob": 0.43519967794418335,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20140613_1",
+      "status": "evaluated",
+      "n_train": 45,
+      "n_test": 3,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 3,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20140613_1_feat_0250_0025",
+              "true_label": 0,
+              "pred_prob": 0.4885612590340322,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140613_1_feat_0250_0029",
+              "true_label": 0,
+              "pred_prob": 0.30034941321015424,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140613_1_feat_0250_0008",
+              "true_label": 0,
+              "pred_prob": 0.4195678252262509,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20140613_1_feat_0250_0025",
+              "true_label": 0,
+              "pred_prob": 0.1900680959224701,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140613_1_feat_0250_0029",
+              "true_label": 0,
+              "pred_prob": 0.013911069370806217,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140613_1_feat_0250_0008",
+              "true_label": 0,
+              "pred_prob": 0.11866375058889389,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20140613_3",
+      "status": "evaluated",
+      "n_train": 46,
+      "n_test": 2,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 2,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20140613_3_feat_0250_0031",
+              "true_label": 0,
+              "pred_prob": 0.5041726955978334,
+              "pred_label": 1
+            },
+            {
+              "window_id": "20140613_3_feat_0250_0008",
+              "true_label": 0,
+              "pred_prob": 0.46049187767341504,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20140613_3_feat_0250_0031",
+              "true_label": 0,
+              "pred_prob": 0.12813116610050201,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20140613_3_feat_0250_0008",
+              "true_label": 0,
+              "pred_prob": 0.3910360336303711,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20150313_1",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20150313_1_feat_0250_0009",
+              "true_label": 0,
+              "pred_prob": 0.04446048632218845,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20150313_1_feat_0250_0009",
+              "true_label": 0,
+              "pred_prob": 0.016301354393363,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20150507_1",
+      "status": "evaluated",
+      "n_train": 46,
+      "n_test": 2,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 2,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20150507_1_feat_0250_0020",
+              "true_label": 0,
+              "pred_prob": 0.11492532977760846,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20150507_1_feat_0250_0027",
+              "true_label": 0,
+              "pred_prob": 0.048572212177473074,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20150507_1_feat_0250_0020",
+              "true_label": 0,
+              "pred_prob": 0.18587251007556915,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20150507_1_feat_0250_0027",
+              "true_label": 0,
+              "pred_prob": 0.03905964642763138,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20150522_1",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20150522_1_feat_0250_0002",
+              "true_label": 0,
+              "pred_prob": 0.03439716312056737,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20150522_1_feat_0250_0002",
+              "true_label": 0,
+              "pred_prob": 0.011653252877295017,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20150730_1",
+      "status": "evaluated",
+      "n_train": 46,
+      "n_test": 2,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 2,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20150730_1_feat_0250_0001",
+              "true_label": 0,
+              "pred_prob": 0.12429266051633772,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20150730_1_feat_0250_0006",
+              "true_label": 0,
+              "pred_prob": 0.10601520389269707,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20150730_1_feat_0250_0001",
+              "true_label": 0,
+              "pred_prob": 0.7183451652526855,
+              "pred_label": 1
+            },
+            {
+              "window_id": "20150730_1_feat_0250_0006",
+              "true_label": 0,
+              "pred_prob": 0.8196431994438171,
+              "pred_label": 1
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20151029_2",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20151029_2_feat_0250_0019",
+              "true_label": 0,
+              "pred_prob": 0.2108200858787403,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20151029_2_feat_0250_0019",
+              "true_label": 0,
+              "pred_prob": 0.05929172784090042,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20151203_1",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20151203_1_feat_0250_0029",
+              "true_label": 0,
+              "pred_prob": 0.02999948111249481,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20151203_1_feat_0250_0029",
+              "true_label": 0,
+              "pred_prob": 0.01557091809809208,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20160105_1",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160105_1_feat_0250_0000",
+              "true_label": 0,
+              "pred_prob": 0.13732367015835828,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160105_1_feat_0250_0000",
+              "true_label": 0,
+              "pred_prob": 0.1429344266653061,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20160105_3",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160105_3_feat_0250_0012",
+              "true_label": 0,
+              "pred_prob": 0.03012428900726773,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160105_3_feat_0250_0012",
+              "true_label": 0,
+              "pred_prob": 0.013140086084604263,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20160105_5",
+      "status": "evaluated",
+      "n_train": 46,
+      "n_test": 2,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 2,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160105_5_feat_0250_0033",
+              "true_label": 0,
+              "pred_prob": 0.033913043478260865,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20160105_5_feat_0250_0023",
+              "true_label": 0,
+              "pred_prob": 0.09607009370164976,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160105_5_feat_0250_0033",
+              "true_label": 0,
+              "pred_prob": 0.09826773405075073,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20160105_5_feat_0250_0023",
+              "true_label": 0,
+              "pred_prob": 0.01854681596159935,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20160324_5",
+      "status": "evaluated",
+      "n_train": 46,
+      "n_test": 2,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 2,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160324_5_feat_0250_0007",
+              "true_label": 0,
+              "pred_prob": 0.10044404007125482,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20160324_5_feat_0250_0037",
+              "true_label": 0,
+              "pred_prob": 0.07803749039022405,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160324_5_feat_0250_0007",
+              "true_label": 0,
+              "pred_prob": 0.016382964327931404,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20160324_5_feat_0250_0037",
+              "true_label": 0,
+              "pred_prob": 0.04197303205728531,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20160408_1",
+      "status": "evaluated",
+      "n_train": 46,
+      "n_test": 2,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 2,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160408_1_feat_0250_0012",
+              "true_label": 0,
+              "pred_prob": 0.02584227286709379,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20160408_1_feat_0250_0018",
+              "true_label": 0,
+              "pred_prob": 0.10802243243866969,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160408_1_feat_0250_0012",
+              "true_label": 0,
+              "pred_prob": 0.027304798364639282,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20160408_1_feat_0250_0018",
+              "true_label": 0,
+              "pred_prob": 0.02414999157190323,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20160408_2",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160408_2_feat_0250_0035",
+              "true_label": 0,
+              "pred_prob": 0.08255179671308824,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160408_2_feat_0250_0035",
+              "true_label": 0,
+              "pred_prob": 0.017749695107340813,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20160414_2",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160414_2_feat_0250_0016",
+              "true_label": 0,
+              "pred_prob": 0.055965365068630736,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160414_2_feat_0250_0016",
+              "true_label": 0,
+              "pred_prob": 0.00907269585877657,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20160414_3",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160414_3_feat_0250_0020",
+              "true_label": 0,
+              "pred_prob": 0.10782020629234819,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160414_3_feat_0250_0020",
+              "true_label": 0,
+              "pred_prob": 0.11749256402254105,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20160414_8",
+      "status": "evaluated",
+      "n_train": 46,
+      "n_test": 2,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 2,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160414_8_feat_0250_0016",
+              "true_label": 0,
+              "pred_prob": 0.047732508147839955,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20160414_8_feat_0250_0036",
+              "true_label": 0,
+              "pred_prob": 0.11238871529881674,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160414_8_feat_0250_0016",
+              "true_label": 0,
+              "pred_prob": 0.010700232349336147,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20160414_8_feat_0250_0036",
+              "true_label": 0,
+              "pred_prob": 0.08221552520990372,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20160414_9",
+      "status": "evaluated",
+      "n_train": 45,
+      "n_test": 3,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 3,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160414_9_feat_0250_0012",
+              "true_label": 0,
+              "pred_prob": 0.03826029171805519,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20160414_9_feat_0250_0015",
+              "true_label": 0,
+              "pred_prob": 0.08403703703703704,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20160414_9_feat_0250_0035",
+              "true_label": 0,
+              "pred_prob": 0.031080501989592897,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160414_9_feat_0250_0012",
+              "true_label": 0,
+              "pred_prob": 0.011481302790343761,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20160414_9_feat_0250_0015",
+              "true_label": 0,
+              "pred_prob": 0.02042989805340767,
+              "pred_label": 0
+            },
+            {
+              "window_id": "20160414_9_feat_0250_0035",
+              "true_label": 0,
+              "pred_prob": 0.017061272636055946,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    },
+    {
+      "pass_id": "20160505_3",
+      "status": "evaluated",
+      "n_train": 47,
+      "n_test": 1,
+      "n_pos_train": 12,
+      "n_pos_test": 0,
+      "n_neg_test": 1,
+      "models": {
+        "RandomForest": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160505_3_feat_0250_0012",
+              "true_label": 0,
+              "pred_prob": 0.07071676157510434,
+              "pred_label": 0
+            }
+          ]
+        },
+        "XGBoost": {
+          "pr_auc": null,
+          "f1": null,
+          "n_pos_correct": 0,
+          "n_pos_missed": 0,
+          "window_predictions": [
+            {
+              "window_id": "20160505_3_feat_0250_0012",
+              "true_label": 0,
+              "pred_prob": 0.011566154658794403,
+              "pred_label": 0
+            }
+          ]
+        }
+      },
+      "_sort_key": 0
+    }
+  ]
+}

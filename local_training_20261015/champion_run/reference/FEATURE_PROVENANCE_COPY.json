@@ -1,0 +1,26 @@
+{
+  "reference/FEATURE_DEFINITIONS_V11.json": {
+    "source_run": "rail_denoising_iteration_20261015_v11",
+    "source_relative": "features/FEATURE_DEFINITIONS.json",
+    "sha256": "5ec24c02df1de14804e2269682d11379585729e3d9941630f84c823c2a98e37a",
+    "role": "historical unchanged provenance; embedded relative links may point into v11"
+  },
+  "reference/MATRIX_REGISTRY_V11.json": {
+    "source_run": "rail_denoising_iteration_20261015_v11",
+    "source_relative": "features/MATRIX_REGISTRY.json",
+    "sha256": "6bd0da5d9840b16a8678f0d859897d0522b37c068d5d96510db20032d1ed12af",
+    "role": "historical unchanged provenance; embedded relative links may point into v11"
+  },
+  "reference/EXTRACTION_FREEZE_V11.json": {
+    "source_run": "rail_denoising_iteration_20261015_v11",
+    "source_relative": "protocol/EXTRACTION_FREEZE.json",
+    "sha256": "1f2013a97e5b85b9120e71fad5cee07a16adebf5fedaed222ed3c69b4048325a",
+    "role": "historical unchanged provenance; embedded relative links may point into v11"
+  },
+  "reference/FACTS_AND_METHODS_V11_CN.md": {
+    "source_run": "rail_denoising_iteration_20261015_v11",
+    "source_relative": "reports/FACTS_AND_METHODS_CN.md",
+    "sha256": "ea30ad264a0b8b80a6a23f1ee60463708ea31fba7db2f1f4a0b686c6ba95bf46",
+    "role": "historical unchanged provenance; embedded relative links may point into v11"
+  }
+}

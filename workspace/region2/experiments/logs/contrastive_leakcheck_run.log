@@ -1,0 +1,47 @@
+2026-07-30 16:32:59,834 [INFO] ============================================================
+2026-07-30 16:32:59,834 [INFO] CONTRASTIVE LEAK CHECK ¡ª 2026-07-30T16:32:59.834851
+2026-07-30 16:32:59,834 [INFO] Loading data...
+2026-07-30 16:32:59,932 [INFO] Loaded 10 CV splits
+2026-07-30 16:32:59,932 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:32:59,932 [INFO] PART A: Leak detection
+2026-07-30 16:32:59,933 [INFO] Previous pretrain: 1221 windows from 38 passes
+2026-07-30 16:32:59,934 [WARNING]   Repeat 1: LEAK! 64 test windows in pretrain, 3 test passes: ['20150522_1', '20150730_2', '20151015_1']
+2026-07-30 16:32:59,940 [WARNING]   Repeat 2: LEAK! 192 test windows in pretrain, 7 test passes: ['20140502_1', '20140530_1', '20150313_1', '20150522_1', '20151008_1', '20151015_1', '20160414_2']
+2026-07-30 16:32:59,940 [WARNING]   Repeat 3: LEAK! 171 test windows in pretrain, 6 test passes: ['20150611_1', '20150730_1', '20151001_1', '20160105_3', '20160414_8', '20160414_9']
+2026-07-30 16:32:59,949 [INFO] Intersection report saved: d:\RAILWAY\workspace\region2\experiments\contrastive\intersection_report.json
+2026-07-30 16:32:59,949 [INFO] Pretrain manifest saved: d:\RAILWAY\workspace\region2\experiments\contrastive\pretrain_manifest_used.txt
+2026-07-30 16:32:59,949 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:32:59,949 [INFO] PART B: Scaler/Probe leak check
+2026-07-30 16:32:59,949 [INFO] P3 bug confirmed: all 5 repeats used identical train/test split (STD=0.0 in PR-AUC)
+2026-07-30 16:32:59,949 [INFO] Root cause: rng = np.random.RandomState(RANDOM_SEED) created once, never reseeded per repeat
+2026-07-30 16:32:59,949 [INFO] This means the reported PR-AUC is from a single random split, not 5 independent splits
+2026-07-30 16:32:59,949 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:32:59,950 [INFO] PART C: Strict per-repeat pretrain + linear probe
+2026-07-30 16:33:04,063 [INFO]   Seed 300 (1/3)
+2026-07-30 16:33:04,064 [INFO]   Seed 301 (2/3)
+2026-07-30 16:33:04,064 [INFO]   Seed 302 (3/3)
+2026-07-30 16:33:04,064 [INFO]     Repeat 1: train_val=35 passes, test=3 passes
+2026-07-30 16:33:16,035 [INFO]       frog_replacement: 0 test positives, skipping
+2026-07-30 16:33:16,044 [INFO]       point_replacement: PR-AUC=1.0000 (train=62, test=6, pos_test=4)
+2026-07-30 16:33:16,044 [INFO]     Repeat 2: train_val=31 passes, test=7 passes
+2026-07-30 16:33:24,176 [INFO]       frog_replacement: PR-AUC=0.9500 (train=38, test=10, pos_test=4)
+2026-07-30 16:33:24,176 [INFO]       point_replacement: PR-AUC=1.0000 (train=52, test=16, pos_test=9)
+2026-07-30 16:33:24,176 [INFO]     Repeat 3: train_val=32 passes, test=6 passes
+2026-07-30 16:33:32,574 [INFO]       frog_replacement: 0 test positives, skipping
+2026-07-30 16:33:32,582 [INFO]       point_replacement: PR-AUC=0.8304 (train=58, test=10, pos_test=4)
+2026-07-30 16:33:32,584 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:33:32,584 [INFO] PART D: Aggregation
+2026-07-30 16:33:32,585 [INFO]   frog_replacement: PR-AUC = 0.9500 ¡À 0.0000 [1 runs]
+2026-07-30 16:33:32,586 [INFO]   point_replacement: PR-AUC = 0.9435 ¡À 0.0800 [3 runs]
+2026-07-30 16:33:32,586 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:33:32,586 [INFO] Comparison vs quick probe (buggy, same-split):
+2026-07-30 16:33:32,586 [INFO]   frog_replacement: Old=1.0000, New=0.9500, ¦¤=-0.0500
+2026-07-30 16:33:32,587 [INFO]   point_replacement: Old=0.3710, New=0.9435, ¦¤=+0.5725
+2026-07-30 16:33:32,587 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:33:32,587 [INFO] DONE. Key outputs:
+2026-07-30 16:33:32,587 [INFO]   d:\RAILWAY\workspace\region2\experiments\contrastive/intersection_report.json
+2026-07-30 16:33:32,587 [INFO]   d:\RAILWAY\workspace\region2\experiments\contrastive/pretrain_manifest_used.txt
+2026-07-30 16:33:32,587 [INFO]   d:\RAILWAY\workspace\region2\experiments\contrastive/contrastive_debug_*.json (3 files)
+2026-07-30 16:33:32,587 [INFO]   d:\RAILWAY\workspace\region2\experiments\contrastive/linear_probe_results_multiseed.json
+2026-07-30 16:33:32,587 [INFO]   d:\RAILWAY\workspace\region2\experiments\logs\contrastive_leakcheck_run.log
+2026-07-30 16:33:32,587 [INFO] VERDICT: FAIL ¡ª pretrain used test windows. Fixed in rerun.

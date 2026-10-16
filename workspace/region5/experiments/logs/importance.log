@@ -1,0 +1,40 @@
+======================================================================
+CHANNEL IMPORTANCE: SHAP + PERMUTATION (INCREMENTAL)
+======================================================================
+
+[1/5] Loading data...
+  Features: 846 cochlear in 54 groups
+  Pos=30449 Neg=82439 X=(112888, 846)
+
+[2/5] Permutation importance (group-level, incremental)...
+  Total: 54, Done: 0, Remaining: 54
+  [1/54] coch_low/band_energy/x: n= 12  BL=0.8158  Perm=0.8052  delta=+0.010607 [74s]
+  [2/54] coch_low/band_energy/y: n= 12  BL=0.8158  Perm=0.8127  delta=+0.003096 [74s]
+  [3/54] coch_low/band_energy/z: n= 12  BL=0.8158  Perm=0.7617  delta=+0.054120 [73s]
+  [4/54] coch_low/ch_energy/x: n=  8  BL=0.8158  Perm=0.8153  delta=+0.000471 [73s]
+  [5/54] coch_low/ch_energy/y: n=  8  BL=0.8158  Perm=0.8157  delta=+0.000083 [71s]
+    [saved checkpoint: 5/54 groups]
+  [6/54] coch_low/ch_energy/z: n=  8  BL=0.8158  Perm=0.8154  delta=+0.000413 [71s]
+  [7/54] coch_low/ch_envelope/x: n= 24  BL=0.8158  Perm=0.8042  delta=+0.011610 [71s]
+  [8/54] coch_low/ch_envelope/y: n= 24  BL=0.8158  Perm=0.8098  delta=+0.006039 [70s]
+  [9/54] coch_low/ch_envelope/z: n= 24  BL=0.8158  Perm=0.8105  delta=+0.005345 [83s]
+  [10/54] coch_low/inter_ch_corr/x: n=  4  BL=0.8158  Perm=0.8135  delta=+0.002309 [132s]
+    [saved checkpoint: 10/54 groups]
+  [11/54] coch_low/inter_ch_corr/y: n=  4  BL=0.8158  Perm=0.8152  delta=+0.000610 [150s]
+  [12/54] coch_low/inter_ch_corr/z: n=  4  BL=0.8158  Perm=0.8112  delta=+0.004583 [165s]
+  [13/54] coch_low/modulation/x: n=  3  BL=0.8158  Perm=0.8132  delta=+0.002654 [145s]
+  [14/54] coch_low/modulation/y: n=  3  BL=0.8158  Perm=0.8153  delta=+0.000539 [139s]
+  [15/54] coch_low/modulation/z: n=  3  BL=0.8158  Perm=0.8152  delta=+0.000635 [139s]
+    [saved checkpoint: 15/54 groups]
+  [16/54] coch_low/spectral_shape/x: n=  7  BL=0.8158  Perm=0.8111  delta=+0.004715 [144s]
+  [17/54] coch_low/spectral_shape/y: n=  7  BL=0.8158  Perm=0.8142  delta=+0.001629 [147s]
+  [18/54] coch_low/spectral_shape/z: n=  7  BL=0.8158  Perm=0.8120  delta=+0.003768 [147s]
+  [19/54] coch_mid/band_energy/x: n= 12  BL=0.8158  Perm=0.8036  delta=+0.012176 [97s]
+  [20/54] coch_mid/band_energy/y: n= 12  BL=0.8158  Perm=0.8148  delta=+0.001057 [87s]
+    [saved checkpoint: 20/54 groups]
+  [21/54] coch_mid/band_energy/z: n= 12  BL=0.8158  Perm=0.7972  delta=+0.018569 [87s]
+  [22/54] coch_mid/ch_energy/x: n= 16  BL=0.8158  Perm=0.8154  delta=+0.000399 [99s]
+  [23/54] coch_mid/ch_energy/y: n= 16  BL=0.8158  Perm=0.8153  delta=+0.000514 [93s]
+  [24/54] coch_mid/ch_energy/z: n= 16  BL=0.8158  Perm=0.8137  delta=+0.002148 [91s]
+  [25/54] coch_mid/ch_envelope/x: n= 48  BL=0.8158  Perm=0.8049  delta=+0.010888 [104s]
+    [saved checkpoint: 25/54 groups]

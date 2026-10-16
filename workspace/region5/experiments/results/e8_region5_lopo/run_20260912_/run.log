@@ -1,0 +1,67 @@
+[1/4] loading Region 5 data; output=D:\RAILWAY\workspace\region5\experiments\results\e8_region5_lopo\run_20260912_
+[2/4] running fold 01/25: 20140418_3_1_2
+    Raw AP=0.9955826964 Norm AP=0.9958446646 Δ=+0.0002619682
+[3/4] preflight stopped after 1 fold(s)
+[1/4] loading Region 5 data; output=D:\RAILWAY\workspace\region5\experiments\results\e8_region5_lopo\run_20260912_
+[2/4] fold 01/25 already verified: 20140418_3_1_2
+[2/4] running fold 02/25: 20140418_9_1_2
+    Raw AP=0.9745012017 Norm AP=0.9930352247 Δ=+0.0185340230
+[2/4] running fold 03/25: 20140425_0_1_2
+    Raw AP=0.9717435598 Norm AP=0.9850660237 Δ=+0.0133224639
+[2/4] running fold 04/25: 20140516_0_1_2
+    Raw AP=0.9934860783 Norm AP=0.9895815038 Δ=-0.0039045746
+[2/4] running fold 05/25: 20140516_4_1_1
+    Raw AP=0.9926675140 Norm AP=0.9520137129 Δ=-0.0406538011
+[2/4] running fold 06/25: 20140516_4_2_1
+    Raw AP=0.9270786530 Norm AP=0.9633003264 Δ=+0.0362216735
+[2/4] running fold 07/25: 20140516_7_1_1
+    Raw AP=0.7335093975 Norm AP=0.7793619911 Δ=+0.0458525936
+[2/4] running fold 08/25: 20140516_7_1_2
+    Raw AP=0.9761320080 Norm AP=0.9926794513 Δ=+0.0165474433
+[2/4] running fold 09/25: 20140516_7_2_1
+    Raw AP=0.9701472627 Norm AP=0.9841994232 Δ=+0.0140521605
+[2/4] running fold 10/25: 20140516_7_2_2
+    Raw AP=0.9884291154 Norm AP=0.9844710674 Δ=-0.0039580480
+[2/4] running fold 11/25: 20140523_2_1_1
+    Raw AP=0.6924005847 Norm AP=0.9095016256 Δ=+0.2171010409
+[2/4] running fold 12/25: 20140523_2_2_1
+    Raw AP=0.9818760754 Norm AP=0.9980528518 Δ=+0.0161767764
+[2/4] running fold 13/25: 20140606_6_1_1
+    Raw AP=0.9735442948 Norm AP=0.9840104529 Δ=+0.0104661580
+[2/4] running fold 14/25: 20140620_4_1_2
+    Raw AP=0.9990394120 Norm AP=0.9999275677 Δ=+0.0008881557
+[2/4] running fold 15/25: 20140711_4_1_2
+    Raw AP=0.9990394120 Norm AP=0.9998545164 Δ=+0.0008151044
+[2/4] running fold 16/25: 20140711_4_2_2
+    Raw AP=0.9367721526 Norm AP=0.9164973366 Δ=-0.0202748160
+[2/4] running fold 17/25: 20140711_4_3_2
+    Raw AP=0.7813969639 Norm AP=0.7705334002 Δ=-0.0108635637
+[2/4] running fold 18/25: 20140711_4_4_2
+    Raw AP=0.9466207310 Norm AP=0.9343712077 Δ=-0.0122495233
+[2/4] running fold 19/25: 20140418_2_1_1
+    Raw AP=0.9379423999 Norm AP=0.9473555534 Δ=+0.0094131535
+[2/4] running fold 20/25: 20140418_2_1_2
+    Raw AP=0.9681259824 Norm AP=0.9615300294 Δ=-0.0065959530
+[2/4] running fold 21/25: 20140418_3_1_1
+    Raw AP=0.9783507477 Norm AP=0.9524847263 Δ=-0.0258660214
+[2/4] running fold 22/25: 20140418_9_1_1
+    Raw AP=0.5348851632 Norm AP=0.4738608016 Δ=-0.0610243616
+[2/4] running fold 23/25: 20140418_9_2_1
+    Raw AP=0.9525232989 Norm AP=0.9495247695 Δ=-0.0029985294
+[2/4] running fold 24/25: 20140502_2_1_1
+    Raw AP=0.9591080331 Norm AP=0.9458106835 Δ=-0.0132973496
+[2/4] running fold 25/25: 20140502_2_1_2
+    Raw AP=0.9662889676 Norm AP=0.9587655044 Δ=-0.0075234631
+[3/4] completed fixed 25-fold evaluation
+{
+  "raw_mean_ap": 0.9252476682481836,
+  "normalized_mean_ap": 0.9328653766508588,
+  "mean_delta_ap": 0.007617708402675008,
+  "ap_fold_counts": {
+    "improved": 13,
+    "tie": 0,
+    "declined": 12
+  },
+  "output_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_lopo\\run_20260912_"
+}
+[4/4] stopped after E8; no E8b, Region 8, significance test, or tuning

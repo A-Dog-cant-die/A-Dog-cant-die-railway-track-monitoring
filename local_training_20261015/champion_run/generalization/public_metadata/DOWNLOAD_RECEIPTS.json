@@ -1,0 +1,27 @@
+[
+  {
+    "id": "corrugation_metadata",
+    "url": "https://zenodo.org/api/records/16569018",
+    "status": "success",
+    "bytes": 6560,
+    "sha256": "5dc6d95e2858d857323f49743985578cf68107ad39d7523fc38eb57346982b42",
+    "seconds": 3.026068299994222
+  },
+  {
+    "id": "corrugation_readme",
+    "url": "https://zenodo.org/api/records/16569018/files/README.pdf/content",
+    "status": "success",
+    "bytes": 112999,
+    "official_checksum": "md5:49cce2731fa3405336d16806e555412f",
+    "checksum_passed": true,
+    "sha256": "2149c48b65f952cee9fc51c89e367b0b283e01528a04e51ff040d8a7ef8af50f"
+  },
+  {
+    "id": "bridge_metadata",
+    "url": "https://zenodo.org/api/records/19046962",
+    "status": "success",
+    "bytes": 9960,
+    "sha256": "992e02e0138858c0579ae8f59bc6022547082b41fae0320a97a8a57e7dd38cc2",
+    "seconds": 2.8010536000001593
+  }
+]

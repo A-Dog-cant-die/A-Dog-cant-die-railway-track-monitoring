@@ -1,0 +1,9 @@
+{
+  "stage": "read_only_baseline_audit",
+  "status": "corrected_audit_assertion",
+  "error": "AssertionError: pred.trial_id.eq(tid).all()",
+  "cause": "FR_024 is an explicitly registered reuse of CR136_051 and retains source trial_id in the reused prediction CSV.",
+  "correction": "Check reused_from identity, source receipt SHA and matched training members/representation/parameters/objective/solver; do not rewrite either prediction.",
+  "model_fits": 0,
+  "input_modifications": 0
+}

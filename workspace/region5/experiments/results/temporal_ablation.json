@@ -1,0 +1,83 @@
+{
+  "solo_ch_energy": {
+    "dim": 144,
+    "lopo_raw_pr": 0.9202544018696688,
+    "temporal_raw_pr": 0.394,
+    "temporal_norm_pr": 0.3982,
+    "norm_delta": 0.0042,
+    "retention_raw": 0.428,
+    "retention_norm": 0.433
+  },
+  "solo_ch_envelope": {
+    "dim": 432,
+    "lopo_raw_pr": 0.9120819025985385,
+    "temporal_raw_pr": 0.4252,
+    "temporal_norm_pr": 0.4001,
+    "norm_delta": -0.0251,
+    "retention_raw": 0.466,
+    "retention_norm": 0.439
+  },
+  "solo_spectral_shape": {
+    "dim": 63,
+    "lopo_raw_pr": 0.8795673322355814,
+    "temporal_raw_pr": 0.4318,
+    "temporal_norm_pr": 0.4107,
+    "norm_delta": -0.0212,
+    "retention_raw": 0.491,
+    "retention_norm": 0.467
+  },
+  "solo_band_energy": {
+    "dim": 108,
+    "lopo_raw_pr": 0.9097597387496661,
+    "temporal_raw_pr": 0.4278,
+    "temporal_norm_pr": 0.4227,
+    "norm_delta": -0.0051,
+    "retention_raw": 0.47,
+    "retention_norm": 0.465
+  },
+  "solo_modulation": {
+    "dim": 27,
+    "lopo_raw_pr": 0.7907758676139024,
+    "temporal_raw_pr": 0.3556,
+    "temporal_norm_pr": 0.3483,
+    "norm_delta": -0.0073,
+    "retention_raw": 0.45,
+    "retention_norm": 0.44
+  },
+  "solo_inter_ch_corr": {
+    "dim": 72,
+    "lopo_raw_pr": 0.8570551034375677,
+    "temporal_raw_pr": 0.3987,
+    "temporal_norm_pr": 0.3943,
+    "norm_delta": -0.0044,
+    "retention_raw": 0.465,
+    "retention_norm": 0.46
+  },
+  "axis_x": {
+    "dim": 282,
+    "lopo_raw_pr": 0.9002450662340702,
+    "temporal_raw_pr": 0.4661,
+    "temporal_norm_pr": 0.4227,
+    "norm_delta": -0.0435,
+    "retention_raw": 0.518,
+    "retention_norm": 0.47
+  },
+  "axis_y": {
+    "dim": 282,
+    "lopo_raw_pr": 0.8790493905386811,
+    "temporal_raw_pr": 0.3414,
+    "temporal_norm_pr": 0.4267,
+    "norm_delta": 0.0853,
+    "retention_raw": 0.388,
+    "retention_norm": 0.485
+  },
+  "axis_z": {
+    "dim": 282,
+    "lopo_raw_pr": 0.9117009031821667,
+    "temporal_raw_pr": 0.46,
+    "temporal_norm_pr": 0.4134,
+    "norm_delta": -0.0466,
+    "retention_raw": 0.505,
+    "retention_norm": 0.453
+  }
+}

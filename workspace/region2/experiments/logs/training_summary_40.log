@@ -1,0 +1,375 @@
+2026-07-30 10:56:26,384 [INFO] ======================================================================
+2026-07-30 10:56:26,384 [INFO] TRAINING BASELINE MODELS — 40-PASS BENCHMARK
+2026-07-30 10:56:26,384 [INFO] ======================================================================
+2026-07-30 10:56:26,384 [INFO] Loading data...
+2026-07-30 10:56:26,494 [INFO]   Scale 250m: (1365, 240) features, 1365 windows
+2026-07-30 10:56:26,511 [INFO]   Scale 125m: (1555, 240) features, 1555 windows
+2026-07-30 10:56:26,524 [INFO]   Scale 50m: (1669, 240) features, 1669 windows
+2026-07-30 10:56:26,532 [WARNING]   Scale 250m: 2 rows unmerged, retrying with exact center_pos
+2026-07-30 10:56:26,535 [INFO]   Scale 250m merged: 1365 windows, pos=172, neg=1193
+2026-07-30 10:56:26,543 [WARNING]   Scale 125m: 2 rows unmerged, retrying with exact center_pos
+2026-07-30 10:56:26,547 [INFO]   Scale 125m merged: 1555 windows, pos=147, neg=1408
+2026-07-30 10:56:26,553 [WARNING]   Scale 50m: 2 rows unmerged, retrying with exact center_pos
+2026-07-30 10:56:26,556 [INFO]   Scale 50m merged: 1669 windows, pos=132, neg=1537
+2026-07-30 10:56:26,557 [INFO]   Generated test split: 7 passes (pos=1, neg=6)
+2026-07-30 10:56:26,557 [INFO]   Test passes: ['20131121_2', '20140613_3', '20150730_2', '20151001_1', '20151029_1', '20160324_5', '20160414_8']
+2026-07-30 10:56:26,557 [INFO] Applying per-pass centering...
+2026-07-30 10:56:26,562 [INFO]   Scale 250m: centered (1365, 240) features
+2026-07-30 10:56:26,568 [INFO]   Scale 125m: centered (1555, 240) features
+2026-07-30 10:56:26,576 [INFO]   Scale 50m: centered (1669, 240) features
+2026-07-30 10:56:28,140 [INFO] 
+======================================================================
+2026-07-30 10:56:28,140 [INFO] SCALE 250m
+2026-07-30 10:56:28,140 [INFO] ======================================================================
+2026-07-30 10:56:28,158 [INFO]   Total: 38 passes, 1365 windows, pos_ratio=0.1260
+2026-07-30 10:56:28,158 [INFO] 
+  --- Repeat 1/10 (seed=42) ---
+2026-07-30 10:56:28,160 [INFO]     Train+Val: 31 passes, 1110 windows (pos=145)
+2026-07-30 10:56:28,160 [INFO]     Test: 7 passes, 255 windows (pos=27)
+2026-07-30 10:56:40,159 [INFO]     LogisticRegression: PR-AUC=0.1651, Best F1=0.3368, Loc median=0.0
+2026-07-30 10:56:40,569 [INFO]     SVM: PR-AUC=0.1068, Best F1=0.2318, Loc median=0.0
+2026-07-30 10:56:40,633 [INFO]     kNN: PR-AUC=0.1005, Best F1=0.1915, Loc median=0.0
+2026-07-30 10:56:41,387 [INFO]     RandomForest: PR-AUC=0.1003, Best F1=0.2195, Loc median=0.0
+2026-07-30 10:56:42,276 [INFO]     XGBoost: PR-AUC=0.0979, Best F1=0.2077, Loc median=0.0
+2026-07-30 10:56:42,297 [INFO] 
+  --- Repeat 2/10 (seed=43) ---
+2026-07-30 10:56:42,301 [INFO]     Train+Val: 31 passes, 1110 windows (pos=145)
+2026-07-30 10:56:42,301 [INFO]     Test: 7 passes, 255 windows (pos=27)
+2026-07-30 10:56:54,314 [INFO]     LogisticRegression: PR-AUC=0.1651, Best F1=0.3368, Loc median=0.0
+2026-07-30 10:56:54,660 [INFO]     SVM: PR-AUC=0.1068, Best F1=0.2318, Loc median=0.0
+2026-07-30 10:56:54,698 [INFO]     kNN: PR-AUC=0.1005, Best F1=0.1915, Loc median=0.0
+2026-07-30 10:56:55,481 [INFO]     RandomForest: PR-AUC=0.0897, Best F1=0.1993, Loc median=0.0
+2026-07-30 10:56:56,044 [INFO]     XGBoost: PR-AUC=0.0979, Best F1=0.2077, Loc median=0.0
+2026-07-30 10:56:56,044 [INFO] 
+  --- Repeat 3/10 (seed=44) ---
+2026-07-30 10:56:56,046 [INFO]     Train+Val: 31 passes, 1110 windows (pos=145)
+2026-07-30 10:56:56,047 [INFO]     Test: 7 passes, 255 windows (pos=27)
+2026-07-30 10:57:07,721 [INFO]     LogisticRegression: PR-AUC=0.1651, Best F1=0.3368, Loc median=0.0
+2026-07-30 10:57:08,074 [INFO]     SVM: PR-AUC=0.1068, Best F1=0.2318, Loc median=0.0
+2026-07-30 10:57:08,107 [INFO]     kNN: PR-AUC=0.1005, Best F1=0.1915, Loc median=0.0
+2026-07-30 10:57:08,765 [INFO]     RandomForest: PR-AUC=0.0900, Best F1=0.1942, Loc median=0.0
+2026-07-30 10:57:09,359 [INFO]     XGBoost: PR-AUC=0.0979, Best F1=0.2077, Loc median=0.0
+2026-07-30 10:57:09,359 [INFO] 
+  --- Repeat 4/10 (seed=45) ---
+2026-07-30 10:57:09,361 [INFO]     Train+Val: 31 passes, 1110 windows (pos=145)
+2026-07-30 10:57:09,361 [INFO]     Test: 7 passes, 255 windows (pos=27)
+2026-07-30 10:57:21,041 [INFO]     LogisticRegression: PR-AUC=0.1651, Best F1=0.3368, Loc median=0.0
+2026-07-30 10:57:21,402 [INFO]     SVM: PR-AUC=0.1068, Best F1=0.2318, Loc median=0.0
+2026-07-30 10:57:21,458 [INFO]     kNN: PR-AUC=0.1005, Best F1=0.1915, Loc median=0.0
+2026-07-30 10:57:22,147 [INFO]     RandomForest: PR-AUC=0.0951, Best F1=0.2022, Loc median=0.0
+2026-07-30 10:57:22,782 [INFO]     XGBoost: PR-AUC=0.0979, Best F1=0.2077, Loc median=0.0
+2026-07-30 10:57:22,782 [INFO] 
+  --- Repeat 5/10 (seed=46) ---
+2026-07-30 10:57:22,784 [INFO]     Train+Val: 31 passes, 1110 windows (pos=145)
+2026-07-30 10:57:22,784 [INFO]     Test: 7 passes, 255 windows (pos=27)
+2026-07-30 10:57:34,949 [INFO]     LogisticRegression: PR-AUC=0.1651, Best F1=0.3368, Loc median=0.0
+2026-07-30 10:57:35,320 [INFO]     SVM: PR-AUC=0.1068, Best F1=0.2318, Loc median=0.0
+2026-07-30 10:57:35,367 [INFO]     kNN: PR-AUC=0.1005, Best F1=0.1915, Loc median=0.0
+2026-07-30 10:57:36,068 [INFO]     RandomForest: PR-AUC=0.0909, Best F1=0.1964, Loc median=0.0
+2026-07-30 10:57:36,740 [INFO]     XGBoost: PR-AUC=0.0979, Best F1=0.2077, Loc median=0.0
+2026-07-30 10:57:36,740 [INFO] 
+  --- Repeat 6/10 (seed=47) ---
+2026-07-30 10:57:36,743 [INFO]     Train+Val: 31 passes, 1110 windows (pos=145)
+2026-07-30 10:57:36,743 [INFO]     Test: 7 passes, 255 windows (pos=27)
+2026-07-30 10:57:48,247 [INFO]     LogisticRegression: PR-AUC=0.1651, Best F1=0.3368, Loc median=0.0
+2026-07-30 10:57:48,591 [INFO]     SVM: PR-AUC=0.1068, Best F1=0.2318, Loc median=0.0
+2026-07-30 10:57:48,638 [INFO]     kNN: PR-AUC=0.1005, Best F1=0.1915, Loc median=0.0
+2026-07-30 10:57:49,294 [INFO]     RandomForest: PR-AUC=0.0940, Best F1=0.2047, Loc median=0.0
+2026-07-30 10:57:49,869 [INFO]     XGBoost: PR-AUC=0.0979, Best F1=0.2077, Loc median=0.0
+2026-07-30 10:57:49,870 [INFO] 
+  --- Repeat 7/10 (seed=48) ---
+2026-07-30 10:57:49,872 [INFO]     Train+Val: 31 passes, 1110 windows (pos=145)
+2026-07-30 10:57:49,872 [INFO]     Test: 7 passes, 255 windows (pos=27)
+2026-07-30 10:58:01,419 [INFO]     LogisticRegression: PR-AUC=0.1651, Best F1=0.3368, Loc median=0.0
+2026-07-30 10:58:01,811 [INFO]     SVM: PR-AUC=0.1068, Best F1=0.2318, Loc median=0.0
+2026-07-30 10:58:01,848 [INFO]     kNN: PR-AUC=0.1005, Best F1=0.1915, Loc median=0.0
+2026-07-30 10:58:02,493 [INFO]     RandomForest: PR-AUC=0.0895, Best F1=0.1970, Loc median=0.0
+2026-07-30 10:58:03,177 [INFO]     XGBoost: PR-AUC=0.0979, Best F1=0.2077, Loc median=0.0
+2026-07-30 10:58:03,177 [INFO] 
+  --- Repeat 8/10 (seed=49) ---
+2026-07-30 10:58:03,180 [INFO]     Train+Val: 31 passes, 1110 windows (pos=145)
+2026-07-30 10:58:03,180 [INFO]     Test: 7 passes, 255 windows (pos=27)
+2026-07-30 10:58:15,243 [INFO]     LogisticRegression: PR-AUC=0.1651, Best F1=0.3368, Loc median=0.0
+2026-07-30 10:58:15,611 [INFO]     SVM: PR-AUC=0.1068, Best F1=0.2318, Loc median=0.0
+2026-07-30 10:58:15,661 [INFO]     kNN: PR-AUC=0.1005, Best F1=0.1915, Loc median=0.0
+2026-07-30 10:58:16,367 [INFO]     RandomForest: PR-AUC=0.0914, Best F1=0.1978, Loc median=0.0
+2026-07-30 10:58:17,011 [INFO]     XGBoost: PR-AUC=0.0979, Best F1=0.2077, Loc median=0.0
+2026-07-30 10:58:17,011 [INFO] 
+  --- Repeat 9/10 (seed=50) ---
+2026-07-30 10:58:17,014 [INFO]     Train+Val: 31 passes, 1110 windows (pos=145)
+2026-07-30 10:58:17,014 [INFO]     Test: 7 passes, 255 windows (pos=27)
+2026-07-30 10:58:29,451 [INFO]     LogisticRegression: PR-AUC=0.1651, Best F1=0.3368, Loc median=0.0
+2026-07-30 10:58:29,815 [INFO]     SVM: PR-AUC=0.1068, Best F1=0.2318, Loc median=0.0
+2026-07-30 10:58:29,845 [INFO]     kNN: PR-AUC=0.1005, Best F1=0.1915, Loc median=0.0
+2026-07-30 10:58:30,517 [INFO]     RandomForest: PR-AUC=0.0992, Best F1=0.2061, Loc median=0.0
+2026-07-30 10:58:31,117 [INFO]     XGBoost: PR-AUC=0.0979, Best F1=0.2077, Loc median=0.0
+2026-07-30 10:58:31,118 [INFO] 
+  --- Repeat 10/10 (seed=51) ---
+2026-07-30 10:58:31,121 [INFO]     Train+Val: 31 passes, 1110 windows (pos=145)
+2026-07-30 10:58:31,122 [INFO]     Test: 7 passes, 255 windows (pos=27)
+2026-07-30 10:58:42,813 [INFO]     LogisticRegression: PR-AUC=0.1651, Best F1=0.3368, Loc median=0.0
+2026-07-30 10:58:43,148 [INFO]     SVM: PR-AUC=0.1068, Best F1=0.2318, Loc median=0.0
+2026-07-30 10:58:43,183 [INFO]     kNN: PR-AUC=0.1005, Best F1=0.1915, Loc median=0.0
+2026-07-30 10:58:43,898 [INFO]     RandomForest: PR-AUC=0.0944, Best F1=0.2186, Loc median=0.0
+2026-07-30 10:58:44,549 [INFO]     XGBoost: PR-AUC=0.0979, Best F1=0.2077, Loc median=0.0
+2026-07-30 10:58:44,549 [INFO] 
+======================================================================
+2026-07-30 10:58:44,549 [INFO] SCALE 125m
+2026-07-30 10:58:44,549 [INFO] ======================================================================
+2026-07-30 10:58:44,562 [INFO]   Total: 38 passes, 1555 windows, pos_ratio=0.0945
+2026-07-30 10:58:44,562 [INFO] 
+  --- Repeat 1/10 (seed=42) ---
+2026-07-30 10:58:44,564 [INFO]     Train+Val: 31 passes, 1265 windows (pos=120)
+2026-07-30 10:58:44,564 [INFO]     Test: 7 passes, 290 windows (pos=27)
+2026-07-30 10:58:57,741 [INFO]     LogisticRegression: PR-AUC=0.1544, Best F1=0.2979, Loc median=0.0
+2026-07-30 10:58:58,548 [INFO]     SVM: PR-AUC=0.0837, Best F1=0.1908, Loc median=0.0
+2026-07-30 10:58:58,603 [INFO]     kNN: PR-AUC=0.0869, Best F1=0.1703, Loc median=0.0
+2026-07-30 10:58:59,352 [INFO]     RandomForest: PR-AUC=0.0637, Best F1=0.1709, Loc median=0.0
+2026-07-30 10:59:00,422 [INFO]     XGBoost: PR-AUC=0.0753, Best F1=0.1831, Loc median=0.0
+2026-07-30 10:59:00,440 [INFO] 
+  --- Repeat 2/10 (seed=43) ---
+2026-07-30 10:59:00,444 [INFO]     Train+Val: 31 passes, 1265 windows (pos=120)
+2026-07-30 10:59:00,444 [INFO]     Test: 7 passes, 290 windows (pos=27)
+2026-07-30 10:59:13,654 [INFO]     LogisticRegression: PR-AUC=0.1544, Best F1=0.2979, Loc median=0.0
+2026-07-30 10:59:14,476 [INFO]     SVM: PR-AUC=0.0837, Best F1=0.1908, Loc median=0.0
+2026-07-30 10:59:14,530 [INFO]     kNN: PR-AUC=0.0869, Best F1=0.1703, Loc median=0.0
+2026-07-30 10:59:15,247 [INFO]     RandomForest: PR-AUC=0.0696, Best F1=0.1788, Loc median=0.0
+2026-07-30 10:59:16,303 [INFO]     XGBoost: PR-AUC=0.0753, Best F1=0.1831, Loc median=0.0
+2026-07-30 10:59:16,303 [INFO] 
+  --- Repeat 3/10 (seed=44) ---
+2026-07-30 10:59:16,306 [INFO]     Train+Val: 31 passes, 1265 windows (pos=120)
+2026-07-30 10:59:16,306 [INFO]     Test: 7 passes, 290 windows (pos=27)
+2026-07-30 10:59:28,956 [INFO]     LogisticRegression: PR-AUC=0.1544, Best F1=0.2979, Loc median=0.0
+2026-07-30 10:59:29,657 [INFO]     SVM: PR-AUC=0.0836, Best F1=0.1908, Loc median=0.0
+2026-07-30 10:59:29,693 [INFO]     kNN: PR-AUC=0.0869, Best F1=0.1703, Loc median=0.0
+2026-07-30 10:59:30,363 [INFO]     RandomForest: PR-AUC=0.0749, Best F1=0.1971, Loc median=0.0
+2026-07-30 10:59:31,368 [INFO]     XGBoost: PR-AUC=0.0753, Best F1=0.1831, Loc median=0.0
+2026-07-30 10:59:31,370 [INFO] 
+  --- Repeat 4/10 (seed=45) ---
+2026-07-30 10:59:31,373 [INFO]     Train+Val: 31 passes, 1265 windows (pos=120)
+2026-07-30 10:59:31,373 [INFO]     Test: 7 passes, 290 windows (pos=27)
+2026-07-30 10:59:44,421 [INFO]     LogisticRegression: PR-AUC=0.1544, Best F1=0.2979, Loc median=0.0
+2026-07-30 10:59:45,093 [INFO]     SVM: PR-AUC=0.0837, Best F1=0.1908, Loc median=0.0
+2026-07-30 10:59:45,138 [INFO]     kNN: PR-AUC=0.0869, Best F1=0.1703, Loc median=0.0
+2026-07-30 10:59:45,842 [INFO]     RandomForest: PR-AUC=0.0771, Best F1=0.1888, Loc median=0.0
+2026-07-30 10:59:46,892 [INFO]     XGBoost: PR-AUC=0.0753, Best F1=0.1831, Loc median=0.0
+2026-07-30 10:59:46,893 [INFO] 
+  --- Repeat 5/10 (seed=46) ---
+2026-07-30 10:59:46,896 [INFO]     Train+Val: 31 passes, 1265 windows (pos=120)
+2026-07-30 10:59:46,896 [INFO]     Test: 7 passes, 290 windows (pos=27)
+2026-07-30 11:00:00,038 [INFO]     LogisticRegression: PR-AUC=0.1544, Best F1=0.2979, Loc median=0.0
+2026-07-30 11:00:00,700 [INFO]     SVM: PR-AUC=0.0837, Best F1=0.1908, Loc median=0.0
+2026-07-30 11:00:00,777 [INFO]     kNN: PR-AUC=0.0869, Best F1=0.1703, Loc median=0.0
+2026-07-30 11:00:01,461 [INFO]     RandomForest: PR-AUC=0.0701, Best F1=0.1788, Loc median=0.0
+2026-07-30 11:00:02,341 [INFO]     XGBoost: PR-AUC=0.0753, Best F1=0.1831, Loc median=0.0
+2026-07-30 11:00:02,341 [INFO] 
+  --- Repeat 6/10 (seed=47) ---
+2026-07-30 11:00:02,343 [INFO]     Train+Val: 31 passes, 1265 windows (pos=120)
+2026-07-30 11:00:02,343 [INFO]     Test: 7 passes, 290 windows (pos=27)
+2026-07-30 11:00:16,131 [INFO]     LogisticRegression: PR-AUC=0.1544, Best F1=0.2979, Loc median=0.0
+2026-07-30 11:00:16,807 [INFO]     SVM: PR-AUC=0.0838, Best F1=0.1908, Loc median=0.0
+2026-07-30 11:00:16,859 [INFO]     kNN: PR-AUC=0.0869, Best F1=0.1703, Loc median=0.0
+2026-07-30 11:00:17,520 [INFO]     RandomForest: PR-AUC=0.0645, Best F1=0.1725, Loc median=0.0
+2026-07-30 11:00:18,346 [INFO]     XGBoost: PR-AUC=0.0753, Best F1=0.1831, Loc median=0.0
+2026-07-30 11:00:18,347 [INFO] 
+  --- Repeat 7/10 (seed=48) ---
+2026-07-30 11:00:18,348 [INFO]     Train+Val: 31 passes, 1265 windows (pos=120)
+2026-07-30 11:00:18,348 [INFO]     Test: 7 passes, 290 windows (pos=27)
+2026-07-30 11:00:31,671 [INFO]     LogisticRegression: PR-AUC=0.1544, Best F1=0.2979, Loc median=0.0
+2026-07-30 11:00:32,274 [INFO]     SVM: PR-AUC=0.0839, Best F1=0.1908, Loc median=0.0
+2026-07-30 11:00:32,319 [INFO]     kNN: PR-AUC=0.0869, Best F1=0.1703, Loc median=0.0
+2026-07-30 11:00:32,998 [INFO]     RandomForest: PR-AUC=0.0685, Best F1=0.1720, Loc median=0.0
+2026-07-30 11:00:33,869 [INFO]     XGBoost: PR-AUC=0.0753, Best F1=0.1831, Loc median=0.0
+2026-07-30 11:00:33,870 [INFO] 
+  --- Repeat 8/10 (seed=49) ---
+2026-07-30 11:00:33,872 [INFO]     Train+Val: 31 passes, 1265 windows (pos=120)
+2026-07-30 11:00:33,872 [INFO]     Test: 7 passes, 290 windows (pos=27)
+2026-07-30 11:00:47,243 [INFO]     LogisticRegression: PR-AUC=0.1544, Best F1=0.2979, Loc median=0.0
+2026-07-30 11:00:48,013 [INFO]     SVM: PR-AUC=0.0836, Best F1=0.1908, Loc median=0.0
+2026-07-30 11:00:48,061 [INFO]     kNN: PR-AUC=0.0869, Best F1=0.1703, Loc median=0.0
+2026-07-30 11:00:48,744 [INFO]     RandomForest: PR-AUC=0.0637, Best F1=0.1703, Loc median=0.0
+2026-07-30 11:00:49,595 [INFO]     XGBoost: PR-AUC=0.0753, Best F1=0.1831, Loc median=0.0
+2026-07-30 11:00:49,595 [INFO] 
+  --- Repeat 9/10 (seed=50) ---
+2026-07-30 11:00:49,599 [INFO]     Train+Val: 31 passes, 1265 windows (pos=120)
+2026-07-30 11:00:49,599 [INFO]     Test: 7 passes, 290 windows (pos=27)
+2026-07-30 11:01:02,881 [INFO]     LogisticRegression: PR-AUC=0.1544, Best F1=0.2979, Loc median=0.0
+2026-07-30 11:01:03,676 [INFO]     SVM: PR-AUC=0.0837, Best F1=0.1908, Loc median=0.0
+2026-07-30 11:01:03,729 [INFO]     kNN: PR-AUC=0.0869, Best F1=0.1703, Loc median=0.0
+2026-07-30 11:01:04,441 [INFO]     RandomForest: PR-AUC=0.0729, Best F1=0.1882, Loc median=0.0
+2026-07-30 11:01:05,301 [INFO]     XGBoost: PR-AUC=0.0753, Best F1=0.1831, Loc median=0.0
+2026-07-30 11:01:05,301 [INFO] 
+  --- Repeat 10/10 (seed=51) ---
+2026-07-30 11:01:05,304 [INFO]     Train+Val: 31 passes, 1265 windows (pos=120)
+2026-07-30 11:01:05,305 [INFO]     Test: 7 passes, 290 windows (pos=27)
+2026-07-30 11:01:18,921 [INFO]     LogisticRegression: PR-AUC=0.1544, Best F1=0.2979, Loc median=0.0
+2026-07-30 11:01:19,622 [INFO]     SVM: PR-AUC=0.0837, Best F1=0.1908, Loc median=0.0
+2026-07-30 11:01:19,675 [INFO]     kNN: PR-AUC=0.0869, Best F1=0.1703, Loc median=0.0
+2026-07-30 11:01:20,434 [INFO]     RandomForest: PR-AUC=0.0716, Best F1=0.1857, Loc median=0.0
+2026-07-30 11:01:21,232 [INFO]     XGBoost: PR-AUC=0.0753, Best F1=0.1831, Loc median=0.0
+2026-07-30 11:01:21,232 [INFO] 
+======================================================================
+2026-07-30 11:01:21,232 [INFO] SCALE 50m
+2026-07-30 11:01:21,232 [INFO] ======================================================================
+2026-07-30 11:01:21,256 [INFO]   Total: 38 passes, 1669 windows, pos_ratio=0.0791
+2026-07-30 11:01:21,256 [INFO] 
+  --- Repeat 1/10 (seed=42) ---
+2026-07-30 11:01:21,260 [INFO]     Train+Val: 31 passes, 1358 windows (pos=105)
+2026-07-30 11:01:21,260 [INFO]     Test: 7 passes, 311 windows (pos=27)
+2026-07-30 11:01:36,643 [INFO]     LogisticRegression: PR-AUC=0.0875, Best F1=0.1984, Loc median=0.0
+2026-07-30 11:01:37,397 [INFO]     SVM: PR-AUC=0.0738, Best F1=0.1672, Loc median=0.0
+2026-07-30 11:01:37,463 [INFO]     kNN: PR-AUC=0.0827, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:01:38,223 [INFO]     RandomForest: PR-AUC=0.0595, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:01:39,342 [INFO]     XGBoost: PR-AUC=0.1086, Best F1=0.1778, Loc median=0.0
+2026-07-30 11:01:39,354 [INFO] 
+  --- Repeat 2/10 (seed=43) ---
+2026-07-30 11:01:39,356 [INFO]     Train+Val: 31 passes, 1358 windows (pos=105)
+2026-07-30 11:01:39,356 [INFO]     Test: 7 passes, 311 windows (pos=27)
+2026-07-30 11:01:55,024 [INFO]     LogisticRegression: PR-AUC=0.0875, Best F1=0.1984, Loc median=0.0
+2026-07-30 11:01:55,686 [INFO]     SVM: PR-AUC=0.0738, Best F1=0.1672, Loc median=0.0
+2026-07-30 11:01:55,744 [INFO]     kNN: PR-AUC=0.0827, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:01:56,496 [INFO]     RandomForest: PR-AUC=0.0628, Best F1=0.1627, Loc median=0.0
+2026-07-30 11:01:57,615 [INFO]     XGBoost: PR-AUC=0.1086, Best F1=0.1778, Loc median=0.0
+2026-07-30 11:01:57,616 [INFO] 
+  --- Repeat 3/10 (seed=44) ---
+2026-07-30 11:01:57,619 [INFO]     Train+Val: 31 passes, 1358 windows (pos=105)
+2026-07-30 11:01:57,620 [INFO]     Test: 7 passes, 311 windows (pos=27)
+2026-07-30 11:02:12,803 [INFO]     LogisticRegression: PR-AUC=0.0875, Best F1=0.1984, Loc median=0.0
+2026-07-30 11:02:13,498 [INFO]     SVM: PR-AUC=0.0738, Best F1=0.1672, Loc median=0.0
+2026-07-30 11:02:13,542 [INFO]     kNN: PR-AUC=0.0827, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:02:14,256 [INFO]     RandomForest: PR-AUC=0.0606, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:02:15,275 [INFO]     XGBoost: PR-AUC=0.1086, Best F1=0.1778, Loc median=0.0
+2026-07-30 11:02:15,276 [INFO] 
+  --- Repeat 4/10 (seed=45) ---
+2026-07-30 11:02:15,280 [INFO]     Train+Val: 31 passes, 1358 windows (pos=105)
+2026-07-30 11:02:15,280 [INFO]     Test: 7 passes, 311 windows (pos=27)
+2026-07-30 11:02:30,036 [INFO]     LogisticRegression: PR-AUC=0.0875, Best F1=0.1984, Loc median=0.0
+2026-07-30 11:02:30,830 [INFO]     SVM: PR-AUC=0.0738, Best F1=0.1672, Loc median=0.0
+2026-07-30 11:02:30,894 [INFO]     kNN: PR-AUC=0.0827, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:02:31,613 [INFO]     RandomForest: PR-AUC=0.0622, Best F1=0.1651, Loc median=0.0
+2026-07-30 11:02:32,518 [INFO]     XGBoost: PR-AUC=0.1086, Best F1=0.1778, Loc median=0.0
+2026-07-30 11:02:32,518 [INFO] 
+  --- Repeat 5/10 (seed=46) ---
+2026-07-30 11:02:32,520 [INFO]     Train+Val: 31 passes, 1358 windows (pos=105)
+2026-07-30 11:02:32,522 [INFO]     Test: 7 passes, 311 windows (pos=27)
+2026-07-30 11:02:47,688 [INFO]     LogisticRegression: PR-AUC=0.0875, Best F1=0.1984, Loc median=0.0
+2026-07-30 11:02:48,504 [INFO]     SVM: PR-AUC=0.0738, Best F1=0.1672, Loc median=0.0
+2026-07-30 11:02:48,564 [INFO]     kNN: PR-AUC=0.0827, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:02:49,267 [INFO]     RandomForest: PR-AUC=0.0581, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:02:50,145 [INFO]     XGBoost: PR-AUC=0.1086, Best F1=0.1778, Loc median=0.0
+2026-07-30 11:02:50,145 [INFO] 
+  --- Repeat 6/10 (seed=47) ---
+2026-07-30 11:02:50,148 [INFO]     Train+Val: 31 passes, 1358 windows (pos=105)
+2026-07-30 11:02:50,148 [INFO]     Test: 7 passes, 311 windows (pos=27)
+2026-07-30 11:03:05,260 [INFO]     LogisticRegression: PR-AUC=0.0875, Best F1=0.1984, Loc median=0.0
+2026-07-30 11:03:05,936 [INFO]     SVM: PR-AUC=0.0739, Best F1=0.1672, Loc median=0.0
+2026-07-30 11:03:05,984 [INFO]     kNN: PR-AUC=0.0827, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:03:06,699 [INFO]     RandomForest: PR-AUC=0.0596, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:03:07,637 [INFO]     XGBoost: PR-AUC=0.1086, Best F1=0.1778, Loc median=0.0
+2026-07-30 11:03:07,638 [INFO] 
+  --- Repeat 7/10 (seed=48) ---
+2026-07-30 11:03:07,641 [INFO]     Train+Val: 31 passes, 1358 windows (pos=105)
+2026-07-30 11:03:07,642 [INFO]     Test: 7 passes, 311 windows (pos=27)
+2026-07-30 11:03:22,908 [INFO]     LogisticRegression: PR-AUC=0.0875, Best F1=0.1984, Loc median=0.0
+2026-07-30 11:03:23,674 [INFO]     SVM: PR-AUC=0.0738, Best F1=0.1672, Loc median=0.0
+2026-07-30 11:03:23,735 [INFO]     kNN: PR-AUC=0.0827, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:03:24,517 [INFO]     RandomForest: PR-AUC=0.0631, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:03:25,768 [INFO]     XGBoost: PR-AUC=0.1086, Best F1=0.1778, Loc median=0.0
+2026-07-30 11:03:25,768 [INFO] 
+  --- Repeat 8/10 (seed=49) ---
+2026-07-30 11:03:25,772 [INFO]     Train+Val: 31 passes, 1358 windows (pos=105)
+2026-07-30 11:03:25,772 [INFO]     Test: 7 passes, 311 windows (pos=27)
+2026-07-30 11:03:40,199 [INFO]     LogisticRegression: PR-AUC=0.0875, Best F1=0.1984, Loc median=0.0
+2026-07-30 11:03:40,963 [INFO]     SVM: PR-AUC=0.0739, Best F1=0.1672, Loc median=0.0
+2026-07-30 11:03:41,033 [INFO]     kNN: PR-AUC=0.0827, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:03:41,926 [INFO]     RandomForest: PR-AUC=0.0588, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:03:43,199 [INFO]     XGBoost: PR-AUC=0.1086, Best F1=0.1778, Loc median=0.0
+2026-07-30 11:03:43,199 [INFO] 
+  --- Repeat 9/10 (seed=50) ---
+2026-07-30 11:03:43,202 [INFO]     Train+Val: 31 passes, 1358 windows (pos=105)
+2026-07-30 11:03:43,203 [INFO]     Test: 7 passes, 311 windows (pos=27)
+2026-07-30 11:03:57,879 [INFO]     LogisticRegression: PR-AUC=0.0875, Best F1=0.1984, Loc median=0.0
+2026-07-30 11:03:58,612 [INFO]     SVM: PR-AUC=0.0739, Best F1=0.1672, Loc median=0.0
+2026-07-30 11:03:58,656 [INFO]     kNN: PR-AUC=0.0827, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:03:59,366 [INFO]     RandomForest: PR-AUC=0.0603, Best F1=0.1607, Loc median=0.0
+2026-07-30 11:04:00,235 [INFO]     XGBoost: PR-AUC=0.1086, Best F1=0.1778, Loc median=0.0
+2026-07-30 11:04:00,235 [INFO] 
+  --- Repeat 10/10 (seed=51) ---
+2026-07-30 11:04:00,238 [INFO]     Train+Val: 31 passes, 1358 windows (pos=105)
+2026-07-30 11:04:00,238 [INFO]     Test: 7 passes, 311 windows (pos=27)
+2026-07-30 11:04:14,990 [INFO]     LogisticRegression: PR-AUC=0.0875, Best F1=0.1984, Loc median=0.0
+2026-07-30 11:04:15,784 [INFO]     SVM: PR-AUC=0.0738, Best F1=0.1672, Loc median=0.0
+2026-07-30 11:04:15,837 [INFO]     kNN: PR-AUC=0.0827, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:04:16,527 [INFO]     RandomForest: PR-AUC=0.0594, Best F1=0.1598, Loc median=0.0
+2026-07-30 11:04:17,463 [INFO]     XGBoost: PR-AUC=0.1086, Best F1=0.1778, Loc median=0.0
+2026-07-30 11:04:17,463 [INFO] 
+======================================================================
+2026-07-30 11:04:17,463 [INFO] COMPUTING FINAL METRICS
+2026-07-30 11:04:17,463 [INFO] ======================================================================
+2026-07-30 11:04:17,464 [INFO] Total training time: 469.3s (7.8 min)
+2026-07-30 11:04:33,796 [INFO] Saved baseline report
+2026-07-30 11:04:33,798 [INFO] Saved bootstrap CI report
+2026-07-30 11:04:33,798 [INFO] 
+======================================================================
+2026-07-30 11:04:33,798 [INFO] SANITY TESTS
+2026-07-30 11:04:33,799 [INFO] ======================================================================
+2026-07-30 11:04:33,799 [INFO] 
+  Scale 250m:
+2026-07-30 11:04:34,655 [INFO]     Time classifier — Year acc: 0.5405775951278267, Month acc: 0.2053738103720291
+2026-07-30 11:04:44,464 [INFO]     Permutation test — p=0.1100, null_95th=0.1772, observed=0.1651
+2026-07-30 11:04:44,464 [WARNING]     ⚠ PR-AUC NOT significantly above permutation null!
+2026-07-30 11:04:44,494 [INFO] 
+  Scale 125m:
+2026-07-30 11:04:45,475 [INFO]     Time classifier — Year acc: 0.5431521527371906, Month acc: 0.11393191116306255
+2026-07-30 11:04:45,475 [INFO] 
+  Scale 50m:
+2026-07-30 11:04:46,448 [INFO]     Time classifier — Year acc: 0.5254438024214713, Month acc: 0.12180491224829844
+2026-07-30 11:04:46,455 [INFO] Saved CV folds summary
+2026-07-30 11:04:46,456 [INFO] 
+======================================================================
+2026-07-30 11:04:46,456 [INFO] GENERATING PLOTS
+2026-07-30 11:04:46,456 [INFO] ======================================================================
+2026-07-30 11:04:48,041 [INFO] Saved PR_curves_summary_40.png
+2026-07-30 11:04:48,540 [INFO] Saved per-scale-comparison-summary.png
+2026-07-30 11:04:49,706 [INFO] Saved conf_matrices_summary_40.png
+2026-07-30 11:04:49,975 [INFO] Saved loc_error_cdf_summary_40.png
+2026-07-30 11:04:49,975 [INFO] 
+======================================================================
+2026-07-30 11:04:49,975 [INFO] PERMUTATION IMPORTANCE
+2026-07-30 11:04:49,976 [INFO] ======================================================================
+2026-07-30 11:05:15,214 [INFO]   RandomForest permutation importance saved (top 5):
+2026-07-30 11:05:15,215 [INFO]     x_energy_max: 0.003222 ± 0.000554
+2026-07-30 11:05:15,216 [INFO]     y_mean_mean: 0.002506 ± 0.000536
+2026-07-30 11:05:15,216 [INFO]     z_mean_median: 0.001995 ± 0.000355
+2026-07-30 11:05:15,217 [INFO]     x_dwt_approx_energy_std: 0.001992 ± 0.000544
+2026-07-30 11:05:15,217 [INFO]     x_psd_0-50Hz_max: 0.001666 ± 0.000835
+2026-07-30 11:05:18,921 [INFO]   XGBoost permutation importance saved (top 5):
+2026-07-30 11:05:18,921 [INFO]     z_dwt_level1_energy_std: 0.004630 ± 0.000864
+2026-07-30 11:05:18,921 [INFO]     z_zero_crossing_rate_max: 0.003064 ± 0.000332
+2026-07-30 11:05:18,922 [INFO]     x_crest_factor_max: 0.003016 ± 0.000919
+2026-07-30 11:05:18,922 [INFO]     y_dwt_level1_energy_std: 0.002976 ± 0.000701
+2026-07-30 11:05:18,922 [INFO]     x_dwt_approx_energy_std: 0.002933 ± 0.000903
+2026-07-30 11:05:18,922 [INFO] 
+======================================================================
+2026-07-30 11:05:18,923 [INFO] TRAINING COMPLETE
+2026-07-30 11:05:18,923 [INFO] ======================================================================
+2026-07-30 11:05:18,923 [INFO] Total time: 469.3s (7.8 min)
+2026-07-30 11:05:18,923 [INFO] Outputs:
+2026-07-30 11:05:18,924 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\reports\baseline_strict_new40_report.json
+2026-07-30 11:05:18,926 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\reports\bootstrap_ci_pr_auc.json
+2026-07-30 11:05:18,927 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\plots\PR_curves_summary_40.png
+2026-07-30 11:05:18,928 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\plots\per-scale-comparison-summary.png
+2026-07-30 11:05:18,929 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\plots\conf_matrices_summary_40.png
+2026-07-30 11:05:18,931 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\plots\loc_error_cdf_summary_40.png
+2026-07-30 11:05:18,932 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\data\cv_folds_summary_40.json
+2026-07-30 11:05:18,933 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\models\LogisticRegression_best_summary_40.joblib
+2026-07-30 11:05:18,935 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\models\RandomForest_best_summary_40.joblib
+2026-07-30 11:05:18,936 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\models\XGBoost_best_summary_40.joblib
+2026-07-30 11:05:18,937 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\models\SVM_best_summary_40.joblib
+2026-07-30 11:05:18,938 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\models\kNN_best_summary_40.joblib
+2026-07-30 11:05:18,939 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\models\scaler_summary_40.joblib
+2026-07-30 11:05:18,941 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\reports\feature_importance_RandomForest.csv
+2026-07-30 11:05:18,942 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\reports\feature_importance_XGBoost.csv
+2026-07-30 11:05:18,943 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\reports\feature_importance_RandomForest_permutation.csv
+2026-07-30 11:05:18,945 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\reports\feature_importance_XGBoost_permutation.csv
+2026-07-30 11:05:18,946 [INFO]   [✓] D:\RAILWAY\workspace\region2\experiments\logs\training_summary_40.log

@@ -1,0 +1,170 @@
+{
+  "status": "completed",
+  "audit_started_utc": "2026-09-12T03:15:13.272618+00:00",
+  "source_run_directory": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_cross_year\\run_20260912_110320",
+  "source_manifest_status": "completed",
+  "input_sha256_before": {
+    "test_window_predictions.csv": "56b1f21d7ec2a0bc0222e1f233e54024ad3ddc7aa9a1b9a2dc24fb1dada072e5",
+    "summary.json": "bee8c129e011e9bb8d758e8371e90d6cfcae5bc43d81672795a0083f6948a591",
+    "run_manifest.json": "71949d83abe5f99346043a7e9e6210ef64b107fb0bcf43d04404d37a2fe5efdb",
+    "per_pass_metrics.csv": "9767fc36c6e9965da43eee3e5dd181e3b8ba68cb1723a97283a819ba86e0a9ea"
+  },
+  "input_sha256_after": {
+    "test_window_predictions.csv": "56b1f21d7ec2a0bc0222e1f233e54024ad3ddc7aa9a1b9a2dc24fb1dada072e5",
+    "summary.json": "bee8c129e011e9bb8d758e8371e90d6cfcae5bc43d81672795a0083f6948a591",
+    "run_manifest.json": "71949d83abe5f99346043a7e9e6210ef64b107fb0bcf43d04404d37a2fe5efdb",
+    "per_pass_metrics.csv": "9767fc36c6e9965da43eee3e5dd181e3b8ba68cb1723a97283a819ba86e0a9ea"
+  },
+  "known_values": {
+    "A": {
+      "raw": 0.4942599192094487,
+      "normalized": 0.462989573738669
+    },
+    "C": {
+      "raw": 0.5675302984621079,
+      "normalized": 0.6811319087415221
+    }
+  },
+  "verification": {
+    "prediction_columns": true,
+    "window_count": true,
+    "pass_count": true,
+    "feature_row_index_unique": true,
+    "pass_center_pos_unique": true,
+    "labels_binary": true,
+    "probabilities_finite_and_bounded": true,
+    "all_test_passes_2015": true,
+    "both_class_pass_count": 154,
+    "single_class_pass_count": 67,
+    "A_known_values": {
+      "raw": {
+        "actual": 0.4942599192094487,
+        "expected": 0.4942599192094487,
+        "difference": 0.0,
+        "match_rtol_0_atol_1e-12": true
+      },
+      "normalized": {
+        "actual": 0.462989573738669,
+        "expected": 0.462989573738669,
+        "difference": 0.0,
+        "match_rtol_0_atol_1e-12": true
+      }
+    },
+    "C_known_values": {
+      "raw": {
+        "actual": 0.5675302984621079,
+        "expected": 0.5675302984621079,
+        "difference": 0.0,
+        "match_rtol_0_atol_1e-12": true
+      },
+      "normalized": {
+        "actual": 0.6811319087415221,
+        "expected": 0.6811319087415221,
+        "difference": 0.0,
+        "match_rtol_0_atol_1e-12": true
+      }
+    },
+    "B_C_same_window_set": true,
+    "composition_sums_to_all": true,
+    "per_pass_cross_check": {
+      "rows": 221,
+      "pass_set_match": true,
+      "both_class_metric_rows_match": true,
+      "max_abs_difference": 1.1102230246251565e-16
+    },
+    "input_hashes_unchanged": true
+  },
+  "pass_group_composition": [
+    {
+      "pass_group": "both_class",
+      "pass_count": 154,
+      "window_count": 33200,
+      "positive_windows": 14339,
+      "negative_windows": 18861,
+      "positive_rate": 0.43189759036144576
+    },
+    {
+      "pass_group": "all_positive",
+      "pass_count": 0,
+      "window_count": 0,
+      "positive_windows": 0,
+      "negative_windows": 0,
+      "positive_rate": NaN
+    },
+    {
+      "pass_group": "all_negative",
+      "pass_count": 67,
+      "window_count": 14413,
+      "positive_windows": 0,
+      "negative_windows": 14413,
+      "positive_rate": 0.0
+    }
+  ],
+  "aggregation_results": [
+    {
+      "aggregation": "A",
+      "description_cn": "全部221趟·全部窗口合并",
+      "aggregation_method": "pooled_window_AP",
+      "pass_count": 221,
+      "window_count": 47613,
+      "positive_windows": 14339,
+      "negative_windows": 33274,
+      "positive_rate": 0.3011572469703652,
+      "raw_ap": 0.4942599192094487,
+      "normalized_ap": 0.462989573738669,
+      "delta_normalized_minus_raw": -0.03127034547077967,
+      "direction": "负向（归一化 AP 低于 Raw）"
+    },
+    {
+      "aggregation": "B",
+      "description_cn": "双类154趟·全部窗口合并",
+      "aggregation_method": "pooled_window_AP",
+      "pass_count": 154,
+      "window_count": 33200,
+      "positive_windows": 14339,
+      "negative_windows": 18861,
+      "positive_rate": 0.43189759036144576,
+      "raw_ap": 0.5506870305771734,
+      "normalized_ap": 0.637275442500211,
+      "delta_normalized_minus_raw": 0.08658841192303757,
+      "direction": "正向（归一化 AP 高于 Raw）"
+    },
+    {
+      "aggregation": "C",
+      "description_cn": "双类154趟·逐趟AP等权均值",
+      "aggregation_method": "mean_of_per_pass_AP",
+      "pass_count": 154,
+      "window_count": 33200,
+      "positive_windows": 14339,
+      "negative_windows": 18861,
+      "positive_rate": 0.43189759036144576,
+      "raw_ap": 0.5675302984621079,
+      "normalized_ap": 0.6811319087415221,
+      "delta_normalized_minus_raw": 0.11360161027941418,
+      "direction": "正向（归一化 AP 高于 Raw）"
+    }
+  ],
+  "metric_details": {
+    "A": {
+      "raw": 0.4942599192094487,
+      "normalized": 0.462989573738669
+    },
+    "B": {
+      "raw": 0.5506870305771734,
+      "normalized": 0.637275442500211
+    },
+    "C": {
+      "raw": 0.5675302984621079,
+      "normalized": 0.6811319087415221
+    },
+    "per_pass_count_for_C": 154
+  },
+  "interpretation": {
+    "A_vs_B": "sample_scope_change_only",
+    "B_vs_C": "aggregation_method_change_only",
+    "main_metric": "A_all_windows_pooled_AP",
+    "causal_decomposition": "not performed",
+    "significance_test": "not performed"
+  },
+  "script_sha256": "0a6c2c17c58ffc16354ad7200ffb54a53d404e621b3b011e01c76eb722dea4e0"
+}

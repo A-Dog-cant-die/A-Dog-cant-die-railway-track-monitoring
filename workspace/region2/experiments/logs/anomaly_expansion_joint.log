@@ -1,0 +1,22 @@
+2026-07-30 16:15:43,421 [INFO] ============================================================
+2026-07-30 16:15:43,422 [INFO] P2: IF Anomaly Triage ¡ª 2026-07-30T16:15:43.422980
+2026-07-30 16:15:43,422 [INFO] Loading data...
+2026-07-30 16:15:43,514 [INFO] Expansion_joint: 110 pos, 330 neg (sampled)
+2026-07-30 16:15:43,517 [INFO] Negatives: 1221, Expansion_joint: 110, Other faults: 34
+2026-07-30 16:15:43,517 [INFO] Preprocessing...
+2026-07-30 16:15:44,561 [INFO] Training IsolationForest...
+2026-07-30 16:15:45,537 [INFO] IF trained on 1221 negatives
+2026-07-30 16:15:45,600 [INFO] IF scores: neg_mean=0.3865, exp_mean=0.3491, other_mean=0.4409
+2026-07-30 16:15:45,632 [INFO] Computing per-pass and per-event statistics...
+2026-07-30 16:15:45,633 [INFO] Saving outputs...
+2026-07-30 16:15:45,644 [INFO] Saved:
+2026-07-30 16:15:45,645 [INFO]   d:\RAILWAY\workspace\region2\experiments\anomaly\expansion_joint_candidates_if.json
+2026-07-30 16:15:45,645 [INFO]   d:\RAILWAY\workspace\region2\experiments\anomaly\expansion_joint_candidate_merged.csv (110 rows)
+2026-07-30 16:15:45,645 [INFO]   d:\RAILWAY\workspace\region2\experiments\anomaly\expansion_joint_candidates_high100.csv (100 rows)
+2026-07-30 16:15:45,645 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:15:45,645 [INFO] IF Anomaly Triage Summary:
+2026-07-30 16:15:45,645 [INFO]   Expansion_joint |d|_IF = -0.627
+2026-07-30 16:15:45,645 [INFO]   High tier: 100 candidates for human review
+2026-07-30 16:15:45,645 [INFO]   Top 3 passes by anomaly: [('20150730_1', '0.331'), ('20150730_2', '0.327'), ('20151001_1', '0.389'), ('20151008_1', '0.358'), ('20151015_1', '0.343')]
+2026-07-30 16:15:45,646 [INFO]   High-tier pass distribution: {'20150730_1': 23, '20151001_1': 22, '20151015_1': 22, '20151008_1': 20, '20150730_2': 13}
+2026-07-30 16:15:45,646 [INFO] DONE

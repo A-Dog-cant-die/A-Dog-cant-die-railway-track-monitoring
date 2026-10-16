@@ -1,0 +1,202 @@
+2026-07-30 17:52:58,720 [INFO] ============================================================
+2026-07-30 17:52:58,720 [INFO] PROMPT A: ComBat + LOPO — 2026-07-30T17:52:58.720436
+2026-07-30 17:52:58,890 [INFO] Data loaded: 1365 windows, 38 passes
+2026-07-30 17:52:58,890 [INFO] ==================================================
+2026-07-30 17:52:58,890 [INFO] FAULT: frog_replacement
+2026-07-30 17:52:58,893 [INFO]   48 windows (12 pos), 27 passes, pos passes: ['20140411_1', '20140502_1']
+2026-07-30 17:52:58,895 [INFO]   [20131227_2] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:52:58,921 [INFO]   [20131227_2] ComBat:    inconclusive
+2026-07-30 17:52:58,922 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:00,190 [INFO]   [20140411_1] Baseline RF: PR-AUC=1.0000 (pos_test=8)
+2026-07-30 17:53:01,500 [INFO]   [20140411_1] ComBat RF:    PR-AUC=0.9318 (pos_test=8)
+2026-07-30 17:53:01,501 [INFO]     Fold time: 2.6s
+2026-07-30 17:53:03,037 [INFO]   [20140502_1] Baseline RF: PR-AUC=0.6792 (pos_test=4)
+2026-07-30 17:53:04,552 [INFO]   [20140502_1] ComBat RF:    PR-AUC=1.0000 (pos_test=4)
+2026-07-30 17:53:04,552 [INFO]     Fold time: 3.0s
+2026-07-30 17:53:04,555 [INFO]   [20140530_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,572 [INFO]   [20140530_1] ComBat:    inconclusive
+2026-07-30 17:53:04,572 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,573 [INFO]   [20140613_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,590 [INFO]   [20140613_1] ComBat:    inconclusive
+2026-07-30 17:53:04,591 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,593 [INFO]   [20140613_3] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,615 [INFO]   [20140613_3] ComBat:    inconclusive
+2026-07-30 17:53:04,615 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,618 [INFO]   [20150507_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,636 [INFO]   [20150507_1] ComBat:    inconclusive
+2026-07-30 17:53:04,636 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,638 [INFO]   [20150522_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,649 [INFO]   [20150522_1] ComBat:    inconclusive
+2026-07-30 17:53:04,649 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,650 [INFO]   [20150611_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,662 [INFO]   [20150611_1] ComBat:    inconclusive
+2026-07-30 17:53:04,662 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,663 [INFO]   [20150730_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,679 [INFO]   [20150730_1] ComBat:    inconclusive
+2026-07-30 17:53:04,679 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,682 [INFO]   [20150730_2] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,703 [INFO]   [20150730_2] ComBat:    inconclusive
+2026-07-30 17:53:04,703 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,704 [INFO]   [20151015_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,722 [INFO]   [20151015_1] ComBat:    inconclusive
+2026-07-30 17:53:04,722 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,723 [INFO]   [20151029_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,747 [INFO]   [20151029_1] ComBat:    inconclusive
+2026-07-30 17:53:04,748 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,751 [INFO]   [20151029_2] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,776 [INFO]   [20151029_2] ComBat:    inconclusive
+2026-07-30 17:53:04,776 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,779 [INFO]   [20151203_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,803 [INFO]   [20151203_1] ComBat:    inconclusive
+2026-07-30 17:53:04,803 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,806 [INFO]   [20160105_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,828 [INFO]   [20160105_1] ComBat:    inconclusive
+2026-07-30 17:53:04,828 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,829 [INFO]   [20160105_4] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,847 [INFO]   [20160105_4] ComBat:    inconclusive
+2026-07-30 17:53:04,847 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,849 [INFO]   [20160105_5] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,874 [INFO]   [20160105_5] ComBat:    inconclusive
+2026-07-30 17:53:04,874 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,877 [INFO]   [20160324_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,895 [INFO]   [20160324_1] ComBat:    inconclusive
+2026-07-30 17:53:04,895 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,897 [INFO]   [20160324_5] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,912 [INFO]   [20160324_5] ComBat:    inconclusive
+2026-07-30 17:53:04,912 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,913 [INFO]   [20160408_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,926 [INFO]   [20160408_1] ComBat:    inconclusive
+2026-07-30 17:53:04,926 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,927 [INFO]   [20160414_2] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,944 [INFO]   [20160414_2] ComBat:    inconclusive
+2026-07-30 17:53:04,945 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,945 [INFO]   [20160414_3] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,961 [INFO]   [20160414_3] ComBat:    inconclusive
+2026-07-30 17:53:04,966 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,968 [INFO]   [20160414_8] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:04,992 [INFO]   [20160414_8] ComBat:    inconclusive
+2026-07-30 17:53:04,992 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:04,993 [INFO]   [20160505_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:05,020 [INFO]   [20160505_1] ComBat:    inconclusive
+2026-07-30 17:53:05,020 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:05,022 [INFO]   [20160505_2] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:05,044 [INFO]   [20160505_2] ComBat:    inconclusive
+2026-07-30 17:53:05,044 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:05,048 [INFO]   [20160519_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:05,072 [INFO]   [20160519_1] ComBat:    inconclusive
+2026-07-30 17:53:05,073 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:05,107 [INFO]   Baseline:   PR-AUC = 0.8396 +/- 0.1604
+2026-07-30 17:53:05,107 [INFO]   ComBat:     PR-AUC = 0.9659 +/- 0.0341
+2026-07-30 17:53:05,107 [INFO]   Bootstrap:  diff=+0.1263, p=0.4920, effective=False
+2026-07-30 17:53:05,107 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\results\combat\LOPO_frog_replacement_combat.json
+2026-07-30 17:53:05,107 [INFO] ==================================================
+2026-07-30 17:53:05,107 [INFO] FAULT: point_replacement
+2026-07-30 17:53:05,109 [INFO]   68 windows (17 pos), 33 passes, pos passes: ['20150313_1', '20150507_1', '20150522_1', '20150611_1']
+2026-07-30 17:53:05,112 [INFO]   [20131227_2] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:05,138 [INFO]   [20131227_2] ComBat:    inconclusive
+2026-07-30 17:53:05,138 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:05,141 [INFO]   [20140411_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:05,157 [INFO]   [20140411_1] ComBat:    inconclusive
+2026-07-30 17:53:05,157 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:05,158 [INFO]   [20140502_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:05,173 [INFO]   [20140502_1] ComBat:    inconclusive
+2026-07-30 17:53:05,173 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:05,174 [INFO]   [20140530_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:05,188 [INFO]   [20140530_1] ComBat:    inconclusive
+2026-07-30 17:53:05,188 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:05,189 [INFO]   [20140613_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:05,205 [INFO]   [20140613_1] ComBat:    inconclusive
+2026-07-30 17:53:05,205 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:05,206 [INFO]   [20140613_3] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:53:05,230 [INFO]   [20140613_3] ComBat:    inconclusive
+2026-07-30 17:53:05,230 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:05,233 [INFO]   [20150313_1] Baseline: inconclusive (pos_test=5)
+2026-07-30 17:53:05,253 [INFO]   [20150313_1] ComBat:    inconclusive
+2026-07-30 17:53:05,254 [INFO]     Fold time: 0.0s
+2026-07-30 17:53:14,526 [INFO]   [20150507_1] Baseline RF: PR-AUC=1.0000 (pos_test=4)
+2026-07-30 17:53:23,840 [INFO]   [20150507_1] ComBat RF:    PR-AUC=1.0000 (pos_test=4)
+2026-07-30 17:53:23,841 [INFO]     Fold time: 18.6s
+2026-07-30 17:53:33,272 [INFO]   [20150522_1] Baseline RF: PR-AUC=1.0000 (pos_test=4)
+2026-07-30 17:53:42,472 [INFO]   [20150522_1] ComBat RF:    PR-AUC=1.0000 (pos_test=4)
+2026-07-30 17:53:42,473 [INFO]     Fold time: 18.6s
+2026-07-30 17:53:51,677 [INFO]   [20150611_1] Baseline RF: PR-AUC=0.7708 (pos_test=4)
+2026-07-30 17:54:00,999 [INFO]   [20150611_1] ComBat RF:    PR-AUC=0.9500 (pos_test=4)
+2026-07-30 17:54:01,000 [INFO]     Fold time: 18.5s
+2026-07-30 17:54:01,004 [INFO]   [20150730_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,031 [INFO]   [20150730_1] ComBat:    inconclusive
+2026-07-30 17:54:01,031 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,033 [INFO]   [20150730_2] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,055 [INFO]   [20150730_2] ComBat:    inconclusive
+2026-07-30 17:54:01,055 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,057 [INFO]   [20151001_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,082 [INFO]   [20151001_1] ComBat:    inconclusive
+2026-07-30 17:54:01,084 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,086 [INFO]   [20151015_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,108 [INFO]   [20151015_1] ComBat:    inconclusive
+2026-07-30 17:54:01,109 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,110 [INFO]   [20151029_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,126 [INFO]   [20151029_1] ComBat:    inconclusive
+2026-07-30 17:54:01,127 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,128 [INFO]   [20151029_2] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,141 [INFO]   [20151029_2] ComBat:    inconclusive
+2026-07-30 17:54:01,141 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,142 [INFO]   [20151203_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,160 [INFO]   [20151203_1] ComBat:    inconclusive
+2026-07-30 17:54:01,160 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,162 [INFO]   [20160105_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,180 [INFO]   [20160105_1] ComBat:    inconclusive
+2026-07-30 17:54:01,180 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,182 [INFO]   [20160105_2] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,202 [INFO]   [20160105_2] ComBat:    inconclusive
+2026-07-30 17:54:01,202 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,203 [INFO]   [20160105_4] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,228 [INFO]   [20160105_4] ComBat:    inconclusive
+2026-07-30 17:54:01,228 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,230 [INFO]   [20160105_5] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,248 [INFO]   [20160105_5] ComBat:    inconclusive
+2026-07-30 17:54:01,249 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,250 [INFO]   [20160105_6] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,267 [INFO]   [20160105_6] ComBat:    inconclusive
+2026-07-30 17:54:01,267 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,269 [INFO]   [20160324_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,295 [INFO]   [20160324_1] ComBat:    inconclusive
+2026-07-30 17:54:01,296 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,297 [INFO]   [20160324_5] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,311 [INFO]   [20160324_5] ComBat:    inconclusive
+2026-07-30 17:54:01,311 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,312 [INFO]   [20160408_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,326 [INFO]   [20160408_1] ComBat:    inconclusive
+2026-07-30 17:54:01,326 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,327 [INFO]   [20160414_2] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,340 [INFO]   [20160414_2] ComBat:    inconclusive
+2026-07-30 17:54:01,340 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,341 [INFO]   [20160414_3] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,355 [INFO]   [20160414_3] ComBat:    inconclusive
+2026-07-30 17:54:01,355 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,357 [INFO]   [20160414_8] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,370 [INFO]   [20160414_8] ComBat:    inconclusive
+2026-07-30 17:54:01,370 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,371 [INFO]   [20160414_9] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,388 [INFO]   [20160414_9] ComBat:    inconclusive
+2026-07-30 17:54:01,388 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,389 [INFO]   [20160505_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,403 [INFO]   [20160505_1] ComBat:    inconclusive
+2026-07-30 17:54:01,403 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,404 [INFO]   [20160505_2] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,418 [INFO]   [20160505_2] ComBat:    inconclusive
+2026-07-30 17:54:01,419 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,419 [INFO]   [20160505_3] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,433 [INFO]   [20160505_3] ComBat:    inconclusive
+2026-07-30 17:54:01,433 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,434 [INFO]   [20160519_1] Baseline: inconclusive (pos_test=0)
+2026-07-30 17:54:01,446 [INFO]   [20160519_1] ComBat:    inconclusive
+2026-07-30 17:54:01,447 [INFO]     Fold time: 0.0s
+2026-07-30 17:54:01,466 [INFO]   Baseline:   PR-AUC = 0.9236 +/- 0.1080
+2026-07-30 17:54:01,466 [INFO]   ComBat:     PR-AUC = 0.9833 +/- 0.0236
+2026-07-30 17:54:01,467 [INFO]   Bootstrap:  diff=+0.0597, p=0.6260, effective=False
+2026-07-30 17:54:01,467 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\results\combat\LOPO_point_replacement_combat.json
+2026-07-30 17:54:01,750 [INFO] ==================================================
+2026-07-30 17:54:01,750 [INFO]   frog_replacement: effective=False, diff=+0.1263, p=0.4920
+2026-07-30 17:54:01,750 [INFO]   point_replacement: effective=False, diff=+0.0597, p=0.6260
+2026-07-30 17:54:01,750 [INFO] Total: 65.9s (1.1 min)
+2026-07-30 17:54:01,750 [INFO] Log: d:\RAILWAY\workspace\region2\experiments\logs\combat_run.log

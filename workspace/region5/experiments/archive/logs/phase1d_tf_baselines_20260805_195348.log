@@ -1,0 +1,19 @@
+======================================================================
+PHASE 1d: TIME-FREQUENCY BASELINES
+STFT (mel-scale) + Wavelet (CWT Morlet) + MFCC
+======================================================================
+
+[1] Loading window metadata...
+  Windows: 112888
+  Valid passes: 583
+  Passes to process: 541
+
+  Feature dimensions per axis:
+    STFT:   ~132d (64 mel bins × 2 stats + 4 global)
+    Wavelet: ~82d (40 scales × 2 stats + 2 global)
+    MFCC:   ~52d  (13 coeffs × 4 stats)
+    Total:  ~266d × 3 axes = ~798d
+
+[2] Extracting T-F features (passes 1→541)...
+  [1] 20131121_1_1_1: 217 windows, 262.6s
+  [2] 20131121_1_1_2: 217 windows, 250.4s

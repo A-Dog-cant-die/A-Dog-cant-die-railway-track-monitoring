@@ -1,0 +1,8 @@
+[10:29:37] REGION 5 COCHLEAR EXPERIMENT ¡ª AUTO-RUNNER
+[10:29:37] Master log: d:\RAILWAY\workspace\region5\experiments\logs\master_20260805_102937.log
+[10:29:37] Python: D:\anaconda\python.exe
+[10:29:37] 
+[10:29:37] ============================================================
+[10:29:37] STEP: 01_extract_cochlear
+[10:29:37] Script: d:\RAILWAY\workspace\region5\src\extract_cochlear_v3.py
+[10:29:37] ============================================================

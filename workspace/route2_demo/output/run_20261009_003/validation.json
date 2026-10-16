@@ -1,0 +1,22 @@
+{
+  "synthetic_analysis_checks": {
+    "passed": 4,
+    "cases": [
+      "transitive grouping",
+      "completion date and washout",
+      "common spatial coverage",
+      "shared-change removal and local-change retention"
+    ]
+  },
+  "notebook_cells_sequentially_executed": 8,
+  "notebook_validation": [
+    "saved-prediction metrics",
+    "training/evaluation year separation",
+    "nested date budgets"
+  ],
+  "separate_jupyter_kernel_used": false,
+  "browser_status": "passed",
+  "browser_selector_checks": 9,
+  "numerical_results_equal_to_run_002": true,
+  "source_and_output_hash_checks": "passed"
+}

@@ -1,0 +1,3 @@
+﻿direction_code,physical_direction,gps_lat_first,gps_lat_last,evidence_file
+1,outbound,40.40686,40.36568,10001_20140911_1_1_5_1gps.mat
+2,inbound,40.36564,40.40691,10006_20140911_1_1_5_2gps.mat

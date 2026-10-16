@@ -1,0 +1,54 @@
+{
+  "status": "complete",
+  "reported_date": "2026-10-09",
+  "execution_utc": "2026-10-09T12:45:41.050674+00:00",
+  "config": {
+    "lookback_days": 60,
+    "washout_days": 7,
+    "campaign_gap_days": 30,
+    "tolerance_m": 75.0,
+    "control_buffer_m": 300.0,
+    "spatial_bin_m": 250.0,
+    "min_dates_per_side": 2,
+    "bootstrap_draws": 1000,
+    "seed": 42,
+    "report_date": "2026-10-09"
+  },
+  "python": "3.9.21",
+  "inputs": {
+    "features": {
+      "path": "workspace\\region5\\data_processed\\features_region5_cochlear_v3.parquet",
+      "sha256": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f"
+    },
+    "windows": {
+      "path": "workspace\\region5\\data_processed\\windows_region5.parquet",
+      "sha256": "f8a5f06802a0d6b8b3a507159319f49f3afe9d569ae8e777a12fd120363a5ec1"
+    },
+    "events": {
+      "path": "railwaydata\\maintenance_event_spatial_candidates_all.csv",
+      "sha256": "dae8ea5e5a0b2fcf9d95df33c2accb73e52594263fea163ec6af0a5244b43c5d"
+    },
+    "labels": {
+      "path": "workspace\\region5\\data_processed\\labels_strict60_region5.csv",
+      "sha256": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631"
+    }
+  },
+  "source_sha256": "012f16fc8b074b80a3baf6d789fdde2a0de915dd35a0c5fdfb5c58de2018984f",
+  "outputs_sha256": {
+    "demo.html": "0d44b5ad6db3081cb87a47435261b4c07be1e48479755062c73ccad35c761396",
+    "development_predictions.csv": "7ca6a393aa63b7de28dcc401a73715fb98c9c7d4f918e487d4f41b6746182937",
+    "labelled_dates.csv": "dc446721b50ef0344ef9668bb9eb35ab5c88c244f7e31b920f4bc79ba3b3cdb3",
+    "label_budget.csv": "40677a81c94ca86e5757f8d0ed5ef0a4b3dae6c53c3be7e2fb145d8e6a41870f",
+    "results.json": "f79be05b67d4bd4e7d6af0b11d697575248648b87bba5db430df308ad4e31b01",
+    "RESULTS_CN.md": "62ba38ce05ac28fb12fd494a5bb52b033727f5169c98ff2c3c3b6a7378beea65",
+    "v0_coverage.csv": "c88189fd07830d1bb822a2921b0b34e2c0029894f8cb19b56fc2b1a5e4efe3f6",
+    "v0_effects.csv": "dccbc6ca621c23cc7cc8051a2cbacda2db4861f183403053ca9d77d3da637115",
+    "v0_trajectories.csv": "0a6f1d682ac7413b84dae67d8c903234be3b1a811ed73142b95a401627d836fd",
+    "v1_coverage.csv": "560705a89a42ed4b6024f8888d08bf2b604e3d03ef1f8a5aa7528ef541955a2b",
+    "v1_effects.csv": "3c9b3fa9fd4831a16887ddf058bb821b34428eb6bdcbfd2cc0d575644dbe1a3a",
+    "v1_trajectories.csv": "0ed489e572dea01b3b3c7e0fb13cba31923452723f963cf111757d8be3036d72",
+    "v2_coverage.csv": "7266ea053d0b249d5fd057d0a1339e34bf59b58d68671aaa51908654abab59ed",
+    "v2_effects.csv": "13ea297ef276f79fc44b19a9848fbdd3502443086cdf74e25c03f09d87bc0b59",
+    "v2_trajectories.csv": "47c3e70abc93d4ded32d58de116312b76671a5ec228c44e64fc45109dd571246"
+  }
+}

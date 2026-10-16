@@ -1,0 +1,102 @@
+================================================================================
+COCHLEAR MULTI-VARIANT EVALUATION — Region 5 Tamping
+================================================================================
+
+Loading: features_region5_cochlear_v3.parquet...
+  Shape: (112888, 904)
+
+Column breakdown:
+  Energy:         30
+  Statistical:    69
+  Cochlear total: 846
+    coch_low: 174
+    coch_mid: 282
+    coch_wide: 390
+    ch_energy: 0
+    ch_envelope: 0
+    spectral_shape: 0
+    band_energy: 0
+    modulation: 0
+    inter_ch_corr: 0
+
+Total feature sets: 22
+
+Evaluation setup:
+  Positives: 30449, Negatives: 20000
+  Baseline PR: 0.6036
+  Folds: 30
+
+Feature Set                            kNN PR     LR PR    SVM PR       ROC     Time    Dim
+-----------------------------------------------------------------------------------------------
+Energy-30d                             0.8667    0.8233    0.8229    0.5978      24s    30d
+Statistical-24d                        0.9396    0.8918    0.8905    0.8262      61s    69d
+Energy+Stat-54d                        0.9202    0.8377    0.8363    0.7604      43s    99d
+coch_low-174d                          0.9359    0.8963    0.8941    0.8152      45s   174d
+coch_mid-282d                          0.9398    0.9083    0.9062    0.8290      39s   282d
+coch_wide-390d                         0.9434    0.9032    0.9026    0.8353      36s   390d
+coch_low+ch_energy-24d                 0.9276    0.8812    0.8807    0.7826      48s    24d
+coch_low+ch_envelope-72d               0.9397    0.8879    0.8862    0.8225      65s    72d
+coch_low+spectral_shape-21d            0.9021    0.8972    0.8953    0.7047      32s    21d
+coch_mid+ch_energy-48d                 0.9305    0.9019    0.9048    0.7982     218s    48d
+coch_mid+ch_envelope-144d              0.9440    0.9031    0.9013    0.8406      45s   144d
+coch_mid+spectral_shape-21d            0.9053    0.8800    0.8797    0.7209      28s    21d
+coch_wide+ch_energy-72d                0.9395    0.9136    0.9134    0.8239      86s    72d
+coch_wide+ch_envelope-216d             0.9443    0.8937    0.8930    0.8401      44s   216d
+coch_wide+spectral_shape-21d           0.8973    0.8723    0.8691    0.6950      26s    21d
+AllCochlear-846d                       0.9528    0.9075    0.9040    0.8605      40s   846d
+Coch+Energy                            0.9464    0.8969    0.8961    0.8419      70s   876d
+Coch+Stat                              0.9512    0.9069    0.9066    0.8562      44s   915d
+AllCombined                            0.9468    0.8905    0.8892    0.8425      49s   945d
+coch_low+Energy                        0.9246    0.8344    0.8344    0.7788      69s   204d
+coch_mid+Energy                        0.9340    0.8599    0.8577    0.8100      68s   312d
+coch_wide+Energy                       0.9380    0.8905    0.8918    0.8137      68s   420d
+
+Total evaluation time: 21.1 min
+
+================================================================================
+TOP RESULTS — kNN PR-AUC (tamping)
+================================================================================
+   1. AllCochlear-846d                    kNN=0.9528  LR=0.9075  SVM=0.9040  dim=846 ★
+   2. Coch+Stat                           kNN=0.9512  LR=0.9069  SVM=0.9066  dim=915 ★
+   3. AllCombined                         kNN=0.9468  LR=0.8905  SVM=0.8892  dim=945 ★
+   4. Coch+Energy                         kNN=0.9464  LR=0.8969  SVM=0.8961  dim=876
+   5. coch_wide+ch_envelope-216d          kNN=0.9443  LR=0.8937  SVM=0.8930  dim=216
+   6. coch_mid+ch_envelope-144d           kNN=0.9440  LR=0.9031  SVM=0.9013  dim=144
+   7. coch_wide-390d                      kNN=0.9434  LR=0.9032  SVM=0.9026  dim=390
+   8. coch_mid-282d                       kNN=0.9398  LR=0.9083  SVM=0.9062  dim=282
+   9. coch_low+ch_envelope-72d            kNN=0.9397  LR=0.8879  SVM=0.8862  dim=72
+  10. Statistical-24d                     kNN=0.9396  LR=0.8918  SVM=0.8905  dim=69
+  11. coch_wide+ch_energy-72d             kNN=0.9395  LR=0.9136  SVM=0.9134  dim=72
+  12. coch_wide+Energy                    kNN=0.9380  LR=0.8905  SVM=0.8918  dim=420
+  13. coch_low-174d                       kNN=0.9359  LR=0.8963  SVM=0.8941  dim=174
+  14. coch_mid+Energy                     kNN=0.9340  LR=0.8599  SVM=0.8577  dim=312
+  15. coch_mid+ch_energy-48d              kNN=0.9305  LR=0.9019  SVM=0.9048  dim=48
+
+================================================================================
+PERMUTATION TESTS (200 shuffles) — Top 3 feature sets
+================================================================================
+
+  [1] AllCochlear-846d (846d)...
+    Real PR-AUC: 0.9528
+    Permutation null: 0.8376 ± 0.0222
+    p-value: 0.0000 *** SIGNIFICANT
+    Done (129s)
+
+  [2] Coch+Stat (915d)...
+    Real PR-AUC: 0.9512
+    Permutation null: 0.8369 ± 0.0220
+    p-value: 0.0000 *** SIGNIFICANT
+    Done (129s)
+
+  [3] AllCombined (945d)...
+    Real PR-AUC: 0.9468
+    Permutation null: 0.8368 ± 0.0229
+    p-value: 0.0000 *** SIGNIFICANT
+    Done (128s)
+
+Results saved: d:\RAILWAY\workspace\region5\experiments\results\cochlear_multivariant_results.json
+Summary saved: d:\RAILWAY\workspace\region5\experiments\results\cochlear_multivariant_summary.csv
+
+================================================================================
+EVALUATION COMPLETE
+================================================================================

@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "initial": {
+    "plots": 4,
+    "version": "v2",
+    "available": "1"
+  },
+  "interaction_checks": [
+    {
+      "version": "v0",
+      "unitCount": 32,
+      "effect": "原始前后差 = 0.153；exp(差) = 1.165；条件性日期区间 [-0.026, 0.330]。"
+    },
+    {
+      "version": "v0",
+      "unitCount": 32,
+      "effect": "原始前后差 = -0.082；exp(差) = 0.921；条件性日期区间 [-0.375, 0.200]。"
+    },
+    {
+      "version": "v0",
+      "unitCount": 32,
+      "effect": "原始前后差 = 0.044；exp(差) = 1.045；条件性日期区间 [-0.209, 0.306]。"
+    },
+    {
+      "version": "v1",
+      "unitCount": 3,
+      "effect": "参照调整后的前后差 = 0.070；exp(差) = 1.073；覆盖不足以估计日期区间。"
+    },
+    {
+      "version": "v1",
+      "unitCount": 3,
+      "effect": "参照调整后的前后差 = -0.376；exp(差) = 0.687；覆盖不足以估计日期区间。"
+    },
+    {
+      "version": "v1",
+      "unitCount": 3,
+      "effect": "参照调整后的前后差 = 0.070；exp(差) = 1.073；覆盖不足以估计日期区间。"
+    },
+    {
+      "version": "v2",
+      "unitCount": 3,
+      "effect": "参照调整后的前后差 = 0.061；exp(差) = 1.063；覆盖不足以估计日期区间。"
+    },
+    {
+      "version": "v2",
+      "unitCount": 3,
+      "effect": "参照调整后的前后差 = -0.308；exp(差) = 0.735；覆盖不足以估计日期区间。"
+    },
+    {
+      "version": "v2",
+      "unitCount": 3,
+      "effect": "参照调整后的前后差 = 0.081；exp(差) = 1.084；覆盖不足以估计日期区间。"
+    }
+  ],
+  "missing_coverage": {
+    "coverage": "2015-06-08 — 2015-06-12；目标 902—2829 m；原始可用前/后 4 / 1 个日期，匹配后 0 / 0；0 趟可配对运行。 当前不可形成前后效应：insufficient_target_dates。",
+    "effect": "当前覆盖不足，不输出效应。左图保留尚可观察的目标日期，供诊断覆盖缺口；这些观测尚未满足共同空间块条件。",
+    "observations": 5
+  },
+  "learning": {
+    "traces": 9,
+    "rows": 12
+  },
+  "mobile": {
+    "viewport": 390,
+    "pageWidth": 375
+  },
+  "uncaught_browser_exceptions": 0
+}

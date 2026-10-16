@@ -1,0 +1,84 @@
+2026-07-30 16:02:16,591 [INFO] ======================================================================
+2026-07-30 16:02:16,592 [INFO] FAULT SELECTION ANALYSIS — started 2026-07-30T16:02:16.592303
+2026-07-30 16:02:16,592 [INFO] ======================================================================
+2026-07-30 16:02:16,593 [INFO] Loaded 240 stable features from d:\RAILWAY\workspace\region2\experiments\features\selected_feature_list.txt
+2026-07-30 16:02:16,593 [INFO] ──────────────────────────────────────────────────
+2026-07-30 16:02:16,593 [INFO] Loading data...
+2026-07-30 16:02:16,613 [INFO]   Summary features: (1365, 240), Sequence features: (1365, 600)
+2026-07-30 16:02:16,661 [INFO]   Parquet: 1365 rows, cols=['window_id', 'pass_id', 'window_size', 'start_pos', 'end_pos', 'center_pos', 'n_blocks', 'low_samples', 'feature_vector_dim', 'summary_dim']
+2026-07-30 16:02:16,684 [INFO]   Labels strict60: 4780, strict90: 4780
+2026-07-30 16:02:16,698 [INFO]   Merged dataframe: 1365 windows, 38 passes
+2026-07-30 16:02:16,699 [INFO]   Positives s60: 172, s90: 144
+2026-07-30 16:02:16,700 [INFO]   Unique fault types s60: ['expansion_joint_replacement', 'frog_closure_rail_replacement', 'frog_replacement', 'point_stock_rail_replacement', 'rail_concrete_replacement', 'stock_point_replacement']
+2026-07-30 16:02:16,700 [INFO]   Unique fault types s90: ['expansion_joint_replacement', 'frog_replacement', 'point_replacement', 'rail_concrete_replacement']
+2026-07-30 16:02:16,700 [INFO] ──────────────────────────────────────────────────
+2026-07-30 16:02:16,700 [INFO] Per-pass centering for effect-size computation...
+2026-07-30 16:02:16,944 [INFO] ──────────────────────────────────────────────────
+2026-07-30 16:02:16,944 [INFO] Computing fault frequency statistics...
+2026-07-30 16:02:16,957 [INFO]   Fault counts saved: 7 fault types
+2026-07-30 16:02:16,959 [INFO] 
+                      fault_type  n_events_s90  n_windows_s90  n_events_s60  n_windows_s60
+0    expansion_joint_replacement             3            110             3             79
+1  frog_closure_rail_replacement             0              0             1             14
+2               frog_replacement             2             12             2             37
+3              point_replacement             3             17             0              0
+4   point_stock_rail_replacement             0              0             1             14
+5      rail_concrete_replacement             1              5             1             14
+6        stock_point_replacement             0              0             1             14
+2026-07-30 16:02:16,960 [INFO] ──────────────────────────────────────────────────
+2026-07-30 16:02:16,965 [INFO] Computing per-fault effect sizes...
+2026-07-30 16:02:16,966 [INFO]   [strict90] 4 fault types: ['expansion_joint_replacement', 'frog_replacement', 'point_replacement', 'rail_concrete_replacement']
+2026-07-30 16:02:17,459 [INFO]     expansion_joint_replacement: |d|_med=0.037, sig=33/240, pos=110w/5p
+2026-07-30 16:02:17,870 [INFO]     frog_replacement: |d|_med=0.541, sig=43/240, pos=12w/2p
+2026-07-30 16:02:18,248 [INFO]     point_replacement: |d|_med=0.162, sig=66/240, pos=17w/4p
+2026-07-30 16:02:18,250 [INFO]     rail_concrete_replacement: SKIPPED (insufficient windows: pos=5, neg=1188)
+2026-07-30 16:02:18,250 [INFO]   [strict60] 6 fault types: ['expansion_joint_replacement', 'frog_closure_rail_replacement', 'frog_replacement', 'point_stock_rail_replacement', 'rail_concrete_replacement', 'stock_point_replacement']
+2026-07-30 16:02:18,675 [INFO]     expansion_joint_replacement: |d|_med=0.061, sig=0/240, pos=79w/3p
+2026-07-30 16:02:19,131 [INFO]     frog_closure_rail_replacement: |d|_med=0.088, sig=0/240, pos=14w/1p
+2026-07-30 16:02:19,616 [INFO]     frog_replacement: |d|_med=0.390, sig=118/240, pos=37w/2p
+2026-07-30 16:02:20,130 [INFO]     point_stock_rail_replacement: |d|_med=0.069, sig=1/240, pos=14w/1p
+2026-07-30 16:02:20,585 [INFO]     rail_concrete_replacement: |d|_med=0.858, sig=166/240, pos=14w/2p
+2026-07-30 16:02:20,979 [INFO]     stock_point_replacement: |d|_med=0.337, sig=148/240, pos=14w/1p
+2026-07-30 16:02:20,984 [INFO]   Per-fault stats saved: 9 entries
+2026-07-30 16:02:20,984 [INFO] ──────────────────────────────────────────────────
+2026-07-30 16:02:20,984 [INFO] Selecting top discriminative faults...
+2026-07-30 16:02:20,987 [INFO]   Strongly discriminative (|d|≥0.5, sig≥10, freq≥3): 0
+2026-07-30 16:02:20,987 [INFO]   Relaxing criteria...
+2026-07-30 16:02:20,990 [INFO]   Taking top 3 by |d|
+2026-07-30 16:02:20,993 [INFO]   Selected 3 faults:
+2026-07-30 16:02:20,994 [INFO]     frog_replacement: |d|_s90=0.5409614506358998, |d|_s60=0.38999686536127465, events_s90=2, events_s60=2
+2026-07-30 16:02:20,994 [INFO]     point_replacement: |d|_s90=0.1616376878254689, |d|_s60=None, events_s90=3, events_s60=0
+2026-07-30 16:02:20,994 [INFO]     expansion_joint_replacement: |d|_s90=0.0367982233268712, |d|_s60=0.06115848387074332, events_s90=3, events_s60=3
+2026-07-30 16:02:20,997 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\data\selected_faults\selected_faults.json
+2026-07-30 16:02:20,997 [INFO] ──────────────────────────────────────────────────
+2026-07-30 16:02:20,998 [INFO] Building per-fault positive/negative/pair subsets...
+2026-07-30 16:02:21,058 [INFO]   [frog_replacement] strict90: 12 pos, 36 neg, 27 paired windows
+2026-07-30 16:02:21,109 [INFO]   [frog_replacement] strict60: 37 pos, 111 neg, 29 paired windows
+2026-07-30 16:02:21,141 [INFO]   [point_replacement] strict90: 17 pos, 51 neg, 40 paired windows
+2026-07-30 16:02:21,142 [INFO]   [point_replacement] strict60: 0 positive windows, skipping
+2026-07-30 16:02:21,206 [INFO]   [expansion_joint_replacement] strict90: 110 pos, 330 neg, 50 paired windows
+2026-07-30 16:02:21,285 [INFO]   [expansion_joint_replacement] strict60: 79 pos, 237 neg, 30 paired windows
+2026-07-30 16:02:21,285 [INFO] ──────────────────────────────────────────────────
+2026-07-30 16:02:21,286 [INFO] Generating visualizations...
+2026-07-30 16:02:23,647 [INFO]   Per-fault barplots done
+2026-07-30 16:02:25,662 [INFO]   Per-fault boxplots done
+2026-07-30 16:02:26,053 [INFO]   Cross-dataset comparison plots done
+2026-07-30 16:02:26,866 [INFO]   PCA/UMAP plot done
+2026-07-30 16:02:26,866 [INFO] ──────────────────────────────────────────────────
+2026-07-30 16:02:26,866 [INFO] Feature overlap analysis: strict60 vs strict90 top features...
+2026-07-30 16:02:26,870 [INFO]   Saved feature overlap: Jaccard mean=0.095
+2026-07-30 16:02:26,870 [INFO] ──────────────────────────────────────────────────
+2026-07-30 16:02:26,870 [INFO] Stable features sanity check...
+2026-07-30 16:02:26,871 [INFO] ──────────────────────────────────────────────────
+2026-07-30 16:02:26,871 [INFO] Saving reproducibility manifest...
+2026-07-30 16:02:26,875 [INFO]   Manifest saved: d:\RAILWAY\workspace\region2\experiments\reports\fault_selection_manifest.json
+2026-07-30 16:02:26,876 [INFO] ======================================================================
+2026-07-30 16:02:26,876 [INFO] FAULT SELECTION COMPLETE
+2026-07-30 16:02:26,876 [INFO]   Selected faults: 3
+2026-07-30 16:02:26,876 [INFO]     1. frog_replacement: |d|_s90=0.541, events_s90=2, windows_s90=12
+2026-07-30 16:02:26,876 [INFO]     2. point_replacement: |d|_s90=0.162, events_s90=3, windows_s90=17
+2026-07-30 16:02:26,877 [INFO]     0. expansion_joint_replacement: |d|_s90=0.037, events_s90=3, windows_s90=110
+2026-07-30 16:02:26,877 [INFO]   Output dir: d:\RAILWAY\workspace\region2\experiments\data\selected_faults
+2026-07-30 16:02:26,877 [INFO]   Plot dir: d:\RAILWAY\workspace\region2\experiments\plots\fault_selection
+2026-07-30 16:02:26,877 [INFO]   Log: d:\RAILWAY\workspace\region2\experiments\logs\fault_selection_run.log
+2026-07-30 16:02:26,877 [INFO] ======================================================================

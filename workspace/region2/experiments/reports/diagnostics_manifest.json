@@ -1,0 +1,84 @@
+{
+  "experiment": "ExpA_PassFaultDiagnostics",
+  "generated": "2026-07-30T16:57:43.353499",
+  "parameters": {
+    "random_seed": 42,
+    "min_windows_per_pass": 10,
+    "num_top_features_heatmap": 50,
+    "umap_n_neighbors": 15,
+    "umap_min_dist": 0.1,
+    "pca_n_components": 10,
+    "rf_n_estimators": 200,
+    "rf_cv_folds": 5,
+    "faults_analyzed": [
+      "frog_replacement",
+      "point_replacement",
+      "expansion_joint_replacement"
+    ]
+  },
+  "input_files": {
+    "features_summary_npz": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\windows\\250\\feature_vectors_summary.npz",
+    "features_windows_parquet": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\windows\\250\\features_windows_250.parquet",
+    "manifest": "d:\\RAILWAY\\workspace\\region2\\data_processed\\manifest_windows_new40.csv",
+    "labels": "d:\\RAILWAY\\workspace\\region2\\experiments\\data\\labels_strict90.csv",
+    "per_pass_stats": "d:\\RAILWAY\\workspace\\region2\\data_processed\\features_new_benchmark_40\\stats\\per_pass_feature_stats.json"
+  },
+  "data_summary": {
+    "n_windows_total": 1365,
+    "n_features": 240,
+    "n_passes_total": 38,
+    "n_windows_excluded": 0,
+    "excluded_passes": [],
+    "date_range": [
+      "2013-11-21 00:00:00",
+      "2016-05-19 00:00:00"
+    ]
+  },
+  "key_results": {
+    "median_pass_eta2": 0.6772004954942252,
+    "median_abs_d_frog_replacement": 1.8134273654420237,
+    "median_abs_d_point_replacement": 0.4475011680615037,
+    "median_abs_d_expansion_joint": 0.46298488743594585,
+    "pass_prediction_accuracy": 0.09523809523809525,
+    "pass_prediction_chance": 0.02631578947368421,
+    "scatter_summary": {
+      "frog_replacement": {
+        "fraction_pass_dominates": 0.10833333333333334,
+        "fraction_label_dominates": 0.8916666666666667,
+        "n_features_pass_r2_gt_abs_d": 26,
+        "n_features_abs_d_gt_pass_r2": 214
+      },
+      "point_replacement": {
+        "fraction_pass_dominates": 0.775,
+        "fraction_label_dominates": 0.225,
+        "n_features_pass_r2_gt_abs_d": 186,
+        "n_features_abs_d_gt_pass_r2": 54
+      },
+      "expansion_joint_replacement": {
+        "fraction_pass_dominates": 0.8583333333333333,
+        "fraction_label_dominates": 0.14166666666666666,
+        "n_features_pass_r2_gt_abs_d": 206,
+        "n_features_abs_d_gt_pass_r2": 34
+      }
+    }
+  },
+  "runtime_seconds": 13.712292432785034,
+  "output_files": {
+    "feature_pass_r2": "d:\\RAILWAY\\workspace\\region2\\experiments\\diag\\feature_pass_r2.csv",
+    "feature_label_d": "d:\\RAILWAY\\workspace\\region2\\experiments\\diag\\feature_label_d.csv",
+    "pass_covariates_corr": "d:\\RAILWAY\\workspace\\region2\\experiments\\diag\\pass_covariates_corr.csv",
+    "pass_predict_rf": "d:\\RAILWAY\\workspace\\region2\\experiments\\diag\\pass_predict_rf.json",
+    "samples_by_pass": "d:\\RAILWAY\\workspace\\region2\\experiments\\diag\\samples_by_pass.csv",
+    "pass_vs_label_scatter": "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\pass_vs_label_scatter.png",
+    "pca_by_pass": "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\pca_by_pass.png",
+    "pca_by_label": "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\pca_by_label.png",
+    "umap_by_pass": "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\umap_by_pass.png",
+    "feature_heatmap_top50": "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\feature_heatmap_top50.png",
+    "pass_predict_confusion": "d:\\RAILWAY\\workspace\\region2\\experiments\\plots\\pass_predict_confusion.png"
+  },
+  "caveats": [
+    "StandardScaler for PCA/UMAP fit on ALL windows \u2014 for visualization only, not for model training",
+    "No GPS speed data available in processed features \u2014 used gps_points_in_window as proxy",
+    "Date derived from pass_id string (YYYYMMDD format)"
+  ]
+}

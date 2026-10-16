@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-15T06:10:18.962850+00:00",
+  "plan": "protocol/ROUND2_STABILITY_FREEZE.json",
+  "plan_sha256": "db9dc250c8ad3679e94de59581649cef8a95ac7486fd7d2b19445828b3c8075f",
+  "trials": 72,
+  "successful_prediction_readbacks": 72,
+  "new_fit_calls": 0,
+  "all_metrics_atol": 1e-12,
+  "development_only": true,
+  "output_sha256": {
+    "full_date_direction_changes.csv": "e28657019f2e6c235ce9c53dab9e3cdcc8e8e46dc6c160f3e1aeb391c5c8ebda",
+    "full_record_changes.csv": "a72938212be252c3c7d97c273d0160503a41396ac1e2e86e59efe46e055b999d",
+    "paired_comparisons.csv": "0c83d3150824092d1c78f352ebc8e1a72c0fd6f8e8601c5f85096a877d4b28c6",
+    "per_draw_metrics.csv": "86712a87abcc51f1b5991a248f1783b50ed79d1bc93d44e336d8a50c8b712af5",
+    "stability_summary.csv": "07cbf976860cb52cdeff33cdbb70d22175f227dbe8cdc810b609eed78deb76e1"
+  },
+  "script_sha256": "1f49f38150e0e05f0f424058dc44b4e7044edf54179671ea7d5b065f76df9cf2"
+}

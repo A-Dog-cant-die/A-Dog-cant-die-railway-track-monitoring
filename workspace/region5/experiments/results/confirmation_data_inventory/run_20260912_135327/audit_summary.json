@@ -1,0 +1,4610 @@
+{
+  "status": "completed",
+  "scope": "Read-only Region 5 confirmation-data inventory; no predictions, metrics, model artifacts, training, or label modification",
+  "feature_file": "D:\\RAILWAY\\workspace\\region5\\data_processed\\features_region5_cochlear_v3.parquet",
+  "label_file": "D:\\RAILWAY\\workspace\\region5\\data_processed\\labels_strict60_region5.csv",
+  "maintenance_event_source": "D:\\RAILWAY\\railwaydata\\maintenance_event_spatial_candidates_all.csv",
+  "feature_label_year_table": [
+    {
+      "year": "2013",
+      "window_count": 1668,
+      "pass_count": 9,
+      "positive_windows": 0,
+      "negative_windows": 1668,
+      "both_class_passes": 0,
+      "all_positive_passes": 0,
+      "all_negative_passes": 9,
+      "date_min": "20131121",
+      "date_max": "20131227"
+    },
+    {
+      "year": "2014",
+      "window_count": 43074,
+      "pass_count": 215,
+      "positive_windows": 16110,
+      "negative_windows": 26964,
+      "both_class_passes": 166,
+      "all_positive_passes": 0,
+      "all_negative_passes": 49,
+      "date_min": "20140110",
+      "date_max": "20141218"
+    },
+    {
+      "year": "2015",
+      "window_count": 47613,
+      "pass_count": 221,
+      "positive_windows": 14339,
+      "negative_windows": 33274,
+      "both_class_passes": 154,
+      "all_positive_passes": 0,
+      "all_negative_passes": 67,
+      "date_min": "20150102",
+      "date_max": "20151210"
+    },
+    {
+      "year": "2016",
+      "window_count": 20533,
+      "pass_count": 96,
+      "positive_windows": 0,
+      "negative_windows": 20533,
+      "both_class_passes": 0,
+      "all_positive_passes": 0,
+      "all_negative_passes": 96,
+      "date_min": "20160105",
+      "date_max": "20160519"
+    }
+  ],
+  "feature_label_pass_table": [
+    {
+      "year": "2013",
+      "pass_id": "20131121_1_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2013",
+      "pass_id": "20131121_1_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2013",
+      "pass_id": "20131121_5_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2013",
+      "pass_id": "20131121_5_1_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2013",
+      "pass_id": "20131227_4_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2013",
+      "pass_id": "20131227_4_1_2",
+      "positive_windows": 0,
+      "window_count": 93,
+      "negative_windows": 93,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2013",
+      "pass_id": "20131227_4_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2013",
+      "pass_id": "20131227_4_2_2",
+      "positive_windows": 0,
+      "window_count": 93,
+      "negative_windows": 93,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2013",
+      "pass_id": "20131227_6_1_1",
+      "positive_windows": 0,
+      "window_count": 181,
+      "negative_windows": 181,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_1_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_1_1_2",
+      "positive_windows": 0,
+      "window_count": 77,
+      "negative_windows": 77,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_2_1_1",
+      "positive_windows": 0,
+      "window_count": 153,
+      "negative_windows": 153,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_2_1_2",
+      "positive_windows": 0,
+      "window_count": 202,
+      "negative_windows": 202,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_3_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_3_1_2",
+      "positive_windows": 0,
+      "window_count": 206,
+      "negative_windows": 206,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_3_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_3_2_2",
+      "positive_windows": 0,
+      "window_count": 206,
+      "negative_windows": 206,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_3_3_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_3_3_2",
+      "positive_windows": 0,
+      "window_count": 206,
+      "negative_windows": 206,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_3_4_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_3_4_2",
+      "positive_windows": 0,
+      "window_count": 206,
+      "negative_windows": 206,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_5_1_1",
+      "positive_windows": 0,
+      "window_count": 142,
+      "negative_windows": 142,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_5_1_2",
+      "positive_windows": 0,
+      "window_count": 196,
+      "negative_windows": 196,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_5_2_1",
+      "positive_windows": 0,
+      "window_count": 142,
+      "negative_windows": 142,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_5_2_2",
+      "positive_windows": 0,
+      "window_count": 196,
+      "negative_windows": 196,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140110_5_3_1",
+      "positive_windows": 0,
+      "window_count": 142,
+      "negative_windows": 142,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140124_2_1_1",
+      "positive_windows": 0,
+      "window_count": 107,
+      "negative_windows": 107,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140124_2_1_2",
+      "positive_windows": 0,
+      "window_count": 206,
+      "negative_windows": 206,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140124_7_1_1",
+      "positive_windows": 0,
+      "window_count": 174,
+      "negative_windows": 174,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140124_7_1_2",
+      "positive_windows": 0,
+      "window_count": 127,
+      "negative_windows": 127,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140221_2_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140221_2_1_2",
+      "positive_windows": 0,
+      "window_count": 142,
+      "negative_windows": 142,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140221_2_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140221_2_2_2",
+      "positive_windows": 0,
+      "window_count": 142,
+      "negative_windows": 142,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140221_7_1_1",
+      "positive_windows": 0,
+      "window_count": 130,
+      "negative_windows": 130,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140221_7_1_2",
+      "positive_windows": 0,
+      "window_count": 106,
+      "negative_windows": 106,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140404_5_1_1",
+      "positive_windows": 39,
+      "window_count": 217,
+      "negative_windows": 178,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140404_5_1_2",
+      "positive_windows": 39,
+      "window_count": 217,
+      "negative_windows": 178,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140411_2_1_1",
+      "positive_windows": 39,
+      "window_count": 217,
+      "negative_windows": 178,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140411_2_1_2",
+      "positive_windows": 39,
+      "window_count": 216,
+      "negative_windows": 177,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140411_5_1_2",
+      "positive_windows": 39,
+      "window_count": 217,
+      "negative_windows": 178,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140411_7_1_1",
+      "positive_windows": 39,
+      "window_count": 217,
+      "negative_windows": 178,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140411_7_1_2",
+      "positive_windows": 40,
+      "window_count": 204,
+      "negative_windows": 164,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140418_2_1_1",
+      "positive_windows": 116,
+      "window_count": 216,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140418_2_1_2",
+      "positive_windows": 116,
+      "window_count": 216,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140418_3_1_1",
+      "positive_windows": 116,
+      "window_count": 216,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140418_3_1_2",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140418_9_1_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140418_9_1_2",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140418_9_2_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140425_0_1_2",
+      "positive_windows": 117,
+      "window_count": 200,
+      "negative_windows": 83,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140502_2_1_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140502_2_1_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_0_1_2",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_1_1_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_1_1_2",
+      "positive_windows": 104,
+      "window_count": 205,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_1_2_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_1_2_2",
+      "positive_windows": 104,
+      "window_count": 205,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_1_3_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_1_3_2",
+      "positive_windows": 104,
+      "window_count": 205,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_1_4_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_1_4_2",
+      "positive_windows": 104,
+      "window_count": 205,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_4_1_1",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_4_1_2",
+      "positive_windows": 116,
+      "window_count": 181,
+      "negative_windows": 65,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_4_2_1",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_4_2_2",
+      "positive_windows": 116,
+      "window_count": 181,
+      "negative_windows": 65,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_7_1_1",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_7_1_2",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_7_2_1",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140516_7_2_2",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_1_1_1",
+      "positive_windows": 116,
+      "window_count": 154,
+      "negative_windows": 38,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_1_1_2",
+      "positive_windows": 106,
+      "window_count": 207,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_1_2_1",
+      "positive_windows": 116,
+      "window_count": 154,
+      "negative_windows": 38,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_1_2_2",
+      "positive_windows": 106,
+      "window_count": 207,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_1_3_1",
+      "positive_windows": 116,
+      "window_count": 154,
+      "negative_windows": 38,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_1_3_2",
+      "positive_windows": 106,
+      "window_count": 207,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_2_1_1",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_2_1_2",
+      "positive_windows": 116,
+      "window_count": 216,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_2_2_1",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_2_2_2",
+      "positive_windows": 116,
+      "window_count": 216,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_3_1_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_3_1_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_3_2_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_3_2_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_3_3_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_3_3_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_3_4_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_3_4_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_3_5_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_3_5_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_3_6_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_3_6_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_5_1_1",
+      "positive_windows": 97,
+      "window_count": 188,
+      "negative_windows": 91,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_5_1_2",
+      "positive_windows": 2,
+      "window_count": 17,
+      "negative_windows": 15,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_5_2_1",
+      "positive_windows": 97,
+      "window_count": 188,
+      "negative_windows": 91,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_5_2_2",
+      "positive_windows": 2,
+      "window_count": 17,
+      "negative_windows": 15,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_5_3_1",
+      "positive_windows": 97,
+      "window_count": 188,
+      "negative_windows": 91,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140523_5_3_2",
+      "positive_windows": 2,
+      "window_count": 17,
+      "negative_windows": 15,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140530_1_1_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140606_5_1_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140606_5_1_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140606_6_1_1",
+      "positive_windows": 117,
+      "window_count": 195,
+      "negative_windows": 78,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140613_2_1_1",
+      "positive_windows": 106,
+      "window_count": 203,
+      "negative_windows": 97,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140613_2_1_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140613_2_2_1",
+      "positive_windows": 106,
+      "window_count": 203,
+      "negative_windows": 97,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140613_2_2_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140620_3_1_1",
+      "positive_windows": 61,
+      "window_count": 161,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140620_3_1_2",
+      "positive_windows": 57,
+      "window_count": 86,
+      "negative_windows": 29,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140620_3_2_1",
+      "positive_windows": 61,
+      "window_count": 161,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140620_3_2_2",
+      "positive_windows": 57,
+      "window_count": 86,
+      "negative_windows": 29,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140620_4_1_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140620_4_1_2",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140620_5_1_1",
+      "positive_windows": 116,
+      "window_count": 216,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_4_1_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_4_1_2",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_4_2_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_4_2_2",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_4_3_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_4_3_2",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_4_4_1",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_4_4_2",
+      "positive_windows": 117,
+      "window_count": 217,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_5_1_1",
+      "positive_windows": 116,
+      "window_count": 216,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_6_1_1",
+      "positive_windows": 61,
+      "window_count": 161,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_6_1_2",
+      "positive_windows": 57,
+      "window_count": 86,
+      "negative_windows": 29,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_6_2_1",
+      "positive_windows": 61,
+      "window_count": 161,
+      "negative_windows": 100,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_6_2_2",
+      "positive_windows": 57,
+      "window_count": 86,
+      "negative_windows": 29,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_8_1_1",
+      "positive_windows": 116,
+      "window_count": 205,
+      "negative_windows": 89,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_8_1_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_8_2_1",
+      "positive_windows": 116,
+      "window_count": 205,
+      "negative_windows": 89,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_8_2_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_8_3_1",
+      "positive_windows": 116,
+      "window_count": 205,
+      "negative_windows": 89,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_8_3_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_8_4_1",
+      "positive_windows": 116,
+      "window_count": 205,
+      "negative_windows": 89,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_8_4_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_8_5_1",
+      "positive_windows": 116,
+      "window_count": 205,
+      "negative_windows": 89,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_8_5_2",
+      "positive_windows": 116,
+      "window_count": 217,
+      "negative_windows": 101,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_9_1_1",
+      "positive_windows": 48,
+      "window_count": 69,
+      "negative_windows": 21,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_9_2_1",
+      "positive_windows": 48,
+      "window_count": 69,
+      "negative_windows": 21,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140711_9_3_1",
+      "positive_windows": 48,
+      "window_count": 69,
+      "negative_windows": 21,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_1_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_1_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_1_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_1_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_3_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_3_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_3_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_3_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_3_3_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_3_3_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_3_4_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_3_4_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_5_1_1",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_5_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_5_2_1",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_5_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_5_3_1",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140911_5_3_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_1_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_1_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_2_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_2_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_2_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_2_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_8_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_8_1_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_8_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_8_2_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_9_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_9_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_9_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_9_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_9_3_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_9_3_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_9_4_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20140918_9_4_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_0_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_0_1_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_0_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_0_2_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_0_3_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_2_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_2_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_4_1_1",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_4_1_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_4_2_1",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_4_2_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_4_3_1",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141001_4_3_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141016_1_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141016_1_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141016_1_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141016_1_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141016_2_1_1",
+      "positive_windows": 80,
+      "window_count": 204,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141016_2_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141016_2_2_1",
+      "positive_windows": 80,
+      "window_count": 204,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141016_2_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141030_4_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141030_4_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141113_2_1_2",
+      "positive_windows": 93,
+      "window_count": 214,
+      "negative_windows": 121,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141113_2_2_2",
+      "positive_windows": 93,
+      "window_count": 214,
+      "negative_windows": 121,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141113_2_3_2",
+      "positive_windows": 93,
+      "window_count": 214,
+      "negative_windows": 121,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141113_2_4_2",
+      "positive_windows": 93,
+      "window_count": 214,
+      "negative_windows": 121,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141211_0_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141211_0_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141211_0_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141211_0_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141211_5_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141211_5_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141211_6_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141211_6_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141211_9_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141211_9_1_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141211_9_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141211_9_2_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141218_2_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141218_2_1_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141218_2_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141218_2_2_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141218_2_3_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141218_2_3_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141218_5_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141218_5_1_2",
+      "positive_windows": 0,
+      "window_count": 201,
+      "negative_windows": 201,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141218_5_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2014",
+      "pass_id": "20141218_5_2_2",
+      "positive_windows": 0,
+      "window_count": 201,
+      "negative_windows": 201,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150102_4_1_1",
+      "positive_windows": 0,
+      "window_count": 209,
+      "negative_windows": 209,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150102_4_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150102_4_2_1",
+      "positive_windows": 0,
+      "window_count": 209,
+      "negative_windows": 209,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150102_4_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150102_6_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150102_6_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_2_1_1",
+      "positive_windows": 0,
+      "window_count": 205,
+      "negative_windows": 205,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_2_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_2_2_1",
+      "positive_windows": 0,
+      "window_count": 205,
+      "negative_windows": 205,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_2_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_6_1_1",
+      "positive_windows": 0,
+      "window_count": 206,
+      "negative_windows": 206,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_6_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_6_2_1",
+      "positive_windows": 0,
+      "window_count": 206,
+      "negative_windows": 206,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_6_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_8_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_8_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_8_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_8_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_8_3_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_8_3_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_8_4_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150108_8_4_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150122_1_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150122_1_1_2",
+      "positive_windows": 0,
+      "window_count": 203,
+      "negative_windows": 203,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150122_1_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150122_1_2_2",
+      "positive_windows": 0,
+      "window_count": 203,
+      "negative_windows": 203,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150122_1_3_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150122_1_3_2",
+      "positive_windows": 0,
+      "window_count": 203,
+      "negative_windows": 203,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150122_1_4_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150122_1_4_2",
+      "positive_windows": 0,
+      "window_count": 203,
+      "negative_windows": 203,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150205_2_1_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150205_2_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150205_2_2_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150205_2_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150205_2_3_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150205_2_3_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150205_2_4_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150205_2_4_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150313_3_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150313_3_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150313_3_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150313_3_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_2_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_2_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_2_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_2_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_2_3_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_2_3_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_2_4_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_2_4_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_4_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_4_1_2",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_6_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_6_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_6_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_6_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_6_3_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_6_3_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_6_4_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_6_4_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_8_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150409_8_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_0_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_0_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_0_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_0_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_1_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_1_1_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_1_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_1_2_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_1_3_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_1_3_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_1_4_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_1_4_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_7_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_7_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_7_3_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150430_7_4_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_0_1_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_0_1_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_0_2_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_0_2_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_0_3_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_0_3_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_3_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_3_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_3_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_3_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_5_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_5_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_5_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_5_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_6_1_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_6_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_6_2_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_6_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_6_3_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_6_3_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_6_4_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_6_4_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_6_5_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_6_5_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_8_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_8_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_8_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_8_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_8_3_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150507_8_3_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150522_2_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150522_2_1_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150522_2_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150522_2_2_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150522_2_3_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150522_2_3_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150522_2_4_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150522_2_4_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150611_2_1_1",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150611_2_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150611_2_2_1",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150611_2_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150611_4_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150611_4_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150611_6_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150611_6_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150611_6_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150611_6_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_0_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_0_1_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_0_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_0_2_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_2_1_1",
+      "positive_windows": 94,
+      "window_count": 166,
+      "negative_windows": 72,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_2_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_2_2_1",
+      "positive_windows": 94,
+      "window_count": 166,
+      "negative_windows": 72,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_2_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_2_3_1",
+      "positive_windows": 94,
+      "window_count": 166,
+      "negative_windows": 72,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_2_3_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_5_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_5_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150730_5_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150813_2_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150813_2_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150813_2_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150813_2_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150813_7_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150813_7_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150813_7_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150813_9_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150813_9_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150813_9_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150813_9_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_1_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_1_1_2",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_1_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_1_2_2",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_4_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_4_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_5_1_1",
+      "positive_windows": 94,
+      "window_count": 216,
+      "negative_windows": 122,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_5_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_5_2_1",
+      "positive_windows": 94,
+      "window_count": 216,
+      "negative_windows": 122,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_5_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_5_3_1",
+      "positive_windows": 94,
+      "window_count": 216,
+      "negative_windows": 122,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_5_3_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_7_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_7_1_2",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_7_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20150819_7_2_2",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_1_1_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_1_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_1_2_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_1_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_2_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_2_1_2",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_5_1_1",
+      "positive_windows": 93,
+      "window_count": 202,
+      "negative_windows": 109,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_5_1_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_5_2_1",
+      "positive_windows": 93,
+      "window_count": 202,
+      "negative_windows": 109,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_5_2_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_9_1_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_9_1_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_9_2_1",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151001_9_2_2",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151008_1_1_1",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151008_1_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151008_1_2_1",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151008_1_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151008_3_1_1",
+      "positive_windows": 94,
+      "window_count": 217,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151008_3_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151015_6_1_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151015_6_1_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151015_6_2_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151015_6_2_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151015_6_3_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151015_6_3_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151015_6_4_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151015_6_4_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151015_6_5_1",
+      "positive_windows": 93,
+      "window_count": 216,
+      "negative_windows": 123,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151015_6_5_2",
+      "positive_windows": 93,
+      "window_count": 217,
+      "negative_windows": 124,
+      "class_group": "both_class"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_1_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_1_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_1_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_1_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_3_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_3_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_3_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_3_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_3_3_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_3_3_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_3_4_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_3_4_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_6_1_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_6_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_6_2_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_6_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_6_3_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_6_3_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_6_4_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_6_4_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_6_5_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_9_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_9_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_9_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2015",
+      "pass_id": "20151210_9_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160105_0_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160105_0_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160105_0_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160105_0_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160105_2_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160105_2_1_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160105_2_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160105_2_2_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160105_6_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160114_3_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160114_3_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160114_3_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160114_3_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160114_7_1_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160114_7_1_2",
+      "positive_windows": 0,
+      "window_count": 188,
+      "negative_windows": 188,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160114_7_2_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160114_7_2_2",
+      "positive_windows": 0,
+      "window_count": 188,
+      "negative_windows": 188,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160114_7_3_2",
+      "positive_windows": 0,
+      "window_count": 188,
+      "negative_windows": 188,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160114_8_1_1",
+      "positive_windows": 0,
+      "window_count": 196,
+      "negative_windows": 196,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160114_8_1_2",
+      "positive_windows": 0,
+      "window_count": 201,
+      "negative_windows": 201,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160121_9_1_1",
+      "positive_windows": 0,
+      "window_count": 197,
+      "negative_windows": 197,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160121_9_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160121_9_2_1",
+      "positive_windows": 0,
+      "window_count": 197,
+      "negative_windows": 197,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160121_9_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160128_2_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160128_2_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160128_2_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160128_2_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160128_4_1_1",
+      "positive_windows": 0,
+      "window_count": 204,
+      "negative_windows": 204,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160128_4_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160128_4_2_1",
+      "positive_windows": 0,
+      "window_count": 204,
+      "negative_windows": 204,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160128_4_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160128_4_3_1",
+      "positive_windows": 0,
+      "window_count": 204,
+      "negative_windows": 204,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160128_4_3_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_1_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_1_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_1_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_1_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_7_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_7_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_7_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_7_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_8_1_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_8_1_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_8_2_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_8_2_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_8_3_1",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160324_8_3_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160408_6_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160408_6_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160408_6_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160408_6_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_5_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_5_1_2",
+      "positive_windows": 0,
+      "window_count": 204,
+      "negative_windows": 204,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_5_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_5_2_2",
+      "positive_windows": 0,
+      "window_count": 204,
+      "negative_windows": 204,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_5_3_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_5_3_2",
+      "positive_windows": 0,
+      "window_count": 204,
+      "negative_windows": 204,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_5_4_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_5_4_2",
+      "positive_windows": 0,
+      "window_count": 204,
+      "negative_windows": 204,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_5_5_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_5_5_2",
+      "positive_windows": 0,
+      "window_count": 204,
+      "negative_windows": 204,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_5_6_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_5_6_2",
+      "positive_windows": 0,
+      "window_count": 204,
+      "negative_windows": 204,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_6_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_6_1_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_6_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160414_6_2_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_2_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_2_1_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_2_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_2_2_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_2_3_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_2_3_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_2_4_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_2_4_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_3_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_3_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_3_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_3_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_3_3_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_3_3_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_3_4_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_3_4_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_3_5_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_3_5_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_3_6_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160505_3_6_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160519_1_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160519_1_1_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160519_1_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160519_1_2_2",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160519_2_1_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160519_2_1_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160519_2_2_1",
+      "positive_windows": 0,
+      "window_count": 217,
+      "negative_windows": 217,
+      "class_group": "all_negative"
+    },
+    {
+      "year": "2016",
+      "pass_id": "20160519_2_2_2",
+      "positive_windows": 0,
+      "window_count": 216,
+      "negative_windows": 216,
+      "class_group": "all_negative"
+    }
+  ],
+  "label_file_by_pass_year": {
+    "2014": {
+      "label_row_count": 16336,
+      "unique_pass_count": 166,
+      "unique_event_count": 10,
+      "maintenance_types": {
+        "tamping": 12470,
+        "tamping;tie_sleeper;structure_tunnel_bridge": 3307,
+        "tamping;track_rail_replacement;switch_frog_point_stock": 333,
+        "other_unclear": 115,
+        "track_rail_replacement": 111
+      },
+      "maintenance_years": {
+        "2014": 16336
+      }
+    },
+    "2015": {
+      "label_row_count": 16846,
+      "unique_pass_count": 179,
+      "unique_event_count": 4,
+      "maintenance_types": {
+        "tamping": 14339,
+        "surfacing": 2507
+      },
+      "maintenance_years": {
+        "2015": 16846
+      }
+    },
+    "2016": {
+      "label_row_count": 3076,
+      "unique_pass_count": 34,
+      "unique_event_count": 3,
+      "maintenance_types": {
+        "surfacing": 3076
+      },
+      "maintenance_years": {
+        "2015": 3076
+      }
+    }
+  },
+  "label_stats": {
+    "positive_windows": 30449,
+    "negative_windows": 82439,
+    "full_negative_windows": 82439,
+    "negative_sampling_triggered": false,
+    "tamping_label_keys_in_features": 30449
+  },
+  "event_inventory": {
+    "region5_event_year_table": [
+      {
+        "year": 2014,
+        "candidate_event_count": 44,
+        "tamping_event_count": 27,
+        "valid_spatial_event_count": 44,
+        "date_min": "2014-05-17",
+        "date_max": "2014-09-19"
+      },
+      {
+        "year": 2015,
+        "candidate_event_count": 11,
+        "tamping_event_count": 5,
+        "valid_spatial_event_count": 11,
+        "date_min": "2015-06-08",
+        "date_max": "2015-12-02"
+      }
+    ],
+    "region5_event_date_min": "2014-05-17",
+    "region5_event_date_max": "2015-12-02",
+    "region5_event_years_present": [
+      2014,
+      2015
+    ],
+    "event_id_overlaps_with_2014": [
+      {
+        "candidate_year": 2015,
+        "all_event_id_intersection_with_2014": 0,
+        "tamping_event_id_intersection_with_2014": 0
+      },
+      {
+        "candidate_year": 2016,
+        "all_event_id_intersection_with_2014": 0,
+        "tamping_event_id_intersection_with_2014": 0
+      }
+    ]
+  },
+  "position_inventory": {
+    "all_feature_unique_position_count": {
+      "2013": 1048,
+      "2014": 3158,
+      "2015": 3251,
+      "2016": 3210
+    },
+    "strict_tamping_positive_unique_position_count": {
+      "2014": 1617,
+      "2015": 1303
+    },
+    "candidate_position_overlaps_with_2014": [
+      {
+        "candidate_year": "2013",
+        "all_feature_position_count": 1048,
+        "all_feature_positions_seen_in_2014": 1048,
+        "positive_position_count": 0,
+        "positive_positions_seen_in_2014": 0
+      },
+      {
+        "candidate_year": "2016",
+        "all_feature_position_count": 3210,
+        "all_feature_positions_seen_in_2014": 2777,
+        "positive_position_count": 0,
+        "positive_positions_seen_in_2014": 0
+      }
+    ]
+  },
+  "development_years": [
+    "2014",
+    "2015"
+  ],
+  "candidate_years": [
+    "2013",
+    "2016"
+  ],
+  "completed_run_inventory": {
+    "completed_run_count": 9,
+    "completed_runs_mentioning_2016": [],
+    "completed_run_records": [
+      {
+        "run_manifest": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_cross_year\\run_20260912_110320\\run_manifest.json",
+        "run_id": "run_20260912_110320",
+        "protocol": "Region 5 directional temporal split: all 2014 windows train, all 2015 windows test; full negatives; Raw vs fold-isolated whole-pass unlabeled calibration",
+        "train_year": "2014",
+        "test_year": "2015",
+        "mentions_2016": false
+      },
+      {
+        "run_manifest": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_lopo\\run_20260912_\\run_manifest.json",
+        "run_id": null,
+        "protocol": "Region 5 fixed 25-fold LOPO, full negatives, Raw vs fold-isolated normalization",
+        "train_year": null,
+        "test_year": null,
+        "mentions_2016": false
+      },
+      {
+        "run_manifest": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_pass_only\\run_20260912_114337\\run_manifest.json",
+        "run_id": "run_20260912_114337",
+        "protocol": "Region 5 2014->2015 pass-only ablation; full negatives; 846 features; seed 42; Raw and full-normalized predictions reused from verified source run",
+        "train_year": null,
+        "test_year": null,
+        "mentions_2016": false
+      },
+      {
+        "run_manifest": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_position_history_baseline\\run_20260912_134319\\run_manifest.json",
+        "run_id": "run_20260912_134319",
+        "protocol": "Region 5 2014->2015 position-history baseline; position key round(center_pos, 1); seen positions use 2014 positive proportion; unseen positions use global 2014 positive proportion",
+        "train_year": null,
+        "test_year": null,
+        "mentions_2016": false
+      },
+      {
+        "run_manifest": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_pretransform_only\\run_20260912_115146\\run_manifest.json",
+        "run_id": "run_20260912_115146",
+        "protocol": "Region 5 2014->2015 pretransform-only control: preserve feature type handling and energy log1p; no pass centering; no location correction; reuse verified Raw/full/pass-only predictions",
+        "train_year": null,
+        "test_year": null,
+        "mentions_2016": false
+      },
+      {
+        "run_manifest": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_plus_pass_relative\\run_20260912_122826\\run_manifest.json",
+        "run_id": "run_20260912_122826",
+        "protocol": "Region 5 2014->2015 Raw plus pass-relative features; 1692 dimensions; full negatives; seed 42; no location correction",
+        "train_year": null,
+        "test_year": null,
+        "mentions_2016": false
+      },
+      {
+        "run_manifest": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_131558\\run_manifest.json",
+        "run_id": "run_20260912_131558",
+        "protocol": "Region 5 fixed 2014->2015 seed stability: Raw vs Raw + Pass-relative; seeds 42, 123, 456; full negatives; no location correction",
+        "train_year": null,
+        "test_year": null,
+        "mentions_2016": false
+      },
+      {
+        "run_manifest": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_region5_raw_relative_seed_stability\\run_20260912_132311\\run_manifest.json",
+        "run_id": "run_20260912_132311",
+        "protocol": "Region 5 fixed 2014->2015 seed stability: Raw vs Raw + Pass-relative; seeds 42, 123, 456; full negatives; no location correction",
+        "train_year": null,
+        "test_year": null,
+        "mentions_2016": false
+      },
+      {
+        "run_manifest": "D:\\RAILWAY\\workspace\\region5\\experiments\\results\\e8_single_fold\\run_20260911_185232\\run_manifest.json",
+        "run_id": "run_20260911_185232",
+        "protocol": "E8 single fixed fold, full negatives, Raw vs fold-isolated normalization",
+        "train_year": null,
+        "test_year": null,
+        "mentions_2016": false
+      }
+    ],
+    "interpretation": "No completed run manifest in the inspected Region 5 results mentions 2016; this is workspace evidence, not proof about experiments conducted outside this workspace."
+  },
+  "candidate_assessment": {
+    "2013": {
+      "feature_data_present": true,
+      "strict_tamping_positive_windows": 0,
+      "maintenance_event_source_coverage": false,
+      "eligible_for_strict60_confirmation": false,
+      "reason": "no strict60 tamping positives and no Region 5 event-source coverage"
+    },
+    "2016": {
+      "feature_data_present": true,
+      "strict_tamping_positive_windows": 0,
+      "maintenance_event_source_coverage": false,
+      "eligible_for_strict60_confirmation": false,
+      "reason": "no 2016 Region 5 maintenance events; existing 2016 label rows are 2015 surfacing rows, not target tamping positives"
+    }
+  },
+  "input_sha256_before": {
+    "features": "c76800d02c74354164c04c75c3e118b3b92e0269a0852272b10c62a8cac6995f",
+    "labels": "50a8f6bb5be463ae82033ec4bd8ac9a9296355c29195b7257bafa3057a549631",
+    "maintenance_events": "dae8ea5e5a0b2fcf9d95df33c2accb73e52594263fea163ec6af0a5244b43c5d",
+    "rigor_review": "fa3d2034eaf8b6f48f8838b740cdfa44c8b0988cac9f64914d48c48b2a308263",
+    "experiment_log": "9a22d5ea30f40d1e963a3d53440fa4b8d8081ec48d0eaf2591ead779a4c73a00"
+  }
+}

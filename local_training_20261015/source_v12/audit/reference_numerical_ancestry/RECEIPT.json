@@ -1,0 +1,10 @@
+{
+  "CR136_051": {
+    "sha256": "db162ab72d51130ecd177c2f4ff323ec08d139f19d5c739fbc28bca750cb54dc",
+    "archive_member": "rail_denoising_iteration_20261015_v11/trials/CR136_051.json"
+  },
+  "CR136_052": {
+    "sha256": "b2cee9e784d7699247c197f7110f90bcf9731a93ddac807852f0b936c9bc95e9",
+    "archive_member": "rail_denoising_iteration_20261015_v11/trials/CR136_052.json"
+  }
+}

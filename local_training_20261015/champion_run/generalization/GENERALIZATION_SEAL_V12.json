@@ -1,0 +1,14 @@
+{
+  "status": "sealed_completed_label_free_generalization_branch",
+  "files": 93,
+  "bytes": 852883,
+  "manifest_sha256": "846330469714a38ea1f80528a478dbe6231a5a5fcabae8d9f9bb61856dd11996",
+  "model_fit_calls": 0,
+  "unique_cached_source_conditions": 144,
+  "new_candidate_score_rows": 288,
+  "total_model_score_rows": 432,
+  "confirmation_predictions": 0,
+  "confirmation_status": "confirmation_inputs_missing",
+  "raw_waveforms_not_packaged": true,
+  "pdf_parser_dependency_excluded": true
+}

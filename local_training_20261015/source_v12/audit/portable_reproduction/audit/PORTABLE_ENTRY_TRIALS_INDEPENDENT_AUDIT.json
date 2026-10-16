@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "utc": "2026-10-15T06:18:02.559363+00:00",
+  "plan_file": "protocol/FINAL_REPRODUCTION_FREEZE.json",
+  "plan_sha256": "af6cdee59875ea495bc6d5c677463c0d4f59e1025826ff953edbe82bf9b9a500",
+  "registered_trials": 2,
+  "status_counts": {
+    "success": 2
+  },
+  "scope_fit_calls": 4,
+  "successful_prediction_metric_readbacks": 2,
+  "ineligible_trials": [],
+  "models_prediction_recomputed": true,
+  "preprocessor_training_scope_verified": true,
+  "independent_KKT_recomputed": true,
+  "fixed_evaluation": [
+    251,
+    160,
+    56,
+    36
+  ],
+  "training_members_unchanged": true,
+  "original_input_hashes_unchanged": true,
+  "trial_receipt_sha256": {
+    "REPRO_A_P05_PARALLEL_b100_r1": "de9ba99fd46aa7543732b8def50e1130a04471ef483c925890db4e7e5fb3e354",
+    "REPRO_A_P07_PARALLEL_b100_r1": "9ba654bf0a97ede0c987c034f5df995b6620036e661734a1d415657f884bce33"
+  },
+  "readback_table_sha256": "9c760dcb1b4a187ae4bae1e9019bcd544418e46c1c1104bb4668af0e4a51dc46",
+  "audit_fit_calls": 0,
+  "script_sha256": "e00869fbb07b7230e1ca2cf163facffbb3eb2ccafd3028d66a8742e3abb884bc"
+}

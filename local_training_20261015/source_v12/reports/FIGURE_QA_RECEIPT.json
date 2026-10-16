@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "utc": "2026-10-15T06:25:03.561254+00:00",
+  "review_scope": "All five PNGs visually inspected; figure 03 legend overlap corrected and re-inspected. PDFs are paired exports, not separately rendered.",
+  "visual_checks": [
+    "All 18 processing rules and all 9 unique training members shown for both inputs",
+    "Common AP scale 0.55 to 1.00",
+    "Three AP definitions shown separately for all eight partial-budget members",
+    "Figure 03 legend moved below axes; all rows and points readable",
+    "All 56 evaluation dates shown; negative dates annotated; signed contribution scale centered on zero",
+    "No false independent-validation intervals; added unlabeled-information methods marked separately"
+  ],
+  "shape_checks": {
+    "formal_units": 324,
+    "input_heatmaps_each": [
+      18,
+      9
+    ],
+    "partial_budget_delta_each": [
+      8,
+      8
+    ],
+    "date_rows": 56
+  },
+  "figures": [
+    {
+      "png": "figures/01_PARALLEL_all_methods_AP.png",
+      "png_sha256": "9e9ef51f75c123a00f16657c669c7c3124592c639eb0ca2d5639605e41765bf7",
+      "pixels": [
+        2133,
+        1869
+      ],
+      "pdf": "figures/01_PARALLEL_all_methods_AP.pdf",
+      "pdf_sha256": "51a5bf9c46a6afbf0b59281d3c7790c4c2fe954a94c69f4eed34e8ccdecfb8eb",
+      "png_visual_review": "passed",
+      "pdf_visual_review": "not separately rendered; same Matplotlib figure canvas exported"
+    },
+    {
+      "png": "figures/01_RAW_all_methods_AP.png",
+      "png_sha256": "d5ef2c088c50dfd05c939cc17afa95279195b653d2dd981ddd72d6a66020882c",
+      "pixels": [
+        2133,
+        1869
+      ],
+      "pdf": "figures/01_RAW_all_methods_AP.pdf",
+      "pdf_sha256": "72287ab855011e97557f985202666415e0c40b4860aca5207c133da5965b7b79",
+      "png_visual_review": "passed",
+      "pdf_visual_review": "not separately rendered; same Matplotlib figure canvas exported"
+    },
+    {
+      "png": "figures/02_low_budget_three_metric_deltas.png",
+      "png_sha256": "9a513ef086c470b5d944013778549deaf4624748537585ee1b0be9ebde2e9b4c",
+      "pixels": [
+        2176,
+        2540
+      ],
+      "pdf": "figures/02_low_budget_three_metric_deltas.pdf",
+      "pdf_sha256": "e07b4d4a7bd097b6309b74199f1ac355f59ff786427173b711fb36de9d2755ea",
+      "png_visual_review": "passed",
+      "pdf_visual_review": "not separately rendered; same Matplotlib figure canvas exported"
+    },
+    {
+      "png": "figures/03_full_vs_low_budget_tradeoffs.png",
+      "png_sha256": "38e58baafe31b26d324aec3d5883cc07a41f9323cca0f7818d2759db6dbdbd7e",
+      "pixels": [
+        1954,
+        1816
+      ],
+      "pdf": "figures/03_full_vs_low_budget_tradeoffs.pdf",
+      "pdf_sha256": "90be25a0cfbfa0456ef541e60e4645a82cfc1a8f0d45d0c172423e9fb14bc6ae",
+      "png_visual_review": "passed",
+      "pdf_visual_review": "not separately rendered; same Matplotlib figure canvas exported"
+    },
+    {
+      "png": "figures/04_all_dates_damage.png",
+      "png_sha256": "ee942030e03f0ce884c1589c78278f3ca266e20fcffd3d9a05d1119626f536df",
+      "pixels": [
+        1657,
+        2878
+      ],
+      "pdf": "figures/04_all_dates_damage.pdf",
+      "pdf_sha256": "f3e6a9832bc63392313e88f5b9fd02408a36e8b1764f67111c91008b07e277c8",
+      "png_visual_review": "passed",
+      "pdf_visual_review": "not separately rendered; same Matplotlib figure canvas exported"
+    }
+  ],
+  "report_sha256": "023cd35158bce55e131b3cf85f08280f16a86406922c438ad7f10182adeb9409",
+  "generation_receipt_sha256": "85bed03615cd0a7a907723e22ec0a5eaa6aa5dd8a0e39beffcb8496ae8ab5145",
+  "public_report_absolute_path_check": "passed",
+  "new_fit_calls": 0
+}

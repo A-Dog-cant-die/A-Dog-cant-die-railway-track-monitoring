@@ -1,0 +1,32 @@
+[
+  {
+    "path": "新建文件夹_20250710_093411/code/pass.m",
+    "sha256": "23f6e3f064671f3c398605867c2c9e10303bc31a1d4fd98949753a52b3bcb33a",
+    "hits": [
+      {
+        "line": 15,
+        "text": "acc_samp    %accelerometer sampling rate (Hz)"
+      },
+      {
+        "line": 31,
+        "text": "function obj = pass(da,te,tr,se,sa,GP,Di,Do)"
+      },
+      {
+        "line": 38,
+        "text": "obj.acc_samp=sa;"
+      },
+      {
+        "line": 58,
+        "text": "t=(1:length(d))/obj.acc_samp;"
+      },
+      {
+        "line": 69,
+        "text": "f=obj.acc_samp/length(d):obj.acc_samp/length(d):obj.acc_samp;"
+      },
+      {
+        "line": 71,
+        "text": "xlim([0 obj.acc_samp/2])"
+      }
+    ]
+  }
+]

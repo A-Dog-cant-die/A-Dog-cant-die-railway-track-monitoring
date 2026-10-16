@@ -1,0 +1,31 @@
+{
+  "run_id": "seed302_repeat2",
+  "seed": 302,
+  "repeat": 2,
+  "pretrain_pass_count": 31,
+  "pretrain_window_count": 1113,
+  "test_pass_count": 7,
+  "test_window_count": 252,
+  "overlap_count": 0,
+  "pretrain_time_s": 8.066565990447998,
+  "epochs": 15,
+  "scaler_fit_on_train_only": true,
+  "probe_results": [
+    {
+      "fault_type": "frog_replacement",
+      "n_train": 38,
+      "n_test": 10,
+      "n_pos_train": 8,
+      "n_pos_test": 4,
+      "pr_auc": 0.95
+    },
+    {
+      "fault_type": "point_replacement",
+      "n_train": 52,
+      "n_test": 16,
+      "n_pos_train": 8,
+      "n_pos_test": 9,
+      "pr_auc": 1.0
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "protocol": {
+    "task": "window-level strict60 event candidate ranking",
+    "train_side": "v12 training passes (2014)",
+    "evaluation_side": "v12 evaluation passes (2015)",
+    "input": "precomputed features_tf_fast STFT columns",
+    "stft_dimensions": 192,
+    "passes": 311,
+    "train_windows": 20025,
+    "evaluation_windows": 45792
+  },
+  "results": [
+    {
+      "variant": "STFT_logistic_all",
+      "feature_dim": 192,
+      "AP_mAP_single_positive": 0.3865067431389869,
+      "ROC_AUC": 0.4968486982208876,
+      "precision_at_top1pct": 0.5633187772925764,
+      "recall_at_top1pct": 0.015331590206798194,
+      "F1_at_top1pct": 0.029850746268656716,
+      "positive_windows": 16828,
+      "windows": 45792
+    },
+    {
+      "variant": "SIA_query_all",
+      "feature_dim": 192,
+      "AP_mAP_single_positive": 0.3942800956422093,
+      "ROC_AUC": 0.49193372373078104,
+      "precision_at_top1pct": 0.5829694323144105,
+      "recall_at_top1pct": 0.01586641312098883,
+      "F1_at_top1pct": 0.030892051371051717,
+      "positive_windows": 16828,
+      "windows": 45792
+    },
+    {
+      "variant": "SIA_LR_top32",
+      "feature_dim": 192,
+      "AP_mAP_single_positive": 0.35170519835487896,
+      "ROC_AUC": 0.44958055231272076,
+      "precision_at_top1pct": 0.42139737991266374,
+      "recall_at_top1pct": 0.011468980270976942,
+      "F1_at_top1pct": 0.02233020941802615,
+      "positive_windows": 16828,
+      "windows": 45792
+    },
+    {
+      "variant": "SIA_LR_top64",
+      "feature_dim": 192,
+      "AP_mAP_single_positive": 0.35243125472991776,
+      "ROC_AUC": 0.4558315910767092,
+      "precision_at_top1pct": 0.4366812227074236,
+      "recall_at_top1pct": 0.01188495364868077,
+      "F1_at_top1pct": 0.023140113386555593,
+      "positive_windows": 16828,
+      "windows": 45792
+    },
+    {
+      "variant": "SIA_LR_top128",
+      "feature_dim": 192,
+      "AP_mAP_single_positive": 0.38579270546481736,
+      "ROC_AUC": 0.4985620248336935,
+      "precision_at_top1pct": 0.5152838427947598,
+      "recall_at_top1pct": 0.014024245305443309,
+      "F1_at_top1pct": 0.0273053337961356,
+      "positive_windows": 16828,
+      "windows": 45792
+    },
+    {
+      "variant": "SIA_CSP_query",
+      "feature_dim": 192,
+      "AP_mAP_single_positive": 0.3942800956422093,
+      "ROC_AUC": 0.49193372373078104,
+      "precision_at_top1pct": 0.5829694323144105,
+      "recall_at_top1pct": 0.01586641312098883,
+      "F1_at_top1pct": 0.030892051371051717,
+      "positive_windows": 16828,
+      "windows": 45792
+    },
+    {
+      "variant": "SIA_CSP_LR_64plus64",
+      "feature_dim": 192,
+      "AP_mAP_single_positive": 0.3897413070899046,
+      "ROC_AUC": 0.5024028726331815,
+      "precision_at_top1pct": 0.5349344978165939,
+      "recall_at_top1pct": 0.014559068219633943,
+      "F1_at_top1pct": 0.028346638898530604,
+      "positive_windows": 16828,
+      "windows": 45792
+    }
+  ],
+  "limitations": [
+    "strict60 is a maintenance-event window label, separate from v12 calendar-association labels",
+    "this evaluates window ranking, not official PF-RPN image proposal recall",
+    "interval IoU mAP is not computed because labels provide positive windows rather than canonical event boxes"
+  ],
+  "elapsed_seconds": 4.299582499999815
+}

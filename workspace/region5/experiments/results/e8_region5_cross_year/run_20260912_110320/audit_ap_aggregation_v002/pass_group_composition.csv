@@ -1,0 +1,4 @@
+pass_group,pass_count,window_count,positive_windows,negative_windows,positive_rate
+both_class,154,33200,14339,18861,0.43189759036144576
+all_positive,0,0,0,0,
+all_negative,67,14413,0,14413,0

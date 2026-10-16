@@ -1,0 +1,13 @@
+negative_group,positive_source,negative_pass_count,negative_window_count,positive_window_count,branch,negative_score_higher_rate_tie_half,seed
+both_class_passes,same_154_passes,154,18861,14339,raw,0.39789532792009802,42
+both_class_passes,same_154_passes,154,18861,14339,raw_plus_pass_relative,0.36043989089668549,42
+all_negative_passes,all_positive_windows,67,14413,14339,raw,0.2158888506627927,42
+all_negative_passes,all_positive_windows,67,14413,14339,raw_plus_pass_relative,0.2766901144016935,42
+both_class_passes,same_154_passes,154,18861,14339,raw,0.39789532792009802,123
+both_class_passes,same_154_passes,154,18861,14339,raw_plus_pass_relative,0.36043989089668549,123
+all_negative_passes,all_positive_windows,67,14413,14339,raw,0.2158888506627927,123
+all_negative_passes,all_positive_windows,67,14413,14339,raw_plus_pass_relative,0.2766901144016935,123
+both_class_passes,same_154_passes,154,18861,14339,raw,0.39789532792009802,456
+both_class_passes,same_154_passes,154,18861,14339,raw_plus_pass_relative,0.36043989089668549,456
+all_negative_passes,all_positive_windows,67,14413,14339,raw,0.2158888506627927,456
+all_negative_passes,all_positive_windows,67,14413,14339,raw_plus_pass_relative,0.2766901144016935,456

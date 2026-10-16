@@ -1,0 +1,178 @@
+{
+  "timestamp": "2026-07-30T08:33:13.784566",
+  "benchmark_coverage": {
+    "min_m": 374.0,
+    "max_m": 1618.0,
+    "span_m": 1244.0,
+    "percentile_75_range_length_m": 1342.0,
+    "percent_80_coverage_threshold_m": 995.0
+  },
+  "over_broad_detected": [
+    "E024",
+    "E119"
+  ],
+  "fixed_events": [
+    {
+      "id": "E001",
+      "action": "unchanged",
+      "original_range": [
+        1429,
+        2327
+      ],
+      "range_length_before": 898,
+      "range_length_after": 898,
+      "benchmark_overlap_pct": 15.2,
+      "reason": "Within acceptable bounds"
+    },
+    {
+      "id": "E013",
+      "action": "unchanged",
+      "original_range": 985,
+      "range_length_before": 0,
+      "range_length_after": 0,
+      "benchmark_overlap_pct": 0.1,
+      "reason": "Within acceptable bounds"
+    },
+    {
+      "id": "E024",
+      "action": "narrowed",
+      "original_range": [
+        357,
+        2327
+      ],
+      "new_range": [
+        1429,
+        2327
+      ],
+      "range_length_before": 1970,
+      "range_length_after": 898,
+      "benchmark_overlap_before_pct": 100.0,
+      "benchmark_overlap_after_pct": 15.2,
+      "reason": "SHJ-Station Sq corridor narrowed to Station Sq area [1429,2327]; concrete/rail work concentrated at station zone; matches E001 Station Sq range"
+    },
+    {
+      "id": "E101",
+      "action": "unchanged",
+      "original_range": 985,
+      "range_length_before": 0,
+      "range_length_after": 0,
+      "benchmark_overlap_pct": 0.1,
+      "reason": "Within acceptable bounds"
+    },
+    {
+      "id": "E103",
+      "action": "unchanged",
+      "original_range": 985,
+      "range_length_before": 0,
+      "range_length_after": 0,
+      "benchmark_overlap_pct": 0.1,
+      "reason": "Within acceptable bounds"
+    },
+    {
+      "id": "E107",
+      "action": "unchanged",
+      "original_range": 985,
+      "range_length_before": 0,
+      "range_length_after": 0,
+      "benchmark_overlap_pct": 0.1,
+      "reason": "Within acceptable bounds"
+    },
+    {
+      "id": "E119",
+      "action": "narrowed_to_point",
+      "original_range": [
+        985,
+        2382
+      ],
+      "new_point_m": 985,
+      "range_length_before": 1397,
+      "range_length_after": 0,
+      "benchmark_overlap_before_pct": 50.9,
+      "benchmark_overlap_after_pct": 0.1,
+      "reason": "Frog regauge is a point operation at switch; narrowed to 985m matching Panhandle Bridge switch cluster (E013/E101/E103/E107)"
+    },
+    {
+      "id": "E151",
+      "action": "unchanged",
+      "original_range": [
+        985,
+        2327
+      ],
+      "range_length_before": 1342,
+      "range_length_after": 1342,
+      "benchmark_overlap_pct": 50.9,
+      "reason": "Within acceptable bounds"
+    },
+    {
+      "id": "E154",
+      "action": "unchanged",
+      "original_range": [
+        985,
+        2327
+      ],
+      "range_length_before": 1342,
+      "range_length_after": 1342,
+      "benchmark_overlap_pct": 50.9,
+      "reason": "Within acceptable bounds"
+    },
+    {
+      "id": "E158",
+      "action": "unchanged",
+      "original_range": [
+        985,
+        2327
+      ],
+      "range_length_before": 1342,
+      "range_length_after": 1342,
+      "benchmark_overlap_pct": 50.9,
+      "reason": "Within acceptable bounds"
+    }
+  ],
+  "candidate_mappings_file": "d:\\RAILWAY\\workspace\\region2\\data_processed\\candidate_event_mappings.csv",
+  "label_statistics": {
+    "strict": {
+      "total_positive_windows": 314,
+      "total_windows": 2444,
+      "positive_pct": 12.8,
+      "per_event_counts": {
+        "E001": 18,
+        "E013": 24,
+        "E024": 25,
+        "E101": 12,
+        "E103": 12,
+        "E107": 12,
+        "E119": 0,
+        "E151": 72,
+        "E154": 66,
+        "E158": 73
+      },
+      "per_year_distribution": {
+        "2014": 67,
+        "2015": 247
+      },
+      "year_balance_check": "PASS"
+    },
+    "loose": {
+      "total_positive_windows": 457,
+      "total_windows": 2444,
+      "positive_pct": 18.7,
+      "per_event_counts": {
+        "E001": 24,
+        "E013": 48,
+        "E024": 36,
+        "E101": 72,
+        "E103": 24,
+        "E107": 24,
+        "E119": 0,
+        "E151": 78,
+        "E154": 72,
+        "E158": 79
+      },
+      "per_year_distribution": {
+        "2014": 108,
+        "2015": 349
+      },
+      "year_balance_check": "PASS"
+    }
+  }
+}

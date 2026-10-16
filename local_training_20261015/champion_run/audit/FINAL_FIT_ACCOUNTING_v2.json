@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "utc": "2026-10-15T06:20:04.337332+00:00",
+  "main_fit_accounting_sha256": "073a57ffa1f87667aa0f29d79ced278ef8787dd883ec52983c7437e4443de3a2",
+  "main_trial_receipts": 329,
+  "main_fit_calls": 1704,
+  "portable_reproduction_trial_receipts": 2,
+  "portable_reproduction_fit_calls": 4,
+  "total_trial_receipts_across_scopes": 331,
+  "total_actual_fit_calls_across_scopes": 1708,
+  "main_fit_kinds": {
+    "TrainingNumericalPreprocessor": 843,
+    "PairLogisticSplitLBFGSB": 788,
+    "GroupPairLogistic": 37,
+    "ShrinkageLDA": 18,
+    "TrainingPCA": 18
+  },
+  "portable_fit_kinds": {
+    "TrainingNumericalPreprocessor": 2,
+    "PairLogisticSplitLBFGSB": 2
+  },
+  "generalization_new_model_fit_calls": 0,
+  "independent_confirmation_fit_calls": 0,
+  "audit_model_fit_calls": 0,
+  "main_budget_limit": 1800,
+  "main_budget_passed": true,
+  "scope_note": "Trial identifiers repeat across independent run directories; scopes are counted separately. Original main1704 accounting remains unchanged.",
+  "portable_audit_sha256": "ed5ee7117d57a8a656b9419806cdd87717a3d8a131a15b84ea340b5011e59262",
+  "script_sha256": "e1173a30822612cd18ab074401497c7de1ac350a9940593ae127157bd615d6d7"
+}

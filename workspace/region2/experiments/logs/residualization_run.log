@@ -1,0 +1,350 @@
+2026-07-30 17:20:25,919 [INFO] ======================================================================
+2026-07-30 17:20:25,920 [INFO] EXP B1: Covariate Residualization + LOPO — 2026-07-30T17:20:25.920367
+2026-07-30 17:20:28,070 [INFO] ──────────────────────────────────────────────────
+2026-07-30 17:20:28,070 [INFO] STEP 1: Loading data...
+2026-07-30 17:20:28,165 [INFO]   Full dataset: 1365 windows, 38 passes
+2026-07-30 17:20:28,165 [INFO]   Feature dim: 240
+2026-07-30 17:20:28,169 [INFO]   Covariates: ['date_ordinal', 'avg_gps_points', 'n_windows', 'position_range', 'center_pos']
+2026-07-30 17:20:28,170 [INFO]   (Note: 'pass_mean_speed' unavailable — no GPS timestamp data)
+2026-07-30 17:20:28,170 [INFO] ======================================================================
+2026-07-30 17:20:28,170 [INFO] FAULT: frog_replacement
+2026-07-30 17:20:28,170 [INFO] ======================================================================
+2026-07-30 17:20:28,174 [INFO]   Dataset: 48 windows (12 pos, 36 neg)
+2026-07-30 17:20:28,174 [INFO]   Unique passes: 27, positive passes: ['20140411_1', '20140502_1']
+2026-07-30 17:20:28,174 [INFO]   Pos pass counts: {'20140411_1': 8, '20140502_1': 4}
+2026-07-30 17:20:28,175 [INFO]   [20131227_2] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:20:34,475 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:20:34,475 [INFO]   [20131227_2] Residualizing...
+2026-07-30 17:20:44,348 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:20:44,348 [INFO]     Fold done in 16.2s
+2026-07-30 17:20:44,349 [INFO]   [20140411_1] Baseline: train=39, test=9, pos_test=8
+2026-07-30 17:20:45,913 [INFO]     Baseline RF: PR-AUC=1.0000
+2026-07-30 17:20:45,913 [INFO]   [20140411_1] Residualizing...
+2026-07-30 17:20:48,052 [INFO]     Residualized RF: PR-AUC=0.9705
+2026-07-30 17:20:48,052 [INFO]     Fold done in 3.7s
+2026-07-30 17:20:48,053 [INFO]   [20140502_1] Baseline: train=43, test=5, pos_test=4
+2026-07-30 17:20:49,607 [INFO]     Baseline RF: PR-AUC=1.0000
+2026-07-30 17:20:49,607 [INFO]   [20140502_1] Residualizing...
+2026-07-30 17:20:51,801 [INFO]     Residualized RF: PR-AUC=0.6792
+2026-07-30 17:20:51,801 [INFO]     Fold done in 3.7s
+2026-07-30 17:20:51,802 [INFO]   [20140530_1] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:20:58,753 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:20:58,754 [INFO]   [20140530_1] Residualizing...
+2026-07-30 17:21:06,270 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:21:06,270 [INFO]     Fold done in 14.5s
+2026-07-30 17:21:06,270 [INFO]   [20140613_1] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:21:13,433 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:21:13,433 [INFO]   [20140613_1] Residualizing...
+2026-07-30 17:21:20,933 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:21:20,934 [INFO]     Fold done in 14.7s
+2026-07-30 17:21:20,934 [INFO]   [20140613_3] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:21:28,364 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:21:28,364 [INFO]   [20140613_3] Residualizing...
+2026-07-30 17:21:39,199 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:21:39,199 [INFO]     Fold done in 18.3s
+2026-07-30 17:21:39,200 [INFO]   [20150507_1] Baseline: train=46, test=2, pos_test=0
+2026-07-30 17:21:47,773 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:21:47,773 [INFO]   [20150507_1] Residualizing...
+2026-07-30 17:21:55,478 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:21:55,478 [INFO]     Fold done in 16.3s
+2026-07-30 17:21:55,478 [INFO]   [20150522_1] Baseline: train=46, test=2, pos_test=0
+2026-07-30 17:22:01,910 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:22:01,910 [INFO]   [20150522_1] Residualizing...
+2026-07-30 17:22:09,970 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:22:09,971 [INFO]     Fold done in 14.5s
+2026-07-30 17:22:09,971 [INFO]   [20150611_1] Baseline: train=46, test=2, pos_test=0
+2026-07-30 17:22:20,438 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:22:20,438 [INFO]   [20150611_1] Residualizing...
+2026-07-30 17:22:28,639 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:22:28,639 [INFO]     Fold done in 18.7s
+2026-07-30 17:22:28,641 [INFO]   [20150730_1] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:22:39,567 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:22:39,567 [INFO]   [20150730_1] Residualizing...
+2026-07-30 17:22:48,473 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:22:48,473 [INFO]     Fold done in 19.8s
+2026-07-30 17:22:48,474 [INFO]   [20150730_2] Baseline: train=46, test=2, pos_test=0
+2026-07-30 17:22:55,577 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:22:55,577 [INFO]   [20150730_2] Residualizing...
+2026-07-30 17:23:02,795 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:23:02,796 [INFO]     Fold done in 14.3s
+2026-07-30 17:23:02,796 [INFO]   [20151015_1] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:23:09,854 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:23:09,855 [INFO]   [20151015_1] Residualizing...
+2026-07-30 17:23:17,416 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:23:17,417 [INFO]     Fold done in 14.6s
+2026-07-30 17:23:17,417 [INFO]   [20151029_1] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:23:23,642 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:23:23,642 [INFO]   [20151029_1] Residualizing...
+2026-07-30 17:23:31,058 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:23:31,058 [INFO]     Fold done in 13.6s
+2026-07-30 17:23:31,059 [INFO]   [20151029_2] Baseline: train=45, test=3, pos_test=0
+2026-07-30 17:23:38,073 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:23:38,073 [INFO]   [20151029_2] Residualizing...
+2026-07-30 17:23:45,239 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:23:45,239 [INFO]     Fold done in 14.2s
+2026-07-30 17:23:45,240 [INFO]   [20151203_1] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:23:52,353 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:23:52,353 [INFO]   [20151203_1] Residualizing...
+2026-07-30 17:23:59,797 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:23:59,798 [INFO]     Fold done in 14.6s
+2026-07-30 17:23:59,798 [INFO]   [20160105_1] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:24:06,682 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:24:06,682 [INFO]   [20160105_1] Residualizing...
+2026-07-30 17:24:13,666 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:24:13,666 [INFO]     Fold done in 13.9s
+2026-07-30 17:24:13,666 [INFO]   [20160105_4] Baseline: train=46, test=2, pos_test=0
+2026-07-30 17:24:19,858 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:24:19,858 [INFO]   [20160105_4] Residualizing...
+2026-07-30 17:24:29,170 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:24:29,170 [INFO]     Fold done in 15.5s
+2026-07-30 17:24:29,172 [INFO]   [20160105_5] Baseline: train=45, test=3, pos_test=0
+2026-07-30 17:24:35,995 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:24:35,996 [INFO]   [20160105_5] Residualizing...
+2026-07-30 17:24:43,649 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:24:43,649 [INFO]     Fold done in 14.5s
+2026-07-30 17:24:43,650 [INFO]   [20160324_1] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:24:50,722 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:24:50,722 [INFO]   [20160324_1] Residualizing...
+2026-07-30 17:24:58,401 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:24:58,401 [INFO]     Fold done in 14.8s
+2026-07-30 17:24:58,402 [INFO]   [20160324_5] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:25:05,503 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:25:05,503 [INFO]   [20160324_5] Residualizing...
+2026-07-30 17:25:12,779 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:25:12,779 [INFO]     Fold done in 14.4s
+2026-07-30 17:25:12,780 [INFO]   [20160408_1] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:25:18,925 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:25:18,925 [INFO]   [20160408_1] Residualizing...
+2026-07-30 17:25:25,400 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:25:25,400 [INFO]     Fold done in 12.6s
+2026-07-30 17:25:25,400 [INFO]   [20160414_2] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:25:32,117 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:25:32,117 [INFO]   [20160414_2] Residualizing...
+2026-07-30 17:25:39,423 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:25:39,423 [INFO]     Fold done in 14.0s
+2026-07-30 17:25:39,424 [INFO]   [20160414_3] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:25:46,568 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:25:46,568 [INFO]   [20160414_3] Residualizing...
+2026-07-30 17:25:53,870 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:25:53,870 [INFO]     Fold done in 14.4s
+2026-07-30 17:25:53,870 [INFO]   [20160414_8] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:26:00,629 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:26:00,630 [INFO]   [20160414_8] Residualizing...
+2026-07-30 17:26:08,093 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:26:08,093 [INFO]     Fold done in 14.2s
+2026-07-30 17:26:08,093 [INFO]   [20160505_1] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:26:15,458 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:26:15,458 [INFO]   [20160505_1] Residualizing...
+2026-07-30 17:26:23,049 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:26:23,049 [INFO]     Fold done in 15.0s
+2026-07-30 17:26:23,050 [INFO]   [20160505_2] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:26:29,902 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:26:29,902 [INFO]   [20160505_2] Residualizing...
+2026-07-30 17:26:36,827 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:26:36,827 [INFO]     Fold done in 13.8s
+2026-07-30 17:26:36,828 [INFO]   [20160519_1] Baseline: train=47, test=1, pos_test=0
+2026-07-30 17:26:43,597 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:26:43,597 [INFO]   [20160519_1] Residualizing...
+2026-07-30 17:26:50,807 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:26:50,807 [INFO]     Fold done in 14.0s
+2026-07-30 17:26:50,866 [INFO]   Paired bootstrap (2 matched folds):
+2026-07-30 17:26:50,866 [INFO]     RF: mean diff=-0.1752, 95%CI=[-0.3208, -0.0295], p=0.0000
+2026-07-30 17:26:50,869 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\results\residualization\LOPO_frog_replacement_residualized.json
+2026-07-30 17:26:50,871 [INFO] ======================================================================
+2026-07-30 17:26:50,871 [INFO] FAULT: point_replacement
+2026-07-30 17:26:50,871 [INFO] ======================================================================
+2026-07-30 17:26:50,877 [INFO]   Dataset: 68 windows (17 pos, 51 neg)
+2026-07-30 17:26:50,877 [INFO]   Unique passes: 33, positive passes: ['20150313_1', '20150507_1', '20150522_1', '20150611_1']
+2026-07-30 17:26:50,879 [INFO]   Pos pass counts: {'20150313_1': 5, '20150507_1': 4, '20150522_1': 4, '20150611_1': 4}
+2026-07-30 17:26:50,880 [INFO]   [20131227_2] Baseline: train=66, test=2, pos_test=0
+2026-07-30 17:26:59,730 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:26:59,730 [INFO]   [20131227_2] Residualizing...
+2026-07-30 17:27:10,263 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:27:10,264 [INFO]     Fold done in 19.4s
+2026-07-30 17:27:10,269 [INFO]   [20140411_1] Baseline: train=66, test=2, pos_test=0
+2026-07-30 17:27:19,600 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:27:19,600 [INFO]   [20140411_1] Residualizing...
+2026-07-30 17:27:29,760 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:27:29,760 [INFO]     Fold done in 19.5s
+2026-07-30 17:27:29,761 [INFO]   [20140502_1] Baseline: train=66, test=2, pos_test=0
+2026-07-30 17:27:39,563 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:27:39,563 [INFO]   [20140502_1] Residualizing...
+2026-07-30 17:27:50,162 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:27:50,162 [INFO]     Fold done in 20.4s
+2026-07-30 17:27:50,163 [INFO]   [20140530_1] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:27:59,953 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:27:59,953 [INFO]   [20140530_1] Residualizing...
+2026-07-30 17:28:10,345 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:28:10,345 [INFO]     Fold done in 20.2s
+2026-07-30 17:28:10,346 [INFO]   [20140613_1] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:28:20,634 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:28:20,634 [INFO]   [20140613_1] Residualizing...
+2026-07-30 17:28:29,876 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:28:29,877 [INFO]     Fold done in 19.5s
+2026-07-30 17:28:29,878 [INFO]   [20140613_3] Baseline: train=66, test=2, pos_test=0
+2026-07-30 17:28:39,871 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:28:39,872 [INFO]   [20140613_3] Residualizing...
+2026-07-30 17:28:50,143 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:28:50,143 [INFO]     Fold done in 20.3s
+2026-07-30 17:28:50,144 [INFO]   [20150313_1] Baseline: train=63, test=5, pos_test=5
+2026-07-30 17:28:59,134 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:28:59,134 [INFO]   [20150313_1] Residualizing...
+2026-07-30 17:29:11,001 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:29:11,001 [INFO]     Fold done in 20.9s
+2026-07-30 17:29:11,002 [INFO]   [20150507_1] Baseline: train=62, test=6, pos_test=4
+2026-07-30 17:29:20,775 [INFO]     Baseline RF: PR-AUC=1.0000
+2026-07-30 17:29:20,775 [INFO]   [20150507_1] Residualizing...
+2026-07-30 17:29:31,127 [INFO]     Residualized RF: PR-AUC=1.0000
+2026-07-30 17:29:31,127 [INFO]     Fold done in 20.1s
+2026-07-30 17:29:31,128 [INFO]   [20150522_1] Baseline: train=62, test=6, pos_test=4
+2026-07-30 17:29:40,931 [INFO]     Baseline RF: PR-AUC=1.0000
+2026-07-30 17:29:40,931 [INFO]   [20150522_1] Residualizing...
+2026-07-30 17:29:53,670 [INFO]     Residualized RF: PR-AUC=1.0000
+2026-07-30 17:29:53,670 [INFO]     Fold done in 22.5s
+2026-07-30 17:29:53,671 [INFO]   [20150611_1] Baseline: train=62, test=6, pos_test=4
+2026-07-30 17:30:09,229 [INFO]     Baseline RF: PR-AUC=0.8542
+2026-07-30 17:30:09,229 [INFO]   [20150611_1] Residualizing...
+2026-07-30 17:30:25,875 [INFO]     Residualized RF: PR-AUC=0.6458
+2026-07-30 17:30:25,876 [INFO]     Fold done in 32.2s
+2026-07-30 17:30:25,877 [INFO]   [20150730_1] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:30:39,657 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:30:39,657 [INFO]   [20150730_1] Residualizing...
+2026-07-30 17:30:47,854 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:30:47,854 [INFO]     Fold done in 22.0s
+2026-07-30 17:30:47,855 [INFO]   [20150730_2] Baseline: train=66, test=2, pos_test=0
+2026-07-30 17:30:56,445 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:30:56,446 [INFO]   [20150730_2] Residualizing...
+2026-07-30 17:31:03,516 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:31:03,516 [INFO]     Fold done in 15.7s
+2026-07-30 17:31:03,516 [INFO]   [20151001_1] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:31:11,001 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:31:11,001 [INFO]   [20151001_1] Residualizing...
+2026-07-30 17:31:18,193 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:31:18,193 [INFO]     Fold done in 14.7s
+2026-07-30 17:31:18,194 [INFO]   [20151015_1] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:31:26,444 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:31:26,444 [INFO]   [20151015_1] Residualizing...
+2026-07-30 17:31:33,438 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:31:33,438 [INFO]     Fold done in 15.2s
+2026-07-30 17:31:33,440 [INFO]   [20151029_1] Baseline: train=66, test=2, pos_test=0
+2026-07-30 17:31:39,741 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:31:39,741 [INFO]   [20151029_1] Residualizing...
+2026-07-30 17:31:47,524 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:31:47,524 [INFO]     Fold done in 14.1s
+2026-07-30 17:31:47,524 [INFO]   [20151029_2] Baseline: train=65, test=3, pos_test=0
+2026-07-30 17:31:56,654 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:31:56,654 [INFO]   [20151029_2] Residualizing...
+2026-07-30 17:32:06,587 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:32:06,588 [INFO]     Fold done in 19.1s
+2026-07-30 17:32:06,588 [INFO]   [20151203_1] Baseline: train=66, test=2, pos_test=0
+2026-07-30 17:32:14,584 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:32:14,584 [INFO]   [20151203_1] Residualizing...
+2026-07-30 17:32:21,365 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:32:21,366 [INFO]     Fold done in 14.8s
+2026-07-30 17:32:21,367 [INFO]   [20160105_1] Baseline: train=66, test=2, pos_test=0
+2026-07-30 17:32:27,425 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:32:27,425 [INFO]   [20160105_1] Residualizing...
+2026-07-30 17:32:33,943 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:32:33,943 [INFO]     Fold done in 12.6s
+2026-07-30 17:32:33,943 [INFO]   [20160105_2] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:32:40,106 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:32:40,106 [INFO]   [20160105_2] Residualizing...
+2026-07-30 17:32:47,011 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:32:47,012 [INFO]     Fold done in 13.1s
+2026-07-30 17:32:47,012 [INFO]   [20160105_4] Baseline: train=66, test=2, pos_test=0
+2026-07-30 17:32:56,528 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:32:56,529 [INFO]   [20160105_4] Residualizing...
+2026-07-30 17:33:06,651 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:33:06,651 [INFO]     Fold done in 19.6s
+2026-07-30 17:33:06,651 [INFO]   [20160105_5] Baseline: train=65, test=3, pos_test=0
+2026-07-30 17:33:16,528 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:33:16,528 [INFO]   [20160105_5] Residualizing...
+2026-07-30 17:33:26,672 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:33:26,672 [INFO]     Fold done in 20.0s
+2026-07-30 17:33:26,673 [INFO]   [20160105_6] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:33:35,317 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:33:35,317 [INFO]   [20160105_6] Residualizing...
+2026-07-30 17:33:46,008 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:33:46,009 [INFO]     Fold done in 19.3s
+2026-07-30 17:33:46,010 [INFO]   [20160324_1] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:33:58,041 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:33:58,042 [INFO]   [20160324_1] Residualizing...
+2026-07-30 17:34:06,897 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:34:06,898 [INFO]     Fold done in 20.9s
+2026-07-30 17:34:06,898 [INFO]   [20160324_5] Baseline: train=66, test=2, pos_test=0
+2026-07-30 17:34:15,541 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:34:15,541 [INFO]   [20160324_5] Residualizing...
+2026-07-30 17:34:24,535 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:34:24,535 [INFO]     Fold done in 17.6s
+2026-07-30 17:34:24,535 [INFO]   [20160408_1] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:34:34,582 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:34:34,582 [INFO]   [20160408_1] Residualizing...
+2026-07-30 17:34:44,815 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:34:44,815 [INFO]     Fold done in 20.3s
+2026-07-30 17:34:44,816 [INFO]   [20160414_2] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:34:55,122 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:34:55,122 [INFO]   [20160414_2] Residualizing...
+2026-07-30 17:35:05,904 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:35:05,904 [INFO]     Fold done in 21.1s
+2026-07-30 17:35:05,905 [INFO]   [20160414_3] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:35:15,946 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:35:15,947 [INFO]   [20160414_3] Residualizing...
+2026-07-30 17:35:24,673 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:35:24,674 [INFO]     Fold done in 18.8s
+2026-07-30 17:35:24,674 [INFO]   [20160414_8] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:35:34,757 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:35:34,757 [INFO]   [20160414_8] Residualizing...
+2026-07-30 17:35:45,357 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:35:45,357 [INFO]     Fold done in 20.7s
+2026-07-30 17:35:45,357 [INFO]   [20160414_9] Baseline: train=65, test=3, pos_test=0
+2026-07-30 17:35:54,820 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:35:54,820 [INFO]   [20160414_9] Residualizing...
+2026-07-30 17:36:04,228 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:36:04,228 [INFO]     Fold done in 18.9s
+2026-07-30 17:36:04,228 [INFO]   [20160505_1] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:36:13,831 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:36:13,831 [INFO]   [20160505_1] Residualizing...
+2026-07-30 17:36:23,096 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:36:23,096 [INFO]     Fold done in 18.9s
+2026-07-30 17:36:23,097 [INFO]   [20160505_2] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:36:31,604 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:36:31,604 [INFO]   [20160505_2] Residualizing...
+2026-07-30 17:36:41,211 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:36:41,212 [INFO]     Fold done in 18.1s
+2026-07-30 17:36:41,212 [INFO]   [20160505_3] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:36:50,349 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:36:50,351 [INFO]   [20160505_3] Residualizing...
+2026-07-30 17:36:59,516 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:36:59,516 [INFO]     Fold done in 18.3s
+2026-07-30 17:36:59,517 [INFO]   [20160519_1] Baseline: train=67, test=1, pos_test=0
+2026-07-30 17:37:07,908 [INFO]     Baseline: inconclusive (0 test positives)
+2026-07-30 17:37:07,908 [INFO]   [20160519_1] Residualizing...
+2026-07-30 17:37:16,968 [INFO]     Residualized: inconclusive (0 test positives)
+2026-07-30 17:37:16,969 [INFO]     Fold done in 17.5s
+2026-07-30 17:37:17,028 [INFO]   Paired bootstrap (3 matched folds):
+2026-07-30 17:37:17,028 [INFO]     RF: mean diff=-0.0694, 95%CI=[-0.2083, 0.0000], p=0.6260
+2026-07-30 17:37:17,035 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\results\residualization\LOPO_point_replacement_residualized.json
+2026-07-30 17:37:17,036 [INFO] ======================================================================
+2026-07-30 17:37:17,036 [INFO] STEP 4: Cross-fault diagnostics
+2026-07-30 17:37:17,075 [INFO]   frog_replacement:
+2026-07-30 17:37:17,075 [INFO]     Median Eta2: 0.0000 -> 0.0000 (delta=0.0000)
+2026-07-30 17:37:17,075 [INFO]     Eta2 > 0.5: 0/240 -> 0/240
+2026-07-30 17:37:17,076 [INFO]   point_replacement:
+2026-07-30 17:37:17,076 [INFO]     Median Eta2: 0.0000 -> 0.0000 (delta=-0.0000)
+2026-07-30 17:37:17,076 [INFO]     Eta2 > 0.5: 0/240 -> 0/240
+2026-07-30 17:37:17,076 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\results\residualization\feature_pass_r2_pre_post.csv
+2026-07-30 17:37:17,086 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\results\residualization\residualization_params.json
+2026-07-30 17:37:17,086 [INFO]   Mean alpha: 9.543, Mean R2: 0.195
+2026-07-30 17:37:17,086 [INFO] ──────────────────────────────────────────────────
+2026-07-30 17:37:17,086 [INFO] Generating boxplot...
+2026-07-30 17:37:17,459 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\plots\pr_dist_boxplot_residualized.png
+2026-07-30 17:37:17,460 [INFO] Generating post-residualization scatter...
+2026-07-30 17:37:17,888 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\plots\pass_vs_label_scatter_postresid.png
+2026-07-30 17:37:17,890 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\reports\residualization_manifest.json
+2026-07-30 17:37:17,890 [INFO] ======================================================================
+2026-07-30 17:37:17,890 [INFO] EXP B1 COMPLETE
+2026-07-30 17:37:17,890 [INFO] ======================================================================
+2026-07-30 17:37:17,890 [INFO]   frog_replacement: residualization NOT effective (diff=-0.1752, p=0.0000)
+2026-07-30 17:37:17,890 [INFO]   point_replacement: residualization NOT effective (diff=-0.0694, p=0.6260)
+2026-07-30 17:37:17,890 [INFO] Total runtime: 1012.0s (16.9 min)
+2026-07-30 17:37:17,890 [INFO] Log: d:\RAILWAY\workspace\region2\experiments\logs\residualization_run.log

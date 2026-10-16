@@ -1,0 +1,122 @@
+{
+  "250": {
+    "LogisticRegression": {
+      "mean": 0.16612449242879151,
+      "std": 0.011705069132992563,
+      "ci_lower": 0.14359140114657626,
+      "ci_upper": 0.18925159645597778
+    },
+    "SVM": {
+      "mean": 0.10290654529792648,
+      "std": 0.006867664899938183,
+      "ci_lower": 0.08994186253931431,
+      "ci_upper": 0.11657350857361667,
+      "pr_auc_diff_vs_LR": -0.0632,
+      "ci_overlap_with_LR": false
+    },
+    "kNN": {
+      "mean": 0.10072337259256645,
+      "std": 0.005825783399746563,
+      "ci_lower": 0.0897712780205561,
+      "ci_upper": 0.11231147880996033,
+      "pr_auc_diff_vs_LR": -0.0654,
+      "ci_overlap_with_LR": false
+    },
+    "RandomForest": {
+      "mean": 0.08936517873270822,
+      "std": 0.006213114497800865,
+      "ci_lower": 0.07769277422195761,
+      "ci_upper": 0.1024891070777052,
+      "pr_auc_diff_vs_LR": -0.0768,
+      "ci_overlap_with_LR": false
+    },
+    "XGBoost": {
+      "mean": 0.09879022009492723,
+      "std": 0.007370179874985852,
+      "ci_lower": 0.08449935272225362,
+      "ci_upper": 0.1133462064507077,
+      "pr_auc_diff_vs_LR": -0.0673,
+      "ci_overlap_with_LR": false
+    }
+  },
+  "125": {
+    "LogisticRegression": {
+      "mean": 0.15461674820731586,
+      "std": 0.010935860770503732,
+      "ci_lower": 0.13365850979561594,
+      "ci_upper": 0.17545847295568556
+    },
+    "SVM": {
+      "mean": 0.07907725748267266,
+      "std": 0.005428425777265239,
+      "ci_lower": 0.06902297511649143,
+      "ci_upper": 0.08985930288213241,
+      "pr_auc_diff_vs_LR": -0.0755,
+      "ci_overlap_with_LR": false
+    },
+    "kNN": {
+      "mean": 0.08683533361870092,
+      "std": 0.005182538223962265,
+      "ci_lower": 0.0774023117015105,
+      "ci_upper": 0.0972019944400023,
+      "pr_auc_diff_vs_LR": -0.0678,
+      "ci_overlap_with_LR": false
+    },
+    "RandomForest": {
+      "mean": 0.06604565724736244,
+      "std": 0.004154366783568658,
+      "ci_lower": 0.058397709759617195,
+      "ci_upper": 0.07412715949525504,
+      "pr_auc_diff_vs_LR": -0.0886,
+      "ci_overlap_with_LR": false
+    },
+    "XGBoost": {
+      "mean": 0.07544820090501646,
+      "std": 0.0049273011395989325,
+      "ci_lower": 0.06632383122710152,
+      "ci_upper": 0.08538772246501568,
+      "pr_auc_diff_vs_LR": -0.0792,
+      "ci_overlap_with_LR": false
+    }
+  },
+  "50": {
+    "LogisticRegression": {
+      "mean": 0.0881783791382793,
+      "std": 0.005701648240192261,
+      "ci_lower": 0.07716755314816102,
+      "ci_upper": 0.09923264981832142
+    },
+    "SVM": {
+      "mean": 0.06850355421573895,
+      "std": 0.005781403556807365,
+      "ci_lower": 0.05823584430376791,
+      "ci_upper": 0.08150615490348904,
+      "pr_auc_diff_vs_LR": -0.0197,
+      "ci_overlap_with_LR": true
+    },
+    "kNN": {
+      "mean": 0.083184301288477,
+      "std": 0.005042482493565203,
+      "ci_lower": 0.07351813653625684,
+      "ci_upper": 0.09343542116512013,
+      "pr_auc_diff_vs_LR": -0.005,
+      "ci_overlap_with_LR": true
+    },
+    "RandomForest": {
+      "mean": 0.05829395173582394,
+      "std": 0.0035288644237429392,
+      "ci_lower": 0.051770274764463935,
+      "ci_upper": 0.06535422483088178,
+      "pr_auc_diff_vs_LR": -0.0299,
+      "ci_overlap_with_LR": false
+    },
+    "XGBoost": {
+      "mean": 0.11070624675807855,
+      "std": 0.012177188569180175,
+      "ci_lower": 0.0893291789977276,
+      "ci_upper": 0.13725463622142134,
+      "pr_auc_diff_vs_LR": 0.0225,
+      "ci_overlap_with_LR": true
+    }
+  }
+}

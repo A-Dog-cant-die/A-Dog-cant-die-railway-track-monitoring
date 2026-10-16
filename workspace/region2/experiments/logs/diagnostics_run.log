@@ -1,0 +1,110 @@
+2026-07-30 16:57:29,641 [INFO] ============================================================
+2026-07-30 16:57:29,642 [INFO] EXP A: Pass-vs-Fault Signal Diagnostics ¡ª 2026-07-30T16:57:29.642219
+2026-07-30 16:57:29,643 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:57:29,643 [INFO] STEP 1: Loading data...
+2026-07-30 16:57:29,660 [INFO]   Feature matrix: (1365, 240)
+2026-07-30 16:57:29,721 [INFO]   Parquet: 1365 rows, 38 passes
+2026-07-30 16:57:29,743 [INFO]   GPS merged: 2 nulls (filling with 0)
+2026-07-30 16:57:29,767 [INFO]   Labels merged: 144 positive windows
+2026-07-30 16:57:29,788 [INFO]   Date range: 2013-11-21 00:00:00 to 2016-05-19 00:00:00
+2026-07-30 16:57:29,791 [INFO]   Pass filter (¡Ý10 windows): 38/38 passes kept, 0 windows excluded
+2026-07-30 16:57:29,794 [INFO]   Final: 1365 windows ¡Á 240 features, 38 passes
+2026-07-30 16:57:29,830 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\diag\samples_by_pass.csv
+2026-07-30 16:57:29,835 [INFO]   Base features: 60 (expected 60)
+2026-07-30 16:57:29,835 [INFO]   Feature names constructed: 240
+2026-07-30 16:57:29,835 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:57:31,367 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\diag\feature_pass_r2.csv
+2026-07-30 16:57:31,374 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:57:31,374 [INFO] STEP 3: Computing label effect size (Cohen's d)...
+2026-07-30 16:57:31,683 [INFO]   Fault: frog_replacement
+2026-07-30 16:57:31,901 [INFO]     n_pos=12, n_neg=1221
+2026-07-30 16:57:31,901 [INFO]     |d| range: [0.0100, 4.5436]
+2026-07-30 16:57:31,902 [INFO]     |d| > 0.5: 209/240
+2026-07-30 16:57:31,902 [INFO]     FDR sig: 214, Uncorrected sig: 214
+2026-07-30 16:57:31,902 [INFO]     Top 5 features by |d|:
+2026-07-30 16:57:31,902 [INFO]       1. y_psd_0-50Hz_median: d=+4.5436, |d|=4.5436, p_adj=0.0000
+2026-07-30 16:57:31,902 [INFO]       2. y_psd_0-50Hz_mean: d=+4.0054, |d|=4.0054, p_adj=0.0000
+2026-07-30 16:57:31,902 [INFO]       3. y_psd_50-200Hz_median: d=+3.7137, |d|=3.7137, p_adj=0.0000
+2026-07-30 16:57:31,902 [INFO]       4. y_psd_50-200Hz_mean: d=+3.5902, |d|=3.5902, p_adj=0.0000
+2026-07-30 16:57:31,902 [INFO]       5. y_skewness_mean: d=+3.5667, |d|=3.5667, p_adj=0.0000
+2026-07-30 16:57:31,902 [INFO]   Fault: point_replacement
+2026-07-30 16:57:32,083 [INFO]     n_pos=17, n_neg=1221
+2026-07-30 16:57:32,083 [INFO]     |d| range: [0.0266, 1.8814]
+2026-07-30 16:57:32,083 [INFO]     |d| > 0.5: 98/240
+2026-07-30 16:57:32,083 [INFO]     FDR sig: 160, Uncorrected sig: 165
+2026-07-30 16:57:32,083 [INFO]     Top 5 features by |d|:
+2026-07-30 16:57:32,083 [INFO]       1. y_dwt_level3_energy_max: d=-1.8814, |d|=1.8814, p_adj=0.0000
+2026-07-30 16:57:32,083 [INFO]       2. y_dwt_level3_energy_mean: d=-1.7313, |d|=1.7313, p_adj=0.0000
+2026-07-30 16:57:32,083 [INFO]       3. y_dwt_level3_energy_median: d=-1.6850, |d|=1.6850, p_adj=0.0000
+2026-07-30 16:57:32,083 [INFO]       4. x_dwt_approx_energy_mean: d=-1.4730, |d|=1.4730, p_adj=0.0000
+2026-07-30 16:57:32,083 [INFO]       5. x_dwt_approx_energy_median: d=-1.3968, |d|=1.3968, p_adj=0.0000
+2026-07-30 16:57:32,083 [INFO]   Fault: expansion_joint_replacement
+2026-07-30 16:57:32,287 [INFO]     n_pos=110, n_neg=1221
+2026-07-30 16:57:32,287 [INFO]     |d| range: [0.0334, 1.1780]
+2026-07-30 16:57:32,288 [INFO]     |d| > 0.5: 104/240
+2026-07-30 16:57:32,288 [INFO]     FDR sig: 224, Uncorrected sig: 224
+2026-07-30 16:57:32,288 [INFO]     Top 5 features by |d|:
+2026-07-30 16:57:32,288 [INFO]       1. z_psd_200-1000Hz_mean: d=-1.1780, |d|=1.1780, p_adj=0.0000
+2026-07-30 16:57:32,288 [INFO]       2. z_psd_200-1000Hz_median: d=-1.1769, |d|=1.1769, p_adj=0.0000
+2026-07-30 16:57:32,289 [INFO]       3. z_psd_200-1000Hz_max: d=-1.1501, |d|=1.1501, p_adj=0.0000
+2026-07-30 16:57:32,289 [INFO]       4. x_dwt_level1_energy_std: d=-0.9958, |d|=0.9958, p_adj=0.0000
+2026-07-30 16:57:32,289 [INFO]       5. y_mean_median: d=-0.9780, |d|=0.9780, p_adj=0.0000
+2026-07-30 16:57:32,323 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\diag\feature_label_d.csv
+2026-07-30 16:57:32,323 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:57:32,324 [INFO] STEP 4: Scatter plot pass_R2 vs |d|...
+2026-07-30 16:57:33,726 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\plots\pass_vs_label_scatter.png
+2026-07-30 16:57:33,727 [INFO]   frog_replacement: pass_dominates=10.8%, label_dominates=89.2%
+2026-07-30 16:57:33,727 [INFO]   point_replacement: pass_dominates=77.5%, label_dominates=22.5%
+2026-07-30 16:57:33,727 [INFO]   expansion_joint_replacement: pass_dominates=85.8%, label_dominates=14.2%
+2026-07-30 16:57:33,727 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:57:33,727 [INFO] STEP 5: PCA visualization...
+2026-07-30 16:57:34,207 [INFO]   PCA 10D: explained variance = 0.889
+2026-07-30 16:57:34,208 [INFO]   PC1: 0.597, PC2: 0.077
+2026-07-30 16:57:34,801 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\plots\pca_by_pass.png
+2026-07-30 16:57:35,511 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\plots\pca_by_label.png
+2026-07-30 16:57:35,511 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:57:35,511 [INFO] STEP 6: UMAP visualization...
+2026-07-30 16:57:35,513 [WARNING]   UMAP not installed ¡ª skipping UMAP plot. Install with: pip install umap-learn
+2026-07-30 16:57:35,617 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:57:35,617 [INFO] STEP 7: Feature heatmap...
+2026-07-30 16:57:36,568 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\plots\feature_heatmap_top50.png
+2026-07-30 16:57:36,569 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:57:36,569 [INFO] STEP 8: Pass prediction classifier...
+2026-07-30 16:57:37,441 [INFO]   Fold 1: accuracy=0.0952, macro F1=0.0513
+2026-07-30 16:57:38,167 [INFO]   Fold 2: accuracy=0.1026, macro F1=0.0532
+2026-07-30 16:57:38,890 [INFO]   Fold 3: accuracy=0.0769, macro F1=0.0425
+2026-07-30 16:57:39,561 [INFO]   Fold 4: accuracy=0.1062, macro F1=0.0518
+2026-07-30 16:57:40,265 [INFO]   Fold 5: accuracy=0.0952, macro F1=0.0486
+2026-07-30 16:57:40,277 [INFO]   CV Accuracy: 0.0952 ¡À 0.0101
+2026-07-30 16:57:40,279 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\diag\pass_predict_rf.json
+2026-07-30 16:57:40,870 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\plots\pass_predict_confusion.png
+2026-07-30 16:57:40,870 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:57:40,870 [INFO] STEP 9: Feature-covariate correlation...
+2026-07-30 16:57:43,341 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\diag\pass_covariates_corr.csv
+2026-07-30 16:57:43,346 [INFO]   gps_points: top |r| = 0.462 (y_crest_factor_max)
+2026-07-30 16:57:43,347 [INFO]   date_ordinal: top |r| = 0.800 (y_std_max)
+2026-07-30 16:57:43,348 [INFO]   center_pos_mean: top |r| = 0.438 (y_envelope_peak_std)
+2026-07-30 16:57:43,349 [INFO]   n_windows: top |r| = 0.470 (z_psd_200-1000Hz_std)
+2026-07-30 16:57:43,349 [INFO] ==================================================
+2026-07-30 16:57:43,349 [INFO] DIAGNOSTIC SUMMARY
+2026-07-30 16:57:43,349 [INFO] ==================================================
+2026-07-30 16:57:43,351 [INFO]   Median |d| frog_replacement: 1.8134
+2026-07-30 16:57:43,351 [INFO]   Median |d| point_replacement: 0.4475
+2026-07-30 16:57:43,352 [INFO]   Median |d| expansion_joint: 0.4630
+2026-07-30 16:57:43,352 [INFO]   Pass prediction accuracy: 0.0952 (chance = 0.0263)
+2026-07-30 16:57:43,354 [INFO]   Saved: d:\RAILWAY\workspace\region2\experiments\reports\diagnostics_manifest.json
+2026-07-30 16:57:43,354 [INFO] ©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤©¤
+2026-07-30 16:57:43,354 [INFO] DONE in 13.7s (0.2 min)
+2026-07-30 16:57:43,354 [INFO] Log: d:\RAILWAY\workspace\region2\experiments\logs\diagnostics_run.log
+2026-07-30 16:57:43,356 [INFO] Key output files:
+2026-07-30 16:57:43,356 [INFO]   feature_pass_r2: d:\RAILWAY\workspace\region2\experiments\diag\feature_pass_r2.csv
+2026-07-30 16:57:43,356 [INFO]   feature_label_d: d:\RAILWAY\workspace\region2\experiments\diag\feature_label_d.csv
+2026-07-30 16:57:43,356 [INFO]   pass_covariates_corr: d:\RAILWAY\workspace\region2\experiments\diag\pass_covariates_corr.csv
+2026-07-30 16:57:43,356 [INFO]   pass_predict_rf: d:\RAILWAY\workspace\region2\experiments\diag\pass_predict_rf.json
+2026-07-30 16:57:43,356 [INFO]   samples_by_pass: d:\RAILWAY\workspace\region2\experiments\diag\samples_by_pass.csv
+2026-07-30 16:57:43,356 [INFO]   pass_vs_label_scatter: d:\RAILWAY\workspace\region2\experiments\plots\pass_vs_label_scatter.png
+2026-07-30 16:57:43,356 [INFO]   pca_by_pass: d:\RAILWAY\workspace\region2\experiments\plots\pca_by_pass.png
+2026-07-30 16:57:43,356 [INFO]   pca_by_label: d:\RAILWAY\workspace\region2\experiments\plots\pca_by_label.png
+2026-07-30 16:57:43,356 [INFO]   umap_by_pass: d:\RAILWAY\workspace\region2\experiments\plots\umap_by_pass.png
+2026-07-30 16:57:43,356 [INFO]   feature_heatmap_top50: d:\RAILWAY\workspace\region2\experiments\plots\feature_heatmap_top50.png
+2026-07-30 16:57:43,356 [INFO]   pass_predict_confusion: d:\RAILWAY\workspace\region2\experiments\plots\pass_predict_confusion.png
