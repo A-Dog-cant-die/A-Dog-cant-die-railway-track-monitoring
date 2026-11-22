@@ -4,7 +4,7 @@ This directory contains the code and protocol for adapting a published auditory-
 
 ## Status
 
-This is a reproducibility scaffold for data preparation and auditory feature extraction. The local training and final evaluation are still in progress; no performance results are claimed here. The experiment uses the 25.6 kHz recordings available to the project, resamples them to 51.2 kHz, and is therefore a **method adaptation**, not an exact reproduction on the paper's original dataset.
+This is a reproducibility scaffold for data preparation and auditory feature extraction. Auditory features have been generated for all 3,616 selected source recordings in the accelerated one-crop setting. Classifier training and final evaluation have not been run, so no performance results are claimed here. The experiment uses the 25.6 kHz recordings available to the project, resamples them to 51.2 kHz, and is therefore a **method adaptation**, not an exact reproduction on the paper's original dataset. See `docs/PROGRESS_2026-11-22_CN.md` for the current status.
 
 ## Six-class label map
 
@@ -70,7 +70,7 @@ Outputs are large and must remain local. Do not add `data/`, `runs/`, `cache/`, 
 
 ## Model comparison and metrics
 
-The planned comparison uses the same ResNet34 classifier, data groups, and training budget with auditory, STFT, Mel, and CWT input representations. Macro-F1 is the primary metric; accuracy is retained for comparison with the source paper. Macro precision/recall, per-class recall, confusion matrices, and clean/noisy-condition results are reported separately. Model selection uses validation data; the test split is reserved for final evaluation.
+The planned comparison uses the same ResNet34 classifier, data groups, and training budget with auditory, STFT, Mel, and CWT input representations. The current run tracks the auditory main method; STFT, Mel, and CWT comparison runs are outside this run. Macro-F1 is the primary metric; accuracy is retained for comparison with the source paper. Macro precision/recall, per-class recall, confusion matrices, and clean/noisy-condition results are reported separately. Model selection uses validation data; the test split is reserved for final evaluation.
 
 ## Data handling
 
