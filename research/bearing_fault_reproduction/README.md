@@ -77,3 +77,13 @@ The planned comparison uses the same ResNet34 classifier, data groups, and train
 - Private source recordings and derived features are excluded from this repository.
 - No local absolute paths, machine identifiers, process IDs, credentials, or intermediate experiment outputs belong in commits.
 - `.gitignore` blocks common data, model, cache, and run-output files. Review `git status` and the staged file list before every commit.
+
+## Restore a compact partial-feature archive
+
+For a local interrupted run archived in the compact ZIP format, use `scripts/restore_partial_feature_archive.py` to rebuild the original dense feature shards and completion bitmaps. The archive contains completed rows and their indices; unfinished rows are recreated as zeros so the extraction script can resume. Restoring recreates the full shard files and therefore needs enough free disk space. The archive itself contains derived data and must remain local.
+
+```powershell
+python scripts/restore_partial_feature_archive.py `
+  --archive <LOCAL_ARCHIVE_ZIP> `
+  --out-dir <LOCAL_RUN_DIR>
+```
