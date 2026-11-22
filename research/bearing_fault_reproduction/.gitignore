@@ -1,0 +1,39 @@
+﻿# Data and local-run artifacts
+**/data/
+**/runs/
+**/cache/
+**/external/
+**/weights/
+**/logs/
+**/outputs/
+**/predictions/
+**/checkpoints/
+
+# Common raw, derived, and model formats
+*.mat
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.parquet
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.log
+*.csv
+*.sqlite
+*.db
+
+# Local environment and editor files
+.venv/
+venv/
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
