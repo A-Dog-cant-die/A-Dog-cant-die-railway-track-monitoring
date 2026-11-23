@@ -1,0 +1,12 @@
+﻿{
+  "python": "3.9.21",
+  "platform": "Windows 10 x64",
+  "device": "CPU",
+  "torch": "2.7.0+cpu",
+  "torchvision": "0.22.0+cpu",
+  "numpy": "1.26.0",
+  "scipy": "1.13.1",
+  "scikit_learn": "1.6.1",
+  "matplotlib": "3.9.2",
+  "training_threads": 12
+}

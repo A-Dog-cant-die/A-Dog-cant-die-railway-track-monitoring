@@ -2,27 +2,29 @@
 
 ## Data and labels
 
-The source archive contains eight condition folders. For the project six-class task, retain: healthy, inner-race moderate, inner-race severe, outer-race moderate, outer-race severe, and rolling-element fault. The folder-to-label mapping is documented in the project README. Exclude the two mild-fault folders for this task.
+The source archive contains eight condition folders. For the project six-class task, retain healthy, inner-race moderate, inner-race severe, outer-race moderate, outer-race severe, and rolling-element fault. The folder-to-label mapping is documented in the project README. Exclude the two mild-fault folders for this task.
 
-The available source recordings are sampled at 25.6 kHz and are 0.5 seconds long. Resample each complete recording to 51.2 kHz, then select one deterministic 0.1-second crop per source recording for the accelerated run. Split by source recording before window selection so no recording contributes to more than one split. Use a fixed 70/15/15 train/validation/test split and record the random seed in local run metadata.
+The available source recordings are sampled at 25.6 kHz and are 0.5 seconds long. Resample each complete recording to 51.2 kHz, then select one deterministic 0.1-second crop per source recording for the accelerated run. Split by source recording before window selection so no recording contributes to more than one split. Use a fixed 70/15/15 train/validation/test split and record the seed in local run metadata.
 
-This is an adaptation to the available recordings, not an exact reproduction on the source paper's original dataset. Upsampling does not restore frequency content absent from the 25.6 kHz signal. The one-crop setting preserves all independent source recordings but uses only one fifth of each recording's duration.
+This adapts the method to the available recordings; it is not an exact reproduction on the source paper's original dataset. Upsampling does not restore frequency content absent from the 25.6 kHz signal. The one-crop setting preserves all independent source recordings but uses one fifth of each recording's duration.
 
 ## Models and training
 
-Compare the auditory front end plus ResNet34 with STFT, Mel, and CWT representations using the same data split, classifier, and training budget. The auditory pipeline uses CoNNear IHC/ANF and the CN/IC auditory model. External code and weights are obtained and kept locally under their upstream terms.
+The completed main run uses the CoNNear auditory front end with CN/IC auditory processing and a randomly initialized ResNet34 classifier. The feature map has 192 CF channels; for local CPU runtime, the 4550-frame auditory time axis was pooled to 569 frames. Training used AdamW, learning rate 0.001, weight decay 0.0001, batch size 8, 50 epochs, and seed 2026.
 
-Use the validation split for checkpoint selection. Keep the test split untouched until the final evaluation. Where compute allows, repeat with multiple random seeds and report variability across runs.
+Checkpoint selection uses validation macro-F1. The test split is evaluated once after selection. STFT, Mel, CWT, noisy-condition tests, and multi-seed replications are not part of the completed run.
 
 ## Metrics
 
 - Primary: macro-F1, averaging class-wise F1 equally.
 - Paper-comparable: accuracy.
-- Diagnostic: macro precision, macro recall, per-class recall, and confusion matrices.
-- Report clean and each predefined noise condition separately; only then provide an across-condition summary.
+- Diagnostic: balanced accuracy, macro precision/recall, per-class recall, and confusion matrix.
+- Confidence intervals use class-stratified bootstrap resampling of independent source records.
 
-Because multiple crops from one recording are correlated, any confidence interval or bootstrap must resample at the source-recording level rather than treating crops as independent observations.
+## Current result
 
-## Current evidence boundary
+The selected checkpoint is epoch 46 (validation macro-F1 0.988872). On the locked test split (n=549), accuracy is 0.987250 and macro-F1 is 0.986992. See `FINAL_RESULTS_2026-11-23_CN.md` and the aggregate artifacts under `results/`.
 
-The repository currently contains the preparation and auditory-feature scripts only. Final classifier training and test results have not been added; no performance claim is made.
+## Data handling
+
+Raw data, per-record manifests or predictions, derived feature arrays, and trained weights are not stored in this repository. Only aggregate summaries and plots are committed.

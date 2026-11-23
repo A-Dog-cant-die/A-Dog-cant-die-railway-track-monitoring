@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "checks": {
+    "all_epochs_recorded": true,
+    "test_count_matches_split": true,
+    "confusion_matrix_count_matches": true,
+    "prediction_rows_match_test_count": true,
+    "predictions_reproduce_confusion_matrix": true,
+    "prediction_accuracy_matches_metric": true,
+    "selected_epoch_is_validation_macro_f1_maximum": true,
+    "selected_validation_score_matches_history": true,
+    "expected_artifacts_present": true
+  },
+  "missing_or_empty_files": [],
+  "completed_epochs": 50,
+  "selected_epoch": 46,
+  "test_n": 549,
+  "test_accuracy": 0.9872495446265938,
+  "test_balanced_accuracy": 0.987037037037037,
+  "test_macro_f1": 0.986992018354897,
+  "confidence_intervals": {
+    "method": "2000 class-stratified bootstrap resamples of independent source records",
+    "seed": 2026,
+    "accuracy_95ci": [
+      0.97632058287796,
+      0.9963570127504554
+    ],
+    "macro_f1_95ci": [
+      0.975864556825479,
+      0.9962754889721182
+    ]
+  },
+  "test_evaluation_repeated": false,
+  "environment_file": "environment.json"
+}
