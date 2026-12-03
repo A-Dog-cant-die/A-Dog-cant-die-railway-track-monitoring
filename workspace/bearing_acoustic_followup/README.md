@@ -6,6 +6,8 @@ This folder records a private-data, eight-class bearing-acoustics study. The rep
 
 The 2026-12-03 CPU screens found that time-spread labeled references can improve the earliest clean recording block, while strong synthetic background noise remains difficult. Three prespecified support-time offsets, three target-noise draws, and three source augmentation SNR recipes have been screened on the same query partitions. These are exploratory results from repeatedly inspected development recordings. Physical bearing and acquisition identities have not been verified, so time folds are not independent bearing replications. See `RESULTS_20261203.md` and `DATA_PROTOCOL.md`.
 
+The later direction screen corrects a source-SNR assignment confound, audits confidence-based rejection, tests feature-only global-budget label selection, and compares 64 versus 256 target labels. It prioritizes testing class-discriminative noise robustness before active selection. No new method has passed the large-compute gate. See [research direction and evidence](DIRECTION_SCREEN_20261203.md).
+
 ## Data required to reproduce locally
 
 Obtain authorized private data separately and place the prepared arrays under a local `data/` directory:
@@ -24,5 +26,6 @@ The scripts use paths relative to `project/`. Install the packages in `requireme
 - `RESULTS_20261203.md`: aggregate outcomes and the next small-compute experiment.
 - `NOISE_REPEAT_20261203.md`: repeated-noise, shifted-support diagnostic.
 - `SOURCE_NOISE_20261203.md`: source augmentation SNR ablation.
+- `DIRECTION_SCREEN_20261203.md`: paired correction, completed direction probes, recent papers/code, and the next falsifiable experiment.
 - `project/scripts/`: source for the fixed comparisons; output arrays and per-window predictions are intentionally excluded.
 
