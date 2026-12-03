@@ -4,7 +4,7 @@ This folder records a private-data, eight-class bearing-acoustics study. The rep
 
 ## Study status
 
-The 2026-12-03 CPU screens found that time-spread labeled references can improve the earliest clean recording block, while strong synthetic background noise remains difficult. Three prespecified support-time offsets and three target-noise draws have now been screened on the same query set. These are exploratory results from repeatedly inspected development recordings. Physical bearing and acquisition identities have not been verified, so time folds are not independent bearing replications. See `RESULTS_20261203.md` and `DATA_PROTOCOL.md`.
+The 2026-12-03 CPU screens found that time-spread labeled references can improve the earliest clean recording block, while strong synthetic background noise remains difficult. Three prespecified support-time offsets, three target-noise draws, and three source augmentation SNR recipes have been screened on the same query partitions. These are exploratory results from repeatedly inspected development recordings. Physical bearing and acquisition identities have not been verified, so time folds are not independent bearing replications. See `RESULTS_20261203.md` and `DATA_PROTOCOL.md`.
 
 ## Data required to reproduce locally
 
