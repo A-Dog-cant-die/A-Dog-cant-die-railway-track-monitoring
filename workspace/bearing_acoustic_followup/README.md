@@ -23,5 +23,6 @@ The scripts use paths relative to `project/`. Install the packages in `requireme
 - `DATA_PROTOCOL.md`: class IDs, data partition counts, temporal-fold rules, and privacy boundaries.
 - `RESULTS_20261203.md`: aggregate outcomes and the next small-compute experiment.
 - `NOISE_REPEAT_20261203.md`: repeated-noise, shifted-support diagnostic.
+- `SOURCE_NOISE_20261203.md`: source augmentation SNR ablation.
 - `project/scripts/`: source for the fixed comparisons; output arrays and per-window predictions are intentionally excluded.
 
