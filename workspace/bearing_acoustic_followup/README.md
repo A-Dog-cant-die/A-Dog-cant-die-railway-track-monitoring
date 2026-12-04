@@ -1,12 +1,14 @@
 # Railway bearing acoustic follow-up
 
-This folder records a private-data, eight-class bearing-acoustics study. The repository contains source code and aggregate results only. It does not contain bearing signals, per-window labels or predictions, model weights, noise clips, papers, or machine-specific paths.
+This folder records a private-data, eight-class bearing-acoustics study and a grouped public acoustic benchmark. The repository contains source code and aggregate results only. It does not contain bearing signals, per-window labels or predictions, model weights, noise clips, papers, or machine-specific paths.
 
 ## Study status
 
 The 2026-12-03 CPU screens found that time-spread labeled references can improve the earliest clean recording block, while strong synthetic background noise remains difficult. Three prespecified support-time offsets, three target-noise draws, and three source augmentation SNR recipes have been screened on the same query partitions. These are exploratory results from repeatedly inspected development recordings. Physical bearing and acquisition identities have not been verified, so time folds are not independent bearing replications. See `RESULTS_20261203.md` and `DATA_PROTOCOL.md`.
 
-The later direction screen corrects a source-SNR assignment confound, audits confidence-based rejection, tests feature-only global-budget label selection, and compares 64 versus 256 target labels. It prioritizes testing class-discriminative noise robustness before active selection. The first matched-backbone representation pilot found no stable advantage from plain paired consistency or class contrastive training on the difficult early block. A seven-group frequency diagnostic found that fixed low-frequency removal does not improve both support protocols or the hardest noisy block. Two simple temporal-summary replacements also decreased noisy performance. Source-only top-64 feature selection produced one small favorable mean but harmed difficult classes and the random-support protocol. No new method has passed the large-compute gate. See [research direction and evidence](DIRECTION_SCREEN_20261203.md), the [representation pilot](REPRESENTATION_PILOT_20261204.md), the [frequency diagnostic](FREQUENCY_GROUPS_20261204.md), the [temporal diagnostic](TEMPORAL_AGGREGATION_20261204.md), and the [feature tradeoff diagnostic](SOURCE_FEATURE_TRADEOFF_20261204.md).
+The later direction screen corrects a source-SNR assignment confound, audits confidence-based rejection, tests feature-only global-budget label selection, and compares 64 versus 256 target labels. It prioritizes testing class-discriminative noise robustness before active selection. The first matched-backbone representation pilot found no stable advantage from plain paired consistency or class contrastive training on the difficult early block. Fixed frequency removal, simple temporal summaries, source-only top-64 feature selection, and fixed local time blocks also failed to improve both the hard noisy block and realistic random-support protocol. A local-patch stability audit rejected fixed patch selection. See [research direction and evidence](DIRECTION_SCREEN_20261203.md) and the dated diagnostic reports below.
+
+The [public AHU grouped protocol](PUBLIC_AHU_PILOT_20261204.md) uses 30 direct-microphone recordings, nine held-out fault-type/speed combinations, and a stricter cross-recording support condition. In synthetic -15 dB noise, the source-augmented logistic baseline reached 0.559 mean Macro-F1 with no target labels and 0.625 with 8/class support from another recording; healthy false alarms remained high. Same-recording support is much easier and cannot establish independent-bearing generalization. No new method has passed the large-compute gate.
 
 ## Data required to reproduce locally
 
@@ -20,6 +22,8 @@ The frozen-CNN diagnostic additionally requires the exact local checkpoints desc
 
 The scripts use paths relative to `project/`. Install the packages in `requirements.txt`, then install a matching CPU or CUDA PyTorch wheel for the target machine. Place authorized private arrays under `project/data/`. Results are diagnostic and must not be presented as independent external validation.
 
+For the public AHU benchmark, run `python scripts/download_ahu_pam_dm.py` from `project/` and keep the downloaded files under `project/data/public/ahu_pam_dm/`, or pass `--data` to the benchmark scripts. The noise-stress script additionally uses the prepared ESC-50 noise arrays and manifest under `project/data/`; the public sound recordings and ESC-50 inputs are separate datasets. Never commit either raw dataset.
+
 ## Files
 
 - `DATA_PROTOCOL.md`: class IDs, data partition counts, temporal-fold rules, and privacy boundaries.
@@ -31,4 +35,7 @@ The scripts use paths relative to `project/`. Install the packages in `requireme
 - `FREQUENCY_GROUPS_20261204.md`: all seven fixed frequency groups across five time folds, three conditions, and two support protocols.
 - `TEMPORAL_AGGREGATION_20261204.md`: three time summaries on the same 90 matched comparisons.
 - `SOURCE_FEATURE_TRADEOFF_20261204.md`: three source-only feature-ranking variants on another 90 matched comparisons.
+- `LOCAL_TIME_BLOCKS_20261204.md`: fixed two/four-block time-frequency summaries against the raw-statistics anchor.
+- `LOCAL_EVIDENCE_20261204.md`: source-only local patch stability and transfer of class contrasts to labeled target supports.
+- `PUBLIC_AHU_PILOT_20261204.md`: public acoustic download, grouped protocol, recording-identity check, and synthetic-noise stress test.
 - `project/scripts/`: source for the fixed comparisons; output arrays and per-window predictions are intentionally excluded.
