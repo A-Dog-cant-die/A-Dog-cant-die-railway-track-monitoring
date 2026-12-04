@@ -6,7 +6,7 @@ This folder records a private-data, eight-class bearing-acoustics study. The rep
 
 The 2026-12-03 CPU screens found that time-spread labeled references can improve the earliest clean recording block, while strong synthetic background noise remains difficult. Three prespecified support-time offsets, three target-noise draws, and three source augmentation SNR recipes have been screened on the same query partitions. These are exploratory results from repeatedly inspected development recordings. Physical bearing and acquisition identities have not been verified, so time folds are not independent bearing replications. See `RESULTS_20261203.md` and `DATA_PROTOCOL.md`.
 
-The later direction screen corrects a source-SNR assignment confound, audits confidence-based rejection, tests feature-only global-budget label selection, and compares 64 versus 256 target labels. It prioritizes testing class-discriminative noise robustness before active selection. No new method has passed the large-compute gate. See [research direction and evidence](DIRECTION_SCREEN_20261203.md).
+The later direction screen corrects a source-SNR assignment confound, audits confidence-based rejection, tests feature-only global-budget label selection, and compares 64 versus 256 target labels. It prioritizes testing class-discriminative noise robustness before active selection. The first matched-backbone representation pilot found no stable advantage from plain paired consistency or class contrastive training on the difficult early block. A seven-group frequency diagnostic then found that fixed low-frequency removal does not improve both support protocols or the hardest noisy block. No new method has passed the large-compute gate. See [research direction and evidence](DIRECTION_SCREEN_20261203.md), the [representation pilot](REPRESENTATION_PILOT_20261204.md), and the [frequency diagnostic](FREQUENCY_GROUPS_20261204.md).
 
 ## Data required to reproduce locally
 
@@ -27,5 +27,6 @@ The scripts use paths relative to `project/`. Install the packages in `requireme
 - `NOISE_REPEAT_20261203.md`: repeated-noise, shifted-support diagnostic.
 - `SOURCE_NOISE_20261203.md`: source augmentation SNR ablation.
 - `DIRECTION_SCREEN_20261203.md`: paired correction, completed direction probes, recent papers/code, and the next falsifiable experiment.
+- `REPRESENTATION_PILOT_20261204.md`: matched-backbone, three-seed CPU pilot and the resulting stop decision.
+- `FREQUENCY_GROUPS_20261204.md`: all seven fixed frequency groups across five time folds, three conditions, and two support protocols.
 - `project/scripts/`: source for the fixed comparisons; output arrays and per-window predictions are intentionally excluded.
-
