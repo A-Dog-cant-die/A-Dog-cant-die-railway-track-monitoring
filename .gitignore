@@ -1,73 +1,37 @@
-# This repository is a code-and-documentation view of the local workbench.
-# Raw data, derived features, experiment outputs, and personal materials stay local.
+# Private inputs and outputs for the active bearing study
+workspace/bearing_acoustic_followup/project/data/
+workspace/bearing_acoustic_followup/project/results/
+workspace/bearing_acoustic_followup/project/checkpoints/
+workspace/bearing_acoustic_followup/project/runs/
 
-# Dataset and personal/archive materials
+# Safety net for datasets, model artifacts, and private documents
 railwaydata/
-workspace/_legacy/
-
-# Large processed data
-workspace/*/data_raw/
-workspace/*/data_processed/
-workspace/*/experiments/data/
-workspace/*/experiments/results/
-workspace/*/experiments/logs/
-workspace/*/experiments/models/
-workspace/*/experiments/outputs/
-workspace/*/experiments/plots/
-workspace/*/experiments/plots_*/
-workspace/*/experiments/figures/
-workspace/*/experiments/*/
-!workspace/*/experiments/
-!workspace/*/experiments/*.md
-workspace/*/experiments/*.sh
-workspace/*/autodl/
-workspace/*/paper/
-
-# Local agent/editor settings
-.claude/
-CLAUDE.md
-
-# Portable GPU package: source only
-point_study_gpu/data/
-point_study_gpu/pretrain/
-point_study_gpu/outputs/
-point_study_gpu/*.zip
-point_study_gpu/*.tar.gz
-
-# Root-level legacy AutoDL launchers previously contained credentials.
-autodl_*.py
-nul
-
-# Common data/model/artifact extensions
+*.npy
+*.npz
 *.mat
 *.h5
 *.hdf5
-*.npz
-*.npy
 *.parquet
-*.pth
-*.pt
-*.ckpt
 *.csv
+*.pt
+*.pth
+*.ckpt
+*.wav
+*.flac
+*.mp3
 *.zip
+*.7z
 *.tar
 *.tar.gz
-*.7z
 *.pdf
 *.doc
 *.docx
 *.opju
-*.fig
-*.png
-*.jpg
-*.jpeg
-*.tif
-*.tiff
 *.log
 *.pyc
 __pycache__/
 
-# Local secrets and environments
+# Local environments and credentials
 .env
 .env.*
 !.env.example
@@ -77,3 +41,4 @@ __pycache__/
 *.pfx
 *.sqlite
 *.db
+

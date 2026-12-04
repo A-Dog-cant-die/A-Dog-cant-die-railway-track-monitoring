@@ -1,36 +1,32 @@
-# Railway Track Monitoring Workbench
+# 列车轮对轴承声学诊断研究
 
-本仓库对应 `D:\RAILWAY` 下的铁路轨道状态监测研究工作区，围绕 DR-Train 轻轨振动数据，开展耳蜗特征、噪音自校准、轨道维修/故障识别以及跨区域泛化研究。
+本分支集中展示 **25.6 kHz 轴承声学八分类** 的复现、实验协议和后续研究。原 DR-Train 轨道监测项目完整保存在 [`archive/track-monitoring/`](archive/track-monitoring/)；其原有 `main` 分支仍可直接使用。
 
-## 研究主线
+## 当前结论
 
-- **Region 5：主论文线**：用 GammaTone/耳蜗前端和噪音自校准方法识别捣固维修区域。
-- **Region 8：对照与跨区域分析**：验证归一化方法和区域间噪音差异。
-- **Region 2：点状缺陷研究**：点状故障、LOPO 评估、BYOL/MAE/GPU 实验。
-- **历史归档**：早期 GPS/里程映射、特征探索和未采用方法保存在 `workspace/_legacy`。
+我们已经在私有轴承数据的**历史训练分区**完成八分类、时间分块、合成背景噪声及少量目标标注实验。分散在多个时间位置的标签明显改善干净条件下最困难时段的识别；在 −10/−15 dB 背景噪声下，健康与轻微故障仍是主要难点。简单调整训练噪声强度、置信度拒判和现有自动选样策略都没有稳定解决这一问题。
 
-## 目录导航
+目前优先验证的研究方向是：**训练模型在削弱背景影响时，继续保留健康与轻微故障的判别特征。** 尚无通过大算力投入门槛的新方法，也没有独立轴承泛化或真实车载噪声鲁棒性的证据。五个时间块来自已经多次检查的开发记录，不是五个独立轴承。
 
-| 路径 | 作用 | 是否适合上传 GitHub |
+| 内容 | 已完成 | 下一步 |
 |---|---|---|
-| `docs/` | 项目归档、上传边界和网页对话清单 | 是 |
-| `workspace/region5/src/` | 主论文线源代码 | 仅上传代码 |
-| `workspace/region2/src/` | 点状缺陷与 GPU 实验源代码 | 仅上传代码 |
-| `workspace/region8/src/` | Region 8 对照代码 | 仅上传代码 |
-| `point_study_gpu/` | 可迁移的 GPU 实验脚本 | 上传脚本和 README，不上传数据 |
-| `workspace/*/experiments/*.md` | 实验日志、结果解释和严格性审查 | 可上传 |
-| `railwaydata/` | 原始数据、MAT 文件、论文和个人材料 | 不上传 |
-| `workspace/*/data_processed/` | Parquet/NPZ/HDF5/CSV 等派生数据 | 不上传 |
-| `workspace/*/experiments/results/` | JSON/CSV/模型结果 | 默认不上传，按需挑选 |
+| 数据与标签 | 八类映射、原始划分及训练区时间块协议已核对 | 继续核实物理轴承和采集批次身份 |
+| 学长方法复现 | 既有代码与实验材料保存在私有工作区；这里汇总后续八分类研究 | 依照独立协议区分复现结果与新方法结果 |
+| 同条件对照 | 简单分类器、冻结 CNN、标注位置、配对噪声强度、自动选样与拒判诊断 | 同一小型编码器比较三种训练目标 |
+| 论文方向 | 已核对近年近邻方法、作者代码及被当前结果排除的捷径 | 先做机制小实验，再决定是否扩大算力 |
 
-## 当前重要结论
+## 从这里阅读或运行
 
-Region 5 的现有记录显示：需要先固定统一的 LOPO + 全阴性样本评估协议，再判断耳蜗特征和噪音模块的真实收益；Region 2 的现有记录显示，点状缺陷与捣固类维修的有效特征并不相同，不能直接跨区域复用模型。
+1. [八类标签、数据分区与证据边界](workspace/bearing_acoustic_followup/DATA_PROTOCOL.md)
+2. [研究方向、最新数字和文献近邻](workspace/bearing_acoustic_followup/DIRECTION_SCREEN_20261203.md)
+3. [此前实验汇总](workspace/bearing_acoustic_followup/RESULTS_20261203.md)
+4. [代码与本地输入说明](workspace/bearing_acoustic_followup/README.md)
 
-这些结论及其证据边界以 `workspace/region5/experiments/EXPERIMENT_LOG.md`、`RESULTS_CONSOLIDATED.md` 和 `RIGOR_REVIEW.md` 为准。
+实验入口位于 `workspace/bearing_acoustic_followup/project/scripts/`。把**已获授权**的轴承数组与噪声输入按说明单独放到该目录的 `project/data/`，使用 `workspace/bearing_acoustic_followup/requirements.txt` 安装依赖。CPU 可以运行现有诊断脚本；PyTorch 请按目标机器的 CPU/CUDA 环境安装。已有方向筛选依赖先前实验生成的协议记录，完整重跑按上述文档顺序进行。
 
-## 重要说明
+仓库只保存代码、协议、结果摘要及不含逐窗信息的少量汇总。原始音频、逐窗标签/预测、样本索引、噪声片段、模型权重、论文 PDF 和个人资料均留在授权的私有存储中。
 
-本地工作区约 194 GB，其中绝大部分是原始振动数据和历史材料。本仓库的 GitHub 版本应保持为“代码 + 文档 + 小型配置”，不把原始数据、论文 PDF、个人材料或训练产物提交到远程仓库。完整归档策略见 [`docs/PROJECT_ARCHIVE.md`](docs/PROJECT_ARCHIVE.md)。
+## 归档
 
-网页对话所需的最小文件集合见 [`docs/WEB_CHAT_UPLOAD_CHECKLIST.md`](docs/WEB_CHAT_UPLOAD_CHECKLIST.md)。
+[`archive/README.md`](archive/README.md)说明历史轨道监测材料的目录与恢复方式。归档以 Git 树对象复用原文件，未压缩、删减或改写历史正文。当前轴承研究保留原路径，既有链接和脚本相对路径仍可使用。
+
