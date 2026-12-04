@@ -8,7 +8,7 @@ The 2026-12-03 CPU screens found that time-spread labeled references can improve
 
 The later direction screen corrects a source-SNR assignment confound, audits confidence-based rejection, tests feature-only global-budget label selection, and compares 64 versus 256 target labels. It prioritizes testing class-discriminative noise robustness before active selection. The first matched-backbone representation pilot found no stable advantage from plain paired consistency or class contrastive training on the difficult early block. Fixed frequency removal, simple temporal summaries, source-only top-64 feature selection, and fixed local time blocks also failed to improve both the hard noisy block and realistic random-support protocol. A local-patch stability audit rejected fixed patch selection. See [research direction and evidence](DIRECTION_SCREEN_20261203.md) and the dated diagnostic reports below.
 
-The [public AHU grouped protocol](PUBLIC_AHU_PILOT_20261204.md) uses 30 direct-microphone recordings, nine held-out fault-type/speed combinations, and a stricter cross-recording support condition. In synthetic -15 dB noise, the source-augmented logistic baseline reached 0.559 mean Macro-F1 with no target labels and 0.625 with 8/class support from another recording; healthy false alarms remained high. Same-recording support is much easier and cannot establish independent-bearing generalization. No new method has passed the large-compute gate.
+The [public AHU grouped protocol](PUBLIC_AHU_PILOT_20261204.md) uses 30 direct-microphone recordings, nine held-out fault-type/speed combinations, and a stricter cross-recording support condition. In synthetic -15 dB noise, the source-augmented logistic baseline reached 0.559 mean Macro-F1 with no target labels and 0.625 with 8/class support from another recording; healthy false alarms remained high. Same-recording support is much easier and cannot establish independent-bearing generalization. A [fixed PCEN frontend](PCEN_SCREEN_20261204.md) performed markedly worse under the same protocol. No new method has passed the large-compute gate.
 
 ## Data required to reproduce locally
 
@@ -38,4 +38,5 @@ For the public AHU benchmark, run `python scripts/download_ahu_pam_dm.py` from `
 - `LOCAL_TIME_BLOCKS_20261204.md`: fixed two/four-block time-frequency summaries against the raw-statistics anchor.
 - `LOCAL_EVIDENCE_20261204.md`: source-only local patch stability and transfer of class contrasts to labeled target supports.
 - `PUBLIC_AHU_PILOT_20261204.md`: public acoustic download, grouped protocol, recording-identity check, and synthetic-noise stress test.
+- `PCEN_SCREEN_20261204.md`: established PCEN frontend against matched log-STFT baselines, with stop decision.
 - `project/scripts/`: source for the fixed comparisons; output arrays and per-window predictions are intentionally excluded.
