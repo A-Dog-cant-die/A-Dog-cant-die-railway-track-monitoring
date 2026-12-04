@@ -1,6 +1,6 @@
 # 历史项目归档
 
-`track-monitoring/` 保存本仓库在 2026-12-04 整理前的 DR-Train 轨道监测材料。原 `main` 分支继续保留原目录结构。该目录用于检索旧 Region 2/5/8、AutoDL、点状缺陷和研究报告，不作为当前轴承声学八分类的运行入口。
+`track-monitoring/` 保存本仓库在 2026-12-04 整理前的 DR-Train 轨道监测材料。整理前 `main` 的分支状态保存在 `archive/track-monitoring-main-20261204`。该目录用于检索旧 Region 2/5/8、AutoDL、点状缺陷和研究报告，不作为当前轴承声学八分类的运行入口。
 
 | 归档位置 | 内容 |
 |---|---|

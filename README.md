@@ -1,6 +1,6 @@
 # 列车轮对轴承声学诊断研究
 
-本分支集中展示 **25.6 kHz 轴承声学八分类** 的复现、实验协议和后续研究。原 DR-Train 轨道监测项目完整保存在 [`archive/track-monitoring/`](archive/track-monitoring/)；其原有 `main` 分支仍可直接使用。
+本仓库首页集中展示 **25.6 kHz 轴承声学八分类** 的复现、实验协议和后续研究。原 DR-Train 轨道监测项目完整保存在 [`archive/track-monitoring/`](archive/track-monitoring/)；整理前的分支状态另保存在 `archive/track-monitoring-main-20261204`。
 
 ## 当前结论
 
