@@ -32,7 +32,8 @@
 1. `project/scripts/download_ahu_pam_dm.py`：从作者公开目录下载 30 个 DM 文件，校验格式、长度、采样率和哈希；依赖 `gdown`、`scipy`。
 2. `project/scripts/run_ahu_pam_public_grouped_baseline.py`：首次清洁分组基线。
 3. `project/scripts/run_ahu_pam_cross_record_support.py`：同录音/跨录音支持差距。
-4. `project/scripts/run_ahu_pam_noise_stress.py`：在已准备的 ESC-50 噪声池上做固定噪声协议；源/目标噪声清单与数组须按项目说明另外准备。
-5. `project/scripts/audit_ahu_public_summary.py`：从混淆矩阵复算所有主指标。
+4. `project/scripts/prepare_esc50_noise.py`：从另行授权取得的 2 秒、44.1 kHz ESC-50 风格 `.mat` 文件重建按来源分组的噪声池；`--verify-existing` 可只读核验已有数组。2,000 个源文件、1,997 个入选片段均已与现有清单和数组核验，最大单样本绝对差为 1.19×10⁻⁷。
+5. `project/scripts/run_ahu_pam_noise_stress.py`：在上述噪声池上做固定噪声协议。公开仓库不提供原始噪声文件。
+6. `project/scripts/audit_ahu_public_summary.py`：从混淆矩阵复算所有主指标。噪声重建命令与边界见 `ESC50_REPRODUCTION_20261204.md`。
 
 下一轮只考虑能在**跨录音支持、−10/−15 dB、全覆盖识别**下同时提高 Macro-F1 与健康召回的机制；同录音满分不计入方法门槛。先在公开数据的留出故障类型/转速协议上做小模型对照，再迁移到私有八类时间块。将独立物理轴承、录音、噪声片段和窗口的证据层级分别写明；不能以窗数或九折数代替独立轴承样本数。
