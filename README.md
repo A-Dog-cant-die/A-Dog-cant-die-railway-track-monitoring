@@ -1,3 +1,5 @@
+> **最新复盘与路线（2026-12-06）**：请先阅读[实验反思报告](workspace/bearing_acoustic_followup/EXPERIMENT_RETROSPECTIVE_CN_20261206.md)、[新版实验路线](workspace/bearing_acoustic_followup/REVISED_ROUTE_20261206.md)和[实验证据摘要](workspace/bearing_acoustic_followup/RETROSPECTIVE_EVIDENCE_20261206.csv)。历史六分类使用过 60/80 个保护查询及 102/136 个早晚查询的原始父片段，不能将它们称为全项目未见过的确认集。尚无通过大算力门槛的新方法；以下历史正文的“下一步”以新版路线为准。仓库版本排除了私有波形和逐样本结果。
+
 # 列车轮对轴承声学诊断研究
 
 本仓库首页集中展示 **25.6 kHz 轴承声学八分类** 的复现、实验协议和后续研究。原 DR-Train 轨道监测项目完整保存在 [`archive/track-monitoring/`](archive/track-monitoring/)；整理前的分支状态另保存在 `archive/track-monitoring-main-20261204`。
