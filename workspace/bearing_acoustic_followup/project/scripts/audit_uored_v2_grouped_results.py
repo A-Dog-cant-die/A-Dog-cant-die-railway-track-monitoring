@@ -12,6 +12,7 @@ from pathlib import Path
 import numpy as np
 from sklearn.metrics import confusion_matrix, f1_score
 import run_uored_v2_grouped_baselines as train
+from audit_uored_v2_training_artifacts import audit_run
 
 
 def metrics(cm):
@@ -58,6 +59,7 @@ def main():
     result_file=args.run/'outer_development_predictions.json'
     result=json.loads(result_file.read_text(encoding='utf-8'))
     protocol=json.loads((args.run/'protocol.json').read_text(encoding='utf-8'))
+    training_audit=audit_run(args.run)
     assert result['training_script_sha256']==protocol['script_sha256']
     eval_path=Path(__file__).with_name('evaluate_uored_v2_grouped_baselines.py')
     assert train.sha256(eval_path)==result['evaluation_script_sha256']
@@ -103,6 +105,7 @@ def main():
           'positive_fold_count':sum(a>b for a,b in zip(by_model['resnet18']['fold_macro_f1'],by_model['lr']['fold_macro_f1']))}
     payload={'scope':'UORED grouped development, historical exposure; not confirmation',
       'source_result_sha256':train.sha256(result_file),'audit_script_sha256':train.sha256(Path(__file__)),
+      'training_artifact_audit':training_audit,
       'rows_checked':len(rows),'verified_record_manifest_alignment':True,'physical_bearings':20,
       'technical_repeats_are_not_independent_bearings':True,
       'bootstrap':'2000 paired resamples; within each fault family sample 5 bearings with replacement; all states together; predictions fixed',
